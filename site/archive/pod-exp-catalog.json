@@ -1,5 +1,153 @@
 [
  {
+  "id": "lCtMq8jegvo",
+  "title": "深入 AI 训练数据市场——Gabe Greenberg，G2i",
+  "channel": "Latent Space",
+  "guests": "Gabe Greenberg",
+  "published": "2026-11-28",
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "duration": 1942,
+  "topics": [
+   "AI 基础设施",
+   "人工智能",
+   "商业分析",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/lCtMq8jegvo/"
+ },
+ {
+  "id": "JdTec9Uqq4o",
+  "title": "Vinh Tran｜代币化正在重塑市场运作方式（超级周期论）",
+  "channel": "The Rollup",
+  "guests": "Vinh Tran",
+  "published": "2026-11-28",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 1459,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/JdTec9Uqq4o/"
+ },
+ {
+  "id": "hS93L8GGtBo",
+  "title": "比特币跌了 50%。现在终于到了买入时机吗？（对话嘉宾：Eric Balchunas 与 James Seyffart）",
+  "channel": "WOLF Financial",
+  "guests": "Evan、Eric Balchunas、James Seyffart",
+  "published": "2026-11-28",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 2629,
+  "topics": [
+   "加密与 Web3",
+   "投资",
+   "宏观经济",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/hS93L8GGtBo/"
+ },
+ {
+  "id": "4WAqCqWb-SY",
+  "title": "Black Hat USA 2026 ｜ 超越 Seccomp：打破并重建面向微服务的系统调用过滤",
+  "channel": "Black Hat",
+  "guests": "Jin Her、Chihyeon Cho",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 1282,
+  "topics": [
+   "云基础设施",
+   "开源软件",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/4WAqCqWb-SY/"
+ },
+ {
+  "id": "5QjFw4dyKvg",
+  "title": "最狂暴的一年｜TCAF 270",
+  "channel": "The Compound",
+  "guests": "Eric Balchunas、James Seyffart",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 4948,
+  "topics": [
+   "投资",
+   "交易",
+   "加密与 Web3",
+   "Degen"
+  ],
+  "url": "https://pod-exp.pages.dev/5QjFw4dyKvg/"
+ },
+ {
+  "id": "8zo0sFIhTPI",
+  "title": "AI 是不是太悲观？另外，黄仁勋重返 NVIDIA",
+  "channel": "IBM Technology",
+  "guests": "Mihai Criveti、Skyler Speakman、Martin Keen",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 2019,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "AI 研究",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/8zo0sFIhTPI/"
+ },
+ {
+  "id": "I-Q6fe1yY78",
+  "title": "EP 62 $WING 所有核心指标均不及预期却依然暴涨｜对话 Sean Snelder 与 Hugh Anderson",
+  "channel": "Pitch The PM",
+  "guests": "Hugh Anderson",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 2577,
+  "topics": [
+   "投资",
+   "商业分析",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/I-Q6fe1yY78/"
+ },
+ {
+  "id": "LdP9SIHHkWw",
+  "title": "《The Altruists》到底有没有拍对哪怕一件事？FTX 前首席运营官表示：基本没有",
+  "channel": "Unchained",
+  "guests": "Constance Wang",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 2592,
+  "topics": [
+   "加密与 Web3",
+   "创业与经营",
+   "消费与文化"
+  ],
+  "url": "https://pod-exp.pages.dev/LdP9SIHHkWw/"
+ },
+ {
+  "id": "MM4RqTr2pPg",
+  "title": "Isabella Weber 的生活可负担性议程愿景｜Odd Lots",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Isabella Weber",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 3026,
+  "topics": [
+   "宏观经济",
+   "政治与社会",
+   "能源与电网"
+  ],
+  "url": "https://pod-exp.pages.dev/MM4RqTr2pPg/"
+ },
+ {
   "id": "TbKkN1cesTo",
   "title": "一场关于 AI 现状的坦诚对话",
   "channel": "Dwarkesh Patel",
@@ -15,6 +163,122 @@
    "未来社会"
   ],
   "url": "https://pod-exp.pages.dev/TbKkN1cesTo/"
+ },
+ {
+  "id": "Uao-u3KXLY0",
+  "title": "Patrick Boyle：华尔街正在奖赏腐败（原因在此）",
+  "channel": "Prof G Markets",
+  "guests": "Patrick Boyle",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 3933,
+  "topics": [
+   "投资",
+   "人工智能",
+   "半导体",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/Uao-u3KXLY0/"
+ },
+ {
+  "id": "cYcYfM9Mvwo",
+  "title": "为什么 Cloudflare 变成了一家新型 AI 实验室（Neolab）｜Michelle Chen，Cloudflare",
+  "channel": "AI Engineer",
+  "guests": "Michelle Chen",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 1205,
+  "topics": [
+   "AI 基础设施",
+   "AI 智能体",
+   "云基础设施",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/cYcYfM9Mvwo/"
+ },
+ {
+  "id": "k8XXlLFrpeg",
+  "title": "Ruchir Sharma：为什么世界押注美国｜播客｜In Good Company",
+  "channel": "Norges Bank Investment Management",
+  "guests": "Ruchir Sharma",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 1910,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/k8XXlLFrpeg/"
+ },
+ {
+  "id": "kTOt1xhkweM",
+  "title": "一家利润率 50% 的医疗生意……背后有什么猫腻？",
+  "channel": "Acquisitions Anonymous Podcast",
+  "guests": "",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 2498,
+  "topics": [
+   "商业分析",
+   "创业与经营",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/kTOt1xhkweM/"
+ },
+ {
+  "id": "mJmOAvWHxaE",
+  "title": "为超高净值家族管理 3000 亿美元｜《Masters in Business》与 Holly MacDonald 对谈",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Holly MacDonald",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 4088,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "心理与关系",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/mJmOAvWHxaE/"
+ },
+ {
+  "id": "nTpZ8ptisHI",
+  "title": "亿万富豪 David Booth：打造万亿美元投资机构，以及为何选股会毁掉财富",
+  "channel": "How I Invest Podcast",
+  "guests": "David Booth",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 2756,
+  "topics": [
+   "投资",
+   "量化投资",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/nTpZ8ptisHI/"
+ },
+ {
+  "id": "uGH08bOB1O0",
+  "title": "六大压力源",
+  "channel": "The Alpha Exchange",
+  "guests": "",
+  "published": "2026-11-27",
+  "addedAt": "2026-11-28",
+  "updatedAt": "2026-11-28",
+  "duration": 1704,
+  "topics": [
+   "投资",
+   "期权",
+   "宏观经济",
+   "信用市场"
+  ],
+  "url": "https://pod-exp.pages.dev/uGH08bOB1O0/"
  },
  {
   "id": "2Faf7UzRGsA",

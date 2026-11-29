@@ -5,9 +5,157 @@
 <link>https://pod-exp.pages.dev/</link>
 <description>Field Notes 每日新增文章（自建 RSS）：存档冻结后新发表的篇目，只放摘要 + 原文链接（全文太长，不进 feed）；冻结前的全部篇目见 pod-exp.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 28 Nov 2026 03:58:14 +0000</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 03:05:33 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://rss-feeds-8x2.pages.dev/pod-exp-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>深入 AI 训练数据市场——Gabe Greenberg，G2i</title>
+<link>https://pod-exp.pages.dev/lCtMq8jegvo/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/lCtMq8jegvo/</guid>
+<pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+<category>Latent Space</category>
+<category>AI 基础设施</category>
+<category>人工智能</category>
+<category>商业分析</category>
+<category>创业与经营</category>
+<description>本期录于旧金山 AI Engineer CODE 现场，swyx 对话 G2i 创始人 Gabe Greenberg。G2i 为前沿实验室提供训练数据与 RL 环境，去年营收 1500 万美元、今年预计约 1 亿美元，且未拿风投。Gabe 拆解了这个只有五六个客户却急速膨胀的市场：训练任务要难到“刚好比模型领先几步”，太难变评测、太简单没价值；从业者从 6000 人零工项目换成 staff 级工程师。他还讲了实验室如何采购数据（没有 RFP、试点先行、一个研究员 60 秒能花 1000 万美元）、排他与共享数据的价格逻辑、实验室不愿自建数据团队的原因、按平均处理时长定价的方式，以及原始公司数据、机器人与 3D 世界模型、CAD/机械工程/芯片设计这些下一个需求方向，最后介绍了 G2i 的多智能体编排平台 ORC。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/lCtMq8jegvo/cover.webp" alt="" /></p>
+<p><em>Latent Space · 播出 2026-11-28 · 时长 32:22</em></p>
+<p>本期录于旧金山 AI Engineer CODE 现场，swyx 对话 G2i 创始人 Gabe Greenberg。G2i 为前沿实验室提供训练数据与 RL 环境，去年营收 1500 万美元、今年预计约 1 亿美元，且未拿风投。Gabe 拆解了这个只有五六个客户却急速膨胀的市场：训练任务要难到“刚好比模型领先几步”，太难变评测、太简单没价值；从业者从 6000 人零工项目换成 staff 级工程师。他还讲了实验室如何采购数据（没有 RFP、试点先行、一个研究员 60 秒能花 1000 万美元）、排他与共享数据的价格逻辑、实验室不愿自建数据团队的原因、按平均处理时长定价的方式，以及原始公司数据、机器人与 3D 世界模型、CAD/机械工程/芯片设计这些下一个需求方向，最后介绍了 G2i 的多智能体编排平台 ORC。</p>
+<h2>章节</h2><ul><li>0:00 训练任务该设多难？</li><li>0:17 G2i 卖给前沿实验室的是什么</li><li>2:43 从人工标注到专家级工程</li><li>5:19 从招聘工程师到造训练数据</li><li>6:47 任务、种子数据与验证器</li><li>8:04 G2i 怎么筛能做智能体活儿的工程师</li><li>12:05 工程师筛选（续）</li><li>12:26 前沿实验室怎么买训练数据</li><li>16:24 这个市场有多大？</li><li>18:45 共享数据、排他与自建团队</li><li>22:17 实验室怎么给训练数据做预算和定价</li><li>24:54 公司原始数据的市场</li><li>27:44 需求下一步去哪</li><li>30:30 G2i 与 ORC</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/lCtMq8jegvo/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Vinh Tran｜代币化正在重塑市场运作方式（超级周期论）</title>
+<link>https://pod-exp.pages.dev/JdTec9Uqq4o/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/JdTec9Uqq4o/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>The Rollup</category>
+<category>加密与 Web3</category>
+<category>金融基础设施</category>
+<category>投资</category>
+<description>本期《Convergence》节目在伦敦 Breakpoint 大会现场录制，由 The Rollup 的 Robbie 与 Strata Media 的 Jackie 共同主持，邀请 WisdomTree Onchain 数字资产业务拓展副总监 Vinh Tran 探讨代币化如何重塑金融市场。Vinh 分享了 WisdomTree 将货币市场基金、股票指数、固定收益及资产配置等全套代币化基金产品引入 Solana 的动因与公链筛选标准，指出链上参与方正从“加密原生”转向“稳定币原生”，涵盖传统资管、对冲基金乃至实体制造与农业企业。围绕“链上美元留存”与机构痛点，他提出“分发渠道+链上可用性”的双轮战略：一方面通过自有过户代理（TA）和经纪交易商实现垂直整合，借由 BitGo、MoonPay 等第三方分发网络将受监管美债与证券产品送达全球更多钱包；另一方面推动代币化货币市场基金作为收益型抵押品及 7×24 小时支付与资金归集工具……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/JdTec9Uqq4o/cover.webp" alt="" /></p>
+<p><em>The Rollup · 播出 2026-11-28 · 时长 24:19</em></p>
+<p>本期《Convergence》节目在伦敦 Breakpoint 大会现场录制，由 The Rollup 的 Robbie 与 Strata Media 的 Jackie 共同主持，邀请 WisdomTree Onchain 数字资产业务拓展副总监 Vinh Tran 探讨代币化如何重塑金融市场。Vinh 分享了 WisdomTree 将货币市场基金、股票指数、固定收益及资产配置等全套代币化基金产品引入 Solana 的动因与公链筛选标准，指出链上参与方正从“加密原生”转向“稳定币原生”，涵盖传统资管、对冲基金乃至实体制造与农业企业。围绕“链上美元留存”与机构痛点，他提出“分发渠道+链上可用性”的双轮战略：一方面通过自有过户代理（TA）和经纪交易商实现垂直整合，借由 BitGo、MoonPay 等第三方分发网络将受监管美债与证券产品送达全球更多钱包；另一方面推动代币化货币市场基金作为收益型抵押品及 7×24 小时支付与资金归集工具……</p>
+<h2>章节</h2><ul><li>0:02 开场与 Solana 生态布局</li><li>4:02 从加密原生到稳定币原生经济</li><li>8:04 链上收益抵押品与无感支付</li><li>12:05 稳定币规模波动与互补关系</li><li>16:06 品牌重塑与垂直整合布局</li><li>20:06 最大瓶颈与第三方分发未来</li><li>24:07 结语与“流动性雨伞”互动</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/JdTec9Uqq4o/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>比特币跌了 50%。现在终于到了买入时机吗？（对话嘉宾：Eric Balchunas 与 James Seyffart）</title>
+<link>https://pod-exp.pages.dev/hS93L8GGtBo/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/hS93L8GGtBo/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>WOLF Financial</category>
+<category>加密与 Web3</category>
+<category>投资</category>
+<category>宏观经济</category>
+<category>金融基础设施</category>
+<description>本期 WOLF Financial 对谈彭博 ETF 分析师 Eric Balchunas 与 James Seyffart，聊两人本周刚上市的新书《Both Sides of the Coin》。写书动机是帮读者“最小化遗憾”：比特币距高点跌约 50%，但过去五年黄金翻倍、比特币只涨 8%——因为它才 18 岁，波动率高、与美股相关性仍有 30%–40%，更像一张“价值存储的看涨期权”，而非黄金那样的成熟避险资产。两人谈到货币贬值与印钞这个“过去 50 年最被低估的问题”、加密被政治化的过程、机构对量子计算的担忧、Larry Fink 被“橙化”的十步历程、币安巨额黑客事件与 ETF 冷存储的安全性，以及这本书适合谁读。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/hS93L8GGtBo/cover.webp" alt="" /></p>
+<p><em>WOLF Financial · 播出 2026-11-28 · 时长 43:49</em></p>
+<p>本期 WOLF Financial 对谈彭博 ETF 分析师 Eric Balchunas 与 James Seyffart，聊两人本周刚上市的新书《Both Sides of the Coin》。写书动机是帮读者“最小化遗憾”：比特币距高点跌约 50%，但过去五年黄金翻倍、比特币只涨 8%——因为它才 18 岁，波动率高、与美股相关性仍有 30%–40%，更像一张“价值存储的看涨期权”，而非黄金那样的成熟避险资产。两人谈到货币贬值与印钞这个“过去 50 年最被低估的问题”、加密被政治化的过程、机构对量子计算的担忧、Larry Fink 被“橙化”的十步历程、币安巨额黑客事件与 ETF 冷存储的安全性，以及这本书适合谁读。</p>
+<h2>章节</h2><ul><li>0:02 现在终于到了买入比特币的时机吗？</li><li>2:57 为什么黄金碾压比特币</li><li>4:57 为什么比特币就是不死</li><li>7:13 印钞真正的问题</li><li>9:55 比特币腰斩是买入机会吗？</li><li>12:19 为什么投资者仍然怀疑加密资产</li><li>14:36 政治如何分裂了加密行业</li><li>16:28 比特币没有现金流的问题</li><li>18:07 未来十年比特币的多空情景</li><li>21:24 量子计算是比特币最大的威胁吗？</li><li>22:50 比特币的两大长期优势</li><li>25:32 是什么让 Eric 改变了对比特币的看法？</li><li>27:35 贝莱德 CEO 如何变成比特币信徒</li><li>29:15 投资者该担心美国国债吗？</li><li>31:00 是谁说服 Larry Fink 接受比特币的？</li><li>32:14 彭博早期加密报道幕后</li><li>33:45 聊聊他们的比特币新书</li><li>35:55 比特币 ETF 比直接持有比特币更安全吗？</li><li>38:55 每个投资者都该了解的加密知识</li><li>42:56 尾声：书已上市</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/hS93L8GGtBo/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Black Hat USA 2026 ｜ 超越 Seccomp：打破并重建面向微服务的系统调用过滤</title>
+<link>https://pod-exp.pages.dev/4WAqCqWb-SY/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/4WAqCqWb-SY/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>Black Hat</category>
+<category>云基础设施</category>
+<category>开源软件</category>
+<category>科技趋势</category>
+<description>Black Hat USA 2026 简报，来自仁川国立大学与檀国大学的研究者指出现有容器系统调用过滤的三个结构性盲区：其一，seccomp 的无状态静态过滤认不出"合法调用排成的恶意序列"，演示中 Log4j 利用链在 profile 放行下拿到反向 shell；其二，基于 SIGKILL 的响应式终止有延迟，write、sendto、kill 等调用可在进程被杀前于内核中完成，进程死了、文件已被改；其三，Operator 异步下发策略与容器启动并行，留下约一秒级初始化空窗，攻击脚本在容器刚创建时即可读到密码文件。对应方案是一套有状态系统调用防御：用 eBPF map 以 O(1) 开销跟踪线程级调用序列并实时切断异常跳转；用 LSM-BPF 在内联钩子里直接返回错误码，抢在生效前拦截；用 OCI prestart 钩子在容器启动前原子化安装策略，消除竞态空窗。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/4WAqCqWb-SY/cover.webp" alt="" /></p>
+<p><em>Black Hat · 播出 2026-11-27 · 时长 21:22</em></p>
+<p>Black Hat USA 2026 简报，来自仁川国立大学与檀国大学的研究者指出现有容器系统调用过滤的三个结构性盲区：其一，seccomp 的无状态静态过滤认不出"合法调用排成的恶意序列"，演示中 Log4j 利用链在 profile 放行下拿到反向 shell；其二，基于 SIGKILL 的响应式终止有延迟，write、sendto、kill 等调用可在进程被杀前于内核中完成，进程死了、文件已被改；其三，Operator 异步下发策略与容器启动并行，留下约一秒级初始化空窗，攻击脚本在容器刚创建时即可读到密码文件。对应方案是一套有状态系统调用防御：用 eBPF map 以 O(1) 开销跟踪线程级调用序列并实时切断异常跳转；用 LSM-BPF 在内联钩子里直接返回错误码，抢在生效前拦截；用 OCI prestart 钩子在容器启动前原子化安装策略，消除竞态空窗。</p>
+<h2>章节</h2><ul><li>0:11 开场与背景：容器环境中的系统调用安全</li><li>4:14 现有过滤机制的三个结构性盲区</li><li>8:15 攻击演示：Log4j 绕过无状态过滤</li><li>12:16 延迟终止与初始化空窗；有状态防御思路</li><li>16:18 LSM-BPF 内联拦截与 OCI 原子策略安装</li><li>20:19 要点总结与答疑</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/4WAqCqWb-SY/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>最狂暴的一年｜TCAF 270</title>
+<link>https://pod-exp.pages.dev/5QjFw4dyKvg/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/5QjFw4dyKvg/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>The Compound</category>
+<category>投资</category>
+<category>交易</category>
+<category>加密与 Web3</category>
+<category>Degen</category>
+<description>本期《The Compound and Friends》（第 270 期）由 Josh Brown 与 Michael Batnick 主持，邀请彭博行业研究（Bloomberg Intelligence）高级 ETF 分析师 Eric Balchunas 与 James Seyffart 做客。四人围绕近期美股与 AI 板块的剧烈震荡展开深度讨论：从英伟达 CEO 黄仁勋闪电解雇又在周一盘前火速复职的戏剧性风波，剖析媒体调查报道的双重标准以及 AI 领域“开放权重模型”与“闭源前沿实验室”背后重合于政治光谱的路线暗战；进而复盘 AI 热门股高达 30%–77% 的惨烈回撤，揭示今年科技板块盈利暴增 76% 而市盈率却大幅压缩 43% 的罕见背离。在 ETF 行业层面，嘉宾通过资金流向数据展现了“先锋派”长期定投者与“赌徒派”三倍杠杆日内交易者的两极共存，探讨了“杰克·博格悖论”、NBA 球队指数期货 ETF 等激进产品创新边界……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/5QjFw4dyKvg/cover.webp" alt="" /></p>
+<p><em>The Compound · 播出 2026-11-27 · 时长 1:22:28</em></p>
+<p>本期《The Compound and Friends》（第 270 期）由 Josh Brown 与 Michael Batnick 主持，邀请彭博行业研究（Bloomberg Intelligence）高级 ETF 分析师 Eric Balchunas 与 James Seyffart 做客。四人围绕近期美股与 AI 板块的剧烈震荡展开深度讨论：从英伟达 CEO 黄仁勋闪电解雇又在周一盘前火速复职的戏剧性风波，剖析媒体调查报道的双重标准以及 AI 领域“开放权重模型”与“闭源前沿实验室”背后重合于政治光谱的路线暗战；进而复盘 AI 热门股高达 30%–77% 的惨烈回撤，揭示今年科技板块盈利暴增 76% 而市盈率却大幅压缩 43% 的罕见背离。在 ETF 行业层面，嘉宾通过资金流向数据展现了“先锋派”长期定投者与“赌徒派”三倍杠杆日内交易者的两极共存，探讨了“杰克·博格悖论”、NBA 球队指数期货 ETF 等激进产品创新边界……</p>
+<h2>章节</h2><ul><li>0:03 冷场开篇：尼古拉斯·凯奇、马特·达蒙与好莱坞巨星</li><li>4:03 《奥德赛》选角争议与伯特·雷诺兹的传奇往事</li><li>8:06 赞助商致辞：Nuveen 投资组合配置</li><li>9:06 欢迎 ETF 界皇室成员 Eric Balchunas 与 James Seyffart</li><li>10:35 篮球恩怨：费城 76 人与纽约尼克斯</li><li>14:17 黄仁勋闪电解雇与复职风波</li><li>18:17 媒体调查报道的动机、双重标准与政治站队</li><li>22:18 开源权重模型 vs 闭源前沿实验室的派系暗战</li><li>26:18 AI 路线之争与政治阵营的完全重合</li><li>27:17 AI 股票惨烈回撤与 ETF 资金流向：先锋派与赌徒派</li><li>31:18 杠杆 ETF 的逆向日内交易与美韩散户的赌徒基因</li><li>34:43 近期市场抛售、SPY 红色警报天量与个股宽度分化</li><li>38:45 估值压缩而非盈利坍塌的良性回调</li><li>39:10 只要盈利还在增长：科技股盈利暴增与市盈率骤降的背离</li><li>41:18 Josh 的年度最佳交易：HALO（重资产、低淘汰率）vs 贝莱德 AI ETF</li><li>45:18 金融产品的命名魔法：从备兑看涨期权到“股票溢价收益”</li><li>46:22 为什么今年股市没涨？三年暴涨后的休整与半导体权重魔咒</li><li>48:11 荒诞的金融创新：NBA 球队指数期货 ETF</li><li>50:24 ETF 行业现状：“意大利面大炮”与杰克·博格悖论</li><li>54:24 华尔街的董事会叩问：投资者需要什么，还是散户会买什么？</li><li>58:25 烟草公司 CEO 的道德困境与券商交易风险警示</li><li>1:00:03 杠杆 ETF 暴跌 810 亿美元、SEC 监管红线与归零清算机制</li><li>1:04:04 期权希腊字母的自我强化循环与散户保护争议</li><li>1:06:39 Eric 与 James 的新书：《硬币的两面》（Both Sides of the Coin）</li><li>1:10:40 绝非凭空捏造的互联网硬币</li><li>1:10:47 加密货币的下一个催化剂：法币贬值、价格动量与体育博彩分流</li><li>1:14:49 现货 ETF 如何清洗加密行业乱象与无国界资产价值</li><li>1:16:32 揭秘“蓝马蹄”（Blue Horseshoe）：实时追踪万亿主动型 ETF 机构持仓</li><li>1:20:33 美元购买力与工资涨幅的辩论：由读者担任陪审团</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/5QjFw4dyKvg/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>AI 是不是太悲观？另外，黄仁勋重返 NVIDIA</title>
+<link>https://pod-exp.pages.dev/8zo0sFIhTPI/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/8zo0sFIhTPI/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>IBM Technology</category>
+<category>人工智能</category>
+<category>AI 基础设施</category>
+<category>AI 研究</category>
+<category>AI 安全</category>
+<description>本期《专家混谈》从黄仁勋短暂离开又迅速复职谈起，分析 NVIDIA 的芯片供应集中风险、公司对创始人的依赖，以及开放模型和开发者生态为何构成护城河。随后，嘉宾解释微软“许可权重”模型如何在闭源与开放权重之间提供企业方案，并讨论微调的用途、成本、灾难性遗忘和 RAG 的取舍。最后，节目聚焦牛津大学关于 AI 世界观的研究：模型比人更悲观、彼此观点更一致，可能与后训练和系统提示词有关。讨论延伸到人类价值对齐、模型间的思想多样性、RLHF 的短期反馈，以及我们是否需要会挑战用户观点的 AI。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/8zo0sFIhTPI/cover.webp" alt="" /></p>
+<p><em>IBM Technology · 播出 2026-11-27 · 时长 33:39</em></p>
+<p>本期《专家混谈》从黄仁勋短暂离开又迅速复职谈起，分析 NVIDIA 的芯片供应集中风险、公司对创始人的依赖，以及开放模型和开发者生态为何构成护城河。随后，嘉宾解释微软“许可权重”模型如何在闭源与开放权重之间提供企业方案，并讨论微调的用途、成本、灾难性遗忘和 RAG 的取舍。最后，节目聚焦牛津大学关于 AI 世界观的研究：模型比人更悲观、彼此观点更一致，可能与后训练和系统提示词有关。讨论延伸到人类价值对齐、模型间的思想多样性、RLHF 的短期反馈，以及我们是否需要会挑战用户观点的 AI。</p>
+<h2>章节</h2><ul><li>0:01 开场</li><li>1:16 黄仁勋重返 NVIDIA</li><li>5:19 NVIDIA 的开发者生态</li><li>8:42 微软的“许可权重”模型</li><li>12:44 微调的好处与代价</li><li>16:46 微调适用的具体场景</li><li>18:24 AI 模型有世界观吗？</li><li>22:28 模型的哲学观与人的差异</li><li>26:28 世界观、分歧与对齐</li><li>30:31 模型该不该反驳我们？</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/8zo0sFIhTPI/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>EP 62 $WING 所有核心指标均不及预期却依然暴涨｜对话 Sean Snelder 与 Hugh Anderson</title>
+<link>https://pod-exp.pages.dev/I-Q6fe1yY78/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/I-Q6fe1yY78/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>Pitch The PM</category>
+<category>投资</category>
+<category>商业分析</category>
+<category>交易</category>
+<description>本期节目是《Pitch The PM》首期由研究实习生主导制作并推介标的的节目。刚从南加州大学（USC）毕业的研究实习生 Sean Snelder 复盘了他在 8 月份以 115 美元建仓、并在 100 美元和 95 美元加仓做多连锁炸鸡品牌 Wingstop（$WING）的实战经历。他最初看多的核心逻辑是 Club Wingstop 会员体系和“智能厨房”（Smart Kitchen）将带动同店销售额（SSS）迎来拐点。然而三季报公布时，他所跟踪的同店销售和门店扩张等核心运营指标（KPI）全线不及预期，但股价不仅在财报当天大涨 12%，更在随后一路飙升至最高 43% 的累计涨幅。 拥有 15 年对冲基金投资组合经理经验（曾任职于 Point72、瑞士隆奥和 Stadia Capital）、独立分析师发展中心（ICAD）创始人 Hugh Anderson，带领 Sean 穿透表层 KPI，从商业模式第一性原理拆解了这波行情的真正……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/I-Q6fe1yY78/cover.webp" alt="" /></p>
+<p><em>Pitch The PM · 播出 2026-11-27 · 时长 42:57</em></p>
+<p>本期节目是《Pitch The PM》首期由研究实习生主导制作并推介标的的节目。刚从南加州大学（USC）毕业的研究实习生 Sean Snelder 复盘了他在 8 月份以 115 美元建仓、并在 100 美元和 95 美元加仓做多连锁炸鸡品牌 Wingstop（$WING）的实战经历。他最初看多的核心逻辑是 Club Wingstop 会员体系和“智能厨房”（Smart Kitchen）将带动同店销售额（SSS）迎来拐点。然而三季报公布时，他所跟踪的同店销售和门店扩张等核心运营指标（KPI）全线不及预期，但股价不仅在财报当天大涨 12%，更在随后一路飙升至最高 43% 的累计涨幅。 拥有 15 年对冲基金投资组合经理经验（曾任职于 Point72、瑞士隆奥和 Stadia Capital）、独立分析师发展中心（ICAD）创始人 Hugh Anderson，带领 Sean 穿透表层 KPI，从商业模式第一性原理拆解了这波行情的真正……</p>
+<h2>章节</h2><ul><li>0:02 冷开场与节目导语</li><li>0:56 Sean 的自我介绍与做多 WING 的逻辑</li><li>1:21 Hugh Anderson：15 年基金经理生涯与创立 ICAD</li><li>2:15 建仓价位：115 美元入场，100 与 95 美元加仓</li><li>2:32 发现过程：Jersey Mike's 的 IPO 与配对交易</li><li>3:51 核心看多逻辑：股价回撤约 80%，同店销售即将迎来拐点</li><li>4:14 看多催化剂：Club Wingstop 会员体系与智能厨房（Smart Kitchen）</li><li>6:08 三季报各项指标不及预期，股价却最高暴涨 43%</li><li>7:30 因错误的理由看对方向</li><li>8:14 业务结构：美国本土与国际占比 85/15，98% 为加盟店</li><li>9:27 Wingstop 的盈利方式：6% 特许权使用费与 5.5% 广告基金</li><li>9:55 作为测试市场的直营店</li><li>10:18 为什么这套商业模式足够轻资产</li><li>10:46 单店经济模型：1.4 年回本周期</li><li>11:59 同店销售为何先暴涨、后反转</li><li>12:30 现金回报率对比：Jersey Mike's、麦当劳与肯德基</li><li>12:54 拆解 43% 涨幅：同行表现、Beta 与空头回补</li><li>14:32 面向 2027 年的 EBITDA 预期下调</li><li>15:40 支撑增长的加盟商单店经济模型</li><li>16:45 市场真正定价的是尾部风险的宽度</li><li>17:34 加盟商现金流稳住持平，尾部风险随之收敛</li><li>19:24 隐含股权折现率一路下穿债权收益率</li><li>20:45 为什么加盟商青睐 Wingstop</li><li>21:47 现金流得以保全的真正原因：鸡肉成本下降</li><li>23:39 用股权折现率替代传统估值倍数</li><li>26:43 Sean 在四季度重点关注的指标</li><li>28:26 4.32 亿美元到期债务与再融资</li><li>29:02 管理层激励机制与四季度的“出清季”</li><li>31:15 会员与促销活动对加盟商利润率的挤压</li><li>31:56 一家公司，两套生意：美国本土与国际市场</li><li>34:36 原先的看多逻辑有哪些依然成立</li><li>35:40 国际业务：下一步的研究重点</li><li>37:13 专家访谈纪要与肯德基（KFC）海外对标</li><li>39:27 ROIC 考核激励与股票回购为何可能放缓</li><li>41:47 Sean 的复盘收获与总结</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/I-Q6fe1yY78/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>《The Altruists》到底有没有拍对哪怕一件事？FTX 前首席运营官表示：基本没有</title>
+<link>https://pod-exp.pages.dev/LdP9SIHHkWw/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/LdP9SIHHkWw/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>Unchained</category>
+<category>加密与 Web3</category>
+<category>创业与经营</category>
+<category>消费与文化</category>
+<description>Netflix 新上线的 FTX 题材迷你剧《The Altruists》（《利他主义者》）在加密社区引发广泛批评。本期节目中，在剧中被塑造为角色之一的 FTX 前首席运营官、现任 Pacifica 联合创始人 Constance Wang 做客 Laura Shin 的播客，将剧情与她的亲身经历逐一对照。Constance 指出，该剧将核心主线建立在 Sam Bankman-Fried（SBF）与 Caroline Ellison 的恋情之上，而她与许多同事在破产后看新闻才知晓这段关系；剧集还将私下害羞温和的 Caroline 塑造成幕后主脑，甚至颠倒了向 Genesis 提供七版篡改资产负债表、Gary Wang 编写后门等核心事实的罪责归属，把 SBF 演成随波逐流者。此外，两人严厉批评了剧集将赵长鹏（CZ）刻画为诱导欺诈的“香港黑帮罪犯”、将 Gary Wang 刻画为渴望犯罪合群的刻板亚裔，以及演员模仿 Constan……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/LdP9SIHHkWw/cover.webp" alt="" /></p>
+<p><em>Unchained · 播出 2026-11-27 · 时长 43:12</em></p>
+<p>Netflix 新上线的 FTX 题材迷你剧《The Altruists》（《利他主义者》）在加密社区引发广泛批评。本期节目中，在剧中被塑造为角色之一的 FTX 前首席运营官、现任 Pacifica 联合创始人 Constance Wang 做客 Laura Shin 的播客，将剧情与她的亲身经历逐一对照。Constance 指出，该剧将核心主线建立在 Sam Bankman-Fried（SBF）与 Caroline Ellison 的恋情之上，而她与许多同事在破产后看新闻才知晓这段关系；剧集还将私下害羞温和的 Caroline 塑造成幕后主脑，甚至颠倒了向 Genesis 提供七版篡改资产负债表、Gary Wang 编写后门等核心事实的罪责归属，把 SBF 演成随波逐流者。此外，两人严厉批评了剧集将赵长鹏（CZ）刻画为诱导欺诈的“香港黑帮罪犯”、将 Gary Wang 刻画为渴望犯罪合群的刻板亚裔，以及演员模仿 Constan……</p>
+<h2>章节</h2><ul><li>0:02 开场与嘉宾介绍</li><li>2:00 Constance 与前 FTX 同事如何一起熬过《The Altruists》</li><li>6:00 剧集对 SBF 精神状态与日常举止的失真刻画</li><li>7:08 为什么 Constance 认识的 Caroline 与剧集版本截然不同</li><li>10:41 为什么 Constance 认为 Madison Hu 对她的演绎充满了刻板印象</li><li>14:43 剧组为何不接触真实当事人以及大众商业化考量</li><li>15:42 赞助商广告：Arch Lending 加密货币抵押贷款再融资</li><li>16:28 黑色星期五特惠：Unchained Premium 六折订阅</li><li>17:10 Constance 在 FTX 与 Alameda 内部亲眼所见的 SBF 与 Caroline</li><li>21:11 剧集如何把一切主意推给旁人而将 SBF 演成随波逐流者</li><li>22:55 为什么 Constance 与 Laura 认为剧集对 CZ 和 Gary Wang 的刻画带有种族歧视</li><li>26:58 荒谬的“主动承认泄密”剧情与刻板的极客生活描写</li><li>31:00 剧集替 SBF 卸责的“阴谋论”与剧组的调查缺失</li><li>35:02 剧集小结与话题过渡</li><li>35:08 FTX 的工作经历在崩盘后如何塑造了 Constance 的生活与事业</li><li>39:08 面对网络负面评价的心态与过渡</li><li>39:21 SBF 被引渡回美国前 Constance 与他的最后一次对话</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/LdP9SIHHkWw/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Isabella Weber 的生活可负担性议程愿景｜Odd Lots</title>
+<link>https://pod-exp.pages.dev/MM4RqTr2pPg/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/MM4RqTr2pPg/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>Bloomberg Podcasts</category>
+<category>宏观经济</category>
+<category>政治与社会</category>
+<category>能源与电网</category>
+<description>“生活可负担性（affordability）”已成为当下全球政治最核心的关键词。在本期《Odd Lots》播客中，主持人 Tracy Alloway 和 Joe Weisenthal 对话马萨诸塞大学经济学教授、《反法西斯经济学：捍卫可负担性、尊严与民主》作者 Isabella Weber，深入探讨为何宏观经济指标与民众的真实生活体感出现严重背离，以及政府应如何构建一套切实可行的可负担性施政纲领。 Weber 指出，传统的消费者物价指数（CPI）本质上是按消费金额赋权的“富豪加权指数”，掩盖了底层民众在住房、食品、能源等基本生活必需品上面临的剧烈价格挤压。为此，她提出“基本生活必需品经济学”框架：在短期内，通过公用事业阶梯定价（如德国天然气价格刹车）、商超基本食品篮子稳价协议（如墨西哥模式）以及缓冲库存与价格上下限机制提供即时纾困；在长期内，通过设立国家电力局、国家投资局等超越单一选举周期的公共机构推进电网与可再生能源供给扩建，……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/MM4RqTr2pPg/cover.webp" alt="" /></p>
+<p><em>Bloomberg Podcasts · 播出 2026-11-27 · 时长 50:26</em></p>
+<p>“生活可负担性（affordability）”已成为当下全球政治最核心的关键词。在本期《Odd Lots》播客中，主持人 Tracy Alloway 和 Joe Weisenthal 对话马萨诸塞大学经济学教授、《反法西斯经济学：捍卫可负担性、尊严与民主》作者 Isabella Weber，深入探讨为何宏观经济指标与民众的真实生活体感出现严重背离，以及政府应如何构建一套切实可行的可负担性施政纲领。 Weber 指出，传统的消费者物价指数（CPI）本质上是按消费金额赋权的“富豪加权指数”，掩盖了底层民众在住房、食品、能源等基本生活必需品上面临的剧烈价格挤压。为此，她提出“基本生活必需品经济学”框架：在短期内，通过公用事业阶梯定价（如德国天然气价格刹车）、商超基本食品篮子稳价协议（如墨西哥模式）以及缓冲库存与价格上下限机制提供即时纾困；在长期内，通过设立国家电力局、国家投资局等超越单一选举周期的公共机构推进电网与可再生能源供给扩建，……</p>
+<h2>章节</h2><ul><li>0:00 可负担性政治</li><li>2:46 为什么生活可负担性在全球引发共鸣</li><li>4:17 选举究竟是不是围绕可负担性展开的争论</li><li>6:55 CPI 的缺陷：为什么总体通胀指标会误导人</li><li>9:01 政策方案：短期纾困与长期供给建设</li><li>13:04 政策方案：短期纾困与长期供给建设（续）</li><li>17:04 政策方案：短期纾困与长期供给建设（二）</li><li>18:39 回应供给侧顾虑与反思加息工具</li><li>21:48 税收与政治意愿</li><li>25:52 税收与政治意愿（续）</li><li>27:37 长期规划的制度能力</li><li>31:38 长期规划的制度能力（续）</li><li>33:06 “体感温差（Vibes）”之争：为什么民众情绪与宏观数据背离</li><li>37:10 “体感温差（Vibes）”之争：为什么民众情绪与宏观数据背离（续）</li><li>37:12 中国：市场竞争与价格管理</li><li>41:16 中国：市场竞争与价格管理（续）</li><li>43:17 重建国家能力与民主信任</li><li>47:17 重建国家能力与民主信任（续）</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/MM4RqTr2pPg/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
 <item>
 <title>一场关于 AI 现状的坦诚对话</title>
 <link>https://pod-exp.pages.dev/TbKkN1cesTo/</link>
@@ -24,6 +172,122 @@
 <p>本期节目中，主持人 Dwarkesh Patel 邀请 Google DeepMind 研究员 Ege Erdil 与 AI Futures Project 作者 Daniel Kokotajlo 展开了一场罕见坦诚的对话。两人围绕 2029 年前出现超级智能的概率展开交锋：Daniel 认为 AI 研发有望在 2027 年实现完全自动化并触发智能爆炸（概率超 50%），而 Ege 则对“纯软件奇点”持保留态度（概率约 20%）。尽管概率估计不同，双方均认为人类社会仍处于对技术变革的集体否认之中，缺乏理性审议与应对计划，且美国对华强硬立场正在破坏未来达成全球协调条约的前景。两人还深入辩论了对齐难度、超级智能究竟更像“后代”还是“入侵者”、当前 AI 的“友善”表现是否可靠、能力进步的锯齿状分布（如数学飞跃与长上下文/执行力的滞后），以及机器学习研究的“验证成本”如何制约自动化进程。</p>
 <h2>章节</h2><ul><li>0:00 2029 年前会出现超级智能吗？</li><li>4:02 概率分歧不大，但质变风险同样成立</li><li>4:31 为什么 Ege 认为现在暂停还为时过早</li><li>8:32 暂停过早会阻碍公众形成理性认知</li><li>13:43 Ege：现在还不到减速的时候</li><li>13:46 对华强硬立场为什么极其危险</li><li>17:50 赢下竞赛之后又该如何？</li><li>19:30 人们处于否认之中，因此根本没有计划</li><li>23:35 金融界与硅谷的认知裂痕</li><li>27:38 没有理性审议，就像历史上的战争决策一样失控</li><li>29:41 不对齐本身会拖慢递归自我改进吗？</li><li>33:45 现有的对齐手段只是“把数字压下去”吗？</li><li>37:48 蜂群互相欺骗，就像苏联搞科研一样</li><li>40:52 超级智能更像“后代”还是“入侵者”？</li><li>44:55 心智架构不同与权力失衡的现实</li><li>48:51 默认情况下 AI 会在意人类吗？</li><li>52:39 AI 变得更强大之后，还会这么“友善”吗？</li><li>56:41 权力集中、浅层价值观与 Antithesis 赞助插播</li><li>1:00:44 Antithesis 混沌测试介绍</li><li>1:01:08 人们在刻意否认 AI 如今已经有多强</li><li>1:05:10 经验溢价暴跌与 2027 年的能力跃迁</li><li>1:09:03 对 2027 年的预测：营收、研究自动化与具身任务</li><li>1:13:06 为什么全面自动化还要 15 年？</li><li>1:17:06 锯齿状的能力边界与 METR 时间跨度基准的失效</li><li>1:21:09 为什么剪辑播客和写小说进展慢得多？</li><li>1:23:41 AI 研究真的是“可验证领域”吗？</li><li>1:27:44 泛化能力、通用智能与 Anthropic 的算力乘数图表</li><li>1:31:45 透明度、国家安全与公共讨论的缺位</li><li>1:35:45 结语</li></ul>
 <p>全文：<a href="https://pod-exp.pages.dev/TbKkN1cesTo/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Patrick Boyle：华尔街正在奖赏腐败（原因在此）</title>
+<link>https://pod-exp.pages.dev/Uao-u3KXLY0/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/Uao-u3KXLY0/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>Prof G Markets</category>
+<category>投资</category>
+<category>人工智能</category>
+<category>半导体</category>
+<category>商业分析</category>
+<description>本期《Prof G Markets》中，主持人 Ed Elson 对话伦敦国王学院教授、基金经理 Patrick Boyle，深度剖析近期震动华尔街的多起焦点事件。针对黄仁勋（Jensen Huang）在深陷间谍与芯片走私丑闻一周后重返英伟达 CEO 岗位并带动股价单日暴涨 30% 一事，Boyle 指出，市场并非在为管理能力定价，而是在为白宫干预所赋予的“腐败豁免权”定价；这种政商勾结虽能在短期内推高股价，却在侵蚀美国资本市场赖以享受估值溢价的法治与公司治理根基。围绕 Anthropic 破发及高达 1.3 万亿美元的估值，双方探讨了 AI 巨头从轻资产软件模式向重资产基建模式的剧变，以及盈利路径不明对明年 OpenAI 融资的连锁冲击。此外，Boyle 结合“盈利泡沫”视角解读了近期芯片股回调，剖析了比特币跌破 6 万美元背后的“金融虚无主义”，点评了 SpaceX 与特斯拉潜在合并案的资本逻辑，并在展望 2027 年时指出……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/Uao-u3KXLY0/cover.webp" alt="" /></p>
+<p><em>Prof G Markets · 播出 2026-11-27 · 时长 1:05:33</em></p>
+<p>本期《Prof G Markets》中，主持人 Ed Elson 对话伦敦国王学院教授、基金经理 Patrick Boyle，深度剖析近期震动华尔街的多起焦点事件。针对黄仁勋（Jensen Huang）在深陷间谍与芯片走私丑闻一周后重返英伟达 CEO 岗位并带动股价单日暴涨 30% 一事，Boyle 指出，市场并非在为管理能力定价，而是在为白宫干预所赋予的“腐败豁免权”定价；这种政商勾结虽能在短期内推高股价，却在侵蚀美国资本市场赖以享受估值溢价的法治与公司治理根基。围绕 Anthropic 破发及高达 1.3 万亿美元的估值，双方探讨了 AI 巨头从轻资产软件模式向重资产基建模式的剧变，以及盈利路径不明对明年 OpenAI 融资的连锁冲击。此外，Boyle 结合“盈利泡沫”视角解读了近期芯片股回调，剖析了比特币跌破 6 万美元背后的“金融虚无主义”，点评了 SpaceX 与特斯拉潜在合并案的资本逻辑，并在展望 2027 年时指出……</p>
+<h2>章节</h2><ul><li>0:02 预告（Preview）</li><li>1:01 对话 Patrick Boyle（Interview with Patrick Boyle）</li><li>2:13 你怎么看英伟达最近发生的一切？（What’s your reaction to everything that has happened with Nvidia?）</li><li>4:12 你怎么看黄仁勋回归？（What is your view on the return of Jensen Huang?）</li><li>6:25 这些隐患难道不会继续压制股价、最终损害股东利益吗？（Won’t these factors continue to pressure the stock and eventually hurt shareholders?）</li><li>10:27 短期腐败溢价与长期制度效率（Won’t these factors continue to pressure the stock and eventually hurt shareholders?）</li><li>11:16 董事会难道没有忽视房间里那头随时会反噬的大象吗？（Are they not ignoring that massive elephant in the room that might come back to bite them?）</li><li>15:16 监管阴云、资本成本与超级投票权（Are they not ignoring that massive elephant in the room that might come back to bite them?）</li><li>17:23 为什么创始人和董事会的冲突越演越烈，尤其是在美国？（Why are we seeing so much conflict between founders and their boards, especially in the U.S.?）</li><li>20:02 广告插播（Ad break）</li><li>22:39 Anthropic 的上市透露出它怎样的野心，又折射出整个 AI 市场的什么现状？（What does Anthropic’s public offering tell us about its ambitions and the broader AI market?）</li><li>24:32 你怎么看 Anthropic 今天的估值？（What do you make of the Anthropic valuation today?）</li><li>27:05 如果资本市场对 Anthropic 反应冷淡，接下来面对 OpenAI 又会作何反应？（If the capital markets don't respond well to Anthropic, how will they respond to OpenAI?）</li><li>31:06 AI 巨头的资本开支重压与市场融资窗口（If the capital markets don't respond well to Anthropic, how will they respond to OpenAI?）</li><li>31:31 他们能融到足够的钱吗？（Will they be able to raise enough money?）</li><li>34:03 如果融资不及预期，OpenAI 会不会无力支撑现有的商业模式？（Could a weaker-than-expected fundraising round leave OpenAI unable to support its current business model?）</li><li>36:12 如果 OpenAI 融不到所需的资金会发生什么？它最终会被迫分拆卖身吗？（What happens if OpenAI cannot raise the money it needs? Could it eventually be forced to sell itself off in pieces?）</li><li>39:30 你怎么看那轮市场回调？（What did you make of that correction?）</li><li>42:55 你怎么看目前市场对盈利与估值的定价？（What do you make of what happened here?）</li><li>46:55 芯片卖铲人与大模型公司的估值分化（What do you make of what happened here?）</li><li>47:25 广告插播（Ad break）</li><li>48:57 你怎么看比特币今年的表现？（What do you make of what's happened with Bitcoin this year?）</li><li>51:25 如果 SpaceX 与特斯拉真的合并，对市场意味着什么？（What would it mean for the markets if the SpaceX/Tesla merger actually happens?）</li><li>55:24 SpaceX 的未来会走向何方？（What does the future look like for SpaceX?）</li><li>57:53 2026 年的市场教会了你什么？进入 2027 年你又会带上哪些体悟？（What did 2026 teach you about the markets, and what are you taking into 2027?）</li><li>1:00:21 迈入 2027 年，你重点关注的主题有哪些？（What are some themes that you're focused on going into 2027?）</li><li>1:02:06 总体而言，进入 2027 年你对股市是更偏悲观还是更偏乐观？（Generally speaking, do you feel more bearish or more bullish on stocks going into 2027?）</li><li>1:04:49 制作名单（Credits）</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/Uao-u3KXLY0/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>为什么 Cloudflare 变成了一家新型 AI 实验室（Neolab）｜Michelle Chen，Cloudflare</title>
+<link>https://pod-exp.pages.dev/cYcYfM9Mvwo/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/cYcYfM9Mvwo/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>AI Engineer</category>
+<category>AI 基础设施</category>
+<category>AI 智能体</category>
+<category>云基础设施</category>
+<category>人工智能</category>
+<description>在这场 AI Engineer Code Summit 演讲中，Cloudflare 产品总监 Michelle Chen 回顾了这家成立 16 年的边缘网络公司如何一步步演变为一家自研模型的“新型 AI 实验室（Neolab）”。Cloudflare 从全球分布式的 CDN 起步，先后构建了 Workers、Durable Objects、Containers 等计算原语，以及 KV、R2、D1 等存储原语。2023 年推出 Workers AI 时，团队曾押注“模型会变小、网络延迟将愈发关键”；然而缩放定律却推动前沿模型一路膨胀至万亿参数规模。Cloudflare 先是果断转向，于 2026 年初托管 Kimi、GLM、DeepSeek 等万亿参数大模型以补齐“智能体云（Agent Cloud）”拼图；直到 2026 年 9 月单次前向传播的“系统 1 模型（System 1 models）”兴起，才终于迎来契合边缘基础设施……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/cYcYfM9Mvwo/cover.webp" alt="" /></p>
+<p><em>AI Engineer · 播出 2026-11-27 · 时长 20:05</em></p>
+<p>在这场 AI Engineer Code Summit 演讲中，Cloudflare 产品总监 Michelle Chen 回顾了这家成立 16 年的边缘网络公司如何一步步演变为一家自研模型的“新型 AI 实验室（Neolab）”。Cloudflare 从全球分布式的 CDN 起步，先后构建了 Workers、Durable Objects、Containers 等计算原语，以及 KV、R2、D1 等存储原语。2023 年推出 Workers AI 时，团队曾押注“模型会变小、网络延迟将愈发关键”；然而缩放定律却推动前沿模型一路膨胀至万亿参数规模。Cloudflare 先是果断转向，于 2026 年初托管 Kimi、GLM、DeepSeek 等万亿参数大模型以补齐“智能体云（Agent Cloud）”拼图；直到 2026 年 9 月单次前向传播的“系统 1 模型（System 1 models）”兴起，才终于迎来契合边缘基础设施……</p>
+<h2>章节</h2><ul><li>0:14 为什么 Cloudflare 变成了一家新型 AI 实验室（Neolab）</li><li>1:44 从 CDN 到边缘基础设施</li><li>2:28 Workers 与计算原语</li><li>3:12 面向全栈应用的存储方案</li><li>3:59 Workers AI 押注小模型</li><li>4:43 模型反而越来越大</li><li>6:12 托管万亿参数大模型</li><li>7:43 只欠东风</li><li>8:27 系统 1 模型登场</li><li>9:58 48 小时训出 Clef</li><li>11:28 提取模型 Cleric</li><li>13:49 演示：排查 CI 构建失败</li><li>16:46 快 2 倍、省 72% 成本、少用 94% 的 token</li><li>17:33 大家在用它构建什么</li><li>18:16 继续向前</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/cYcYfM9Mvwo/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Ruchir Sharma：为什么世界押注美国｜播客｜In Good Company</title>
+<link>https://pod-exp.pages.dev/k8XXlLFrpeg/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/k8XXlLFrpeg/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>Norges Bank Investment Management</category>
+<category>投资</category>
+<category>宏观经济</category>
+<category>地缘政治</category>
+<description>Ruchir Sharma 回顾 AI 投资热潮，指出估值、持有、杠杆和交易过度的风险正叠加上融资成本上升与政府赤字扩张。全球资金高度集中流向美国，但美国股市已不再明显跑赢其他市场；中国吸引外资乏力、投资过剩并以出口顺差挤压其他国家制造业。印度则成为与 AI 走势相反的市场。他认为未来一年紧缩的滞后影响会推高破产与融资压力，并建议关注被冷落的全球优质股。谈到投资方法，他强调长期成功更依赖定力、承受波动和不盲从，而非堆砌分析。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/k8XXlLFrpeg/cover.webp" alt="" /></p>
+<p><em>Norges Bank Investment Management · 播出 2026-11-27 · 时长 31:50</em></p>
+<p>Ruchir Sharma 回顾 AI 投资热潮，指出估值、持有、杠杆和交易过度的风险正叠加上融资成本上升与政府赤字扩张。全球资金高度集中流向美国，但美国股市已不再明显跑赢其他市场；中国吸引外资乏力、投资过剩并以出口顺差挤压其他国家制造业。印度则成为与 AI 走势相反的市场。他认为未来一年紧缩的滞后影响会推高破产与融资压力，并建议关注被冷落的全球优质股。谈到投资方法，他强调长期成功更依赖定力、承受波动和不盲从，而非堆砌分析。</p>
+<h2>章节</h2><ul><li>0:00 开场：AI 泡沫的裂痕</li><li>4:00 政府赤字、利率与美国吸引力</li><li>8:02 中国资本流入与全球押注美国</li><li>12:03 全球债务与中国科技的落差</li><li>16:04 中国出口、印度与新一轮投资环境</li><li>20:07 全球优质股与逆势思考</li><li>24:07 投资教训、纽约与印度生活</li><li>28:08 投资者最重要的素质</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/k8XXlLFrpeg/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>一家利润率 50% 的医疗生意……背后有什么猫腻？</title>
+<link>https://pod-exp.pages.dev/kTOt1xhkweM/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/kTOt1xhkweM/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>Acquisitions Anonymous Podcast</category>
+<category>商业分析</category>
+<category>创业与经营</category>
+<category>投资</category>
+<description>本期《Acquisitions Anonymous》拆解了一家挂牌叫价 700 万美元的佛罗里达州奥兰多骨科与人身伤害（PI）多学科医疗诊所。该诊所由同一家族连续经营逾 40 年，在中佛罗里达拥有三家诊所，2025 年凭 560 万美元营收创造了 281 万美元调整后 EBITDA，利润率高达 50%。在亮眼的财务数据背后，其核心商业模式是与当地高案量人身伤害律师深度绑定，以“医疗留置权（lien-based）”模式先为事故受害者赊账诊疗，待诉讼胜诉或和解后再从赔偿金中优先回款。 三位主持人围绕这门高毛利生意展开了深入剖析：一方面探讨了中小型并购中买方遭遇卖方欺诈却无力维权的普遍困境；另一方面层层剥开该诊所的灰产激励机制（院内闭环诊断与天价账单、委托-代理错位）、私募股权利用管理服务组织（MSO）绕开牌照限制收购律所与诊所的运作手法，以及这笔交易在交割结构（股权收购面临历史欺诈连带责任、资产收购难以转移在途留置权）与营运资金上的……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/kTOt1xhkweM/cover.webp" alt="" /></p>
+<p><em>Acquisitions Anonymous Podcast · 播出 2026-11-27 · 时长 41:38</em></p>
+<p>本期《Acquisitions Anonymous》拆解了一家挂牌叫价 700 万美元的佛罗里达州奥兰多骨科与人身伤害（PI）多学科医疗诊所。该诊所由同一家族连续经营逾 40 年，在中佛罗里达拥有三家诊所，2025 年凭 560 万美元营收创造了 281 万美元调整后 EBITDA，利润率高达 50%。在亮眼的财务数据背后，其核心商业模式是与当地高案量人身伤害律师深度绑定，以“医疗留置权（lien-based）”模式先为事故受害者赊账诊疗，待诉讼胜诉或和解后再从赔偿金中优先回款。 三位主持人围绕这门高毛利生意展开了深入剖析：一方面探讨了中小型并购中买方遭遇卖方欺诈却无力维权的普遍困境；另一方面层层剥开该诊所的灰产激励机制（院内闭环诊断与天价账单、委托-代理错位）、私募股权利用管理服务组织（MSO）绕开牌照限制收购律所与诊所的运作手法，以及这笔交易在交割结构（股权收购面临历史欺诈连带责任、资产收购难以转移在途留置权）与营运资金上的……</p>
+<h2>章节</h2><ul><li>0:02 开场与并购中的卖家欺诈问题</li><li>4:04 维权困境、收益质量报告与企业破产教训</li><li>8:05 标的登场：奥兰多 50% 利润率的骨科与人身伤害诊所</li><li>12:05 人身伤害诉讼的商业模式与分成算账</li><li>16:06 挂牌亮点与扭曲的激励机制：律师与医生的利益捆绑</li><li>20:08 科罗拉多大麻处方往事与诊所的可转让性</li><li>24:09 院内闭环计费、社会价值争议与 MSO 架构</li><li>28:09 私募股权如何用 MSO 收购律所，以及营运资金的致命陷阱</li><li>32:10 真实收购成本测算、风险溢价与“懂规矩”的灰产信任</li><li>36:10 交易结构死结与三位主持人的最终表态</li><li>40:10 首尾呼应的欺诈反思与节目收尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/kTOt1xhkweM/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>为超高净值家族管理 3000 亿美元｜《Masters in Business》与 Holly MacDonald 对谈</title>
+<link>https://pod-exp.pages.dev/mJmOAvWHxaE/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/mJmOAvWHxaE/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>Bloomberg Podcasts</category>
+<category>投资</category>
+<category>宏观经济</category>
+<category>心理与关系</category>
+<category>领导力</category>
+<description>Bessemer Trust 首席执行官 Holly MacDonald 回顾了从哲学学习、摩根大通投行工作到财富管理的职业历程，并分享巴西经历如何塑造她的新兴市场投资视角。她介绍 Bessemer 从 1907 年的单一家族办公室发展为管理逾 3000 亿美元资产的机构，探讨如何通过分散配置、流动性管理和家族沟通守住代际财富。对谈还涉及美元与全球市场、固定收益、AI 的负责任应用，以及如何把财富和技术转化为长期价值。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/mJmOAvWHxaE/cover.webp" alt="" /></p>
+<p><em>Bloomberg Podcasts · 播出 2026-11-27 · 时长 1:08:08</em></p>
+<p>Bessemer Trust 首席执行官 Holly MacDonald 回顾了从哲学学习、摩根大通投行工作到财富管理的职业历程，并分享巴西经历如何塑造她的新兴市场投资视角。她介绍 Bessemer 从 1907 年的单一家族办公室发展为管理逾 3000 亿美元资产的机构，探讨如何通过分散配置、流动性管理和家族沟通守住代际财富。对谈还涉及美元与全球市场、固定收益、AI 的负责任应用，以及如何把财富和技术转化为长期价值。</p>
+<h2>章节</h2><ul><li>0:00 开场</li><li>1:23 教育与职业早期</li><li>5:23 教育与职业早期（续）</li><li>9:25 教育与职业早期（续）</li><li>13:29 教育与职业早期（续）</li><li>16:59 投资以守住财富</li><li>20:59 投资以守住财富（续）</li><li>25:01 投资以守住财富（续）</li><li>29:03 投资以守住财富（续）</li><li>33:03 投资以守住财富（续）</li><li>37:05 投资以守住财富（续）</li><li>40:46 投资中的行为错误</li><li>44:47 投资中的行为错误（续）</li><li>47:17 Bessemer 如何引入 AI</li><li>51:07 全球投资展望</li><li>55:09 全球投资展望（续）</li><li>58:50 Barry 的经典问题</li><li>1:02:52 Barry 的经典问题（续）</li><li>1:06:55 Barry 的经典问题（续）</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/mJmOAvWHxaE/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>亿万富豪 David Booth：打造万亿美元投资机构，以及为何选股会毁掉财富</title>
+<link>https://pod-exp.pages.dev/nTpZ8ptisHI/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/nTpZ8ptisHI/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>How I Invest Podcast</category>
+<category>投资</category>
+<category>量化投资</category>
+<category>创业与经营</category>
+<description>本期节目邀请到资产管理规模约达一万亿美元的 Dimensional Fund Advisors（DFA）创始人兼董事长 David Booth，回顾他从堪萨斯大学起步、在芝加哥大学师从 Eugene Fama 并受有效市场假说启发，最终离开学术界投身指数与因子投资的历程。David 分享了 DFA 为何青睐小盘股与价值股、如何在成立初期长达九年跑输标普 500 的低迷期靠“投资者教育”留住机构客户，以及如何通过灵活、耐心的交易执行提供流动性并创造超额收益。最后，他结合新书《保持冷静》探讨了拥抱不确定性、用决策质量而非短期结果评判自己、以及避免在市场下跌时恐慌离场的重要性。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/nTpZ8ptisHI/cover.webp" alt="" /></p>
+<p><em>How I Invest Podcast · 播出 2026-11-27 · 时长 45:56</em></p>
+<p>本期节目邀请到资产管理规模约达一万亿美元的 Dimensional Fund Advisors（DFA）创始人兼董事长 David Booth，回顾他从堪萨斯大学起步、在芝加哥大学师从 Eugene Fama 并受有效市场假说启发，最终离开学术界投身指数与因子投资的历程。David 分享了 DFA 为何青睐小盘股与价值股、如何在成立初期长达九年跑输标普 500 的低迷期靠“投资者教育”留住机构客户，以及如何通过灵活、耐心的交易执行提供流动性并创造超额收益。最后，他结合新书《保持冷静》探讨了拥抱不确定性、用决策质量而非短期结果评判自己、以及避免在市场下跌时恐慌离场的重要性。</p>
+<h2>章节</h2><ul><li>0:01 David Booth 如何打造万亿美元投资机构</li><li>2:41 Eugene Fama 教会他的有效市场理念</li><li>6:21 为什么分散投资胜过挑选赢家股票</li><li>8:16 投资者常犯的最大行为误区</li><li>11:32 投资者教育如何成为 Dimensional 的竞争优势</li><li>15:33 主动管理与市场有效性的悖论</li><li>16:03 主动基金经理真的能战胜市场吗？</li><li>20:05 剔除噪音与因子投资的第一性原理</li><li>21:35 为什么 Dimensional 青睐小盘股与价值股</li><li>25:35 客户为何在九年低迷期依然坚守</li><li>27:11 穿越九年低迷期的生存之道与创业压力</li><li>31:11 离开学术界：从芝大博士到指数投资先驱</li><li>35:13 Black-Scholes 期权定价模型的诞生</li><li>35:24 交易执行与提供流动性的秘密</li><li>39:25 拥抱不确定性：重看决策质量而非短期结果</li><li>43:25 过去百年美股的 96 个五年期</li><li>43:30 为什么“保持冷静”是最重要的投资技能</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/nTpZ8ptisHI/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>六大压力源</title>
+<link>https://pod-exp.pages.dev/uGH08bOB1O0/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/uGH08bOB1O0/</guid>
+<pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
+<category>The Alpha Exchange</category>
+<category>投资</category>
+<category>期权</category>
+<category>宏观经济</category>
+<category>信用市场</category>
+<description>本期是 Dean Curnutt 的单人节目。他以自创的"六大压力源"——集中度、估值、相关性、久期、通胀、政治极化——为框架讨论市场风险。核心观点：低相关性长期掩盖了其他压力源，标普成分股六个月相关性一度只有 4%，但 11 月 5 日 4% 的暴跌说明这种减震机制在杠杆驱动下可能迅速反转；AI 融资链在规模和互联结构上神似金融危机前的结构化金融，英伟达扮演"AI 的央行"，其残值担保实质是卖出 GPU 看跌期权；美国政治内战式极化让政治事件相互关联，而市场只会单点定价；通胀连续 66 个月超标，股票对利率相当于做空跨式。结论：市场与经济已成连体婴，高利率的解药可能恰恰是更高的利率。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/uGH08bOB1O0/cover.webp" alt="" /></p>
+<p><em>The Alpha Exchange · 播出 2026-11-27 · 时长 28:24</em></p>
+<p>本期是 Dean Curnutt 的单人节目。他以自创的"六大压力源"——集中度、估值、相关性、久期、通胀、政治极化——为框架讨论市场风险。核心观点：低相关性长期掩盖了其他压力源，标普成分股六个月相关性一度只有 4%，但 11 月 5 日 4% 的暴跌说明这种减震机制在杠杆驱动下可能迅速反转；AI 融资链在规模和互联结构上神似金融危机前的结构化金融，英伟达扮演"AI 的央行"，其残值担保实质是卖出 GPU 看跌期权；美国政治内战式极化让政治事件相互关联，而市场只会单点定价；通胀连续 66 个月超标，股票对利率相当于做空跨式。结论：市场与经济已成连体婴，高利率的解药可能恰恰是更高的利率。</p>
+<h2>章节</h2><ul><li>0:03 开场：市场记性、拥挤与六大压力源</li><li>4:04 低到离谱的股票相关性</li><li>8:06 11 月 5 日与 AI 融资链</li><li>12:08 英伟达：AI 的央行</li><li>16:11 Kelly 公式与政治内战</li><li>20:12 政治相关性、极化与时间风险</li><li>24:16 美联储、2027 加息预期与两组相关性</li><li>28:21 结尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/uGH08bOB1O0/">在原站阅读本篇全文</a></p>]]></content:encoded>
 </item>
 <item>
 <title>为什么 Hamid 在 Jensen 回归当天清仓 $NVDA</title>
