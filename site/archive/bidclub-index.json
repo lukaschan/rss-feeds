@@ -1,5 +1,41 @@
 [
  {
+  "slug": "valley101-2026-11-29-e262-claude",
+  "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
+  "title_alt": "Behind Claude’s Proof of the Riemann Hypothesis: AI Mathematics, Lean Verification, and the Beauty of Mathematical Research",
+  "show_id": "valley101",
+  "show": "硅谷101",
+  "lang": "ZH",
+  "date": "2026-11-29",
+  "published_at": "2026-11-29T23:00:00+00:00",
+  "duration_min": 109,
+  "url": "https://bidclub.ai/e/valley101-2026-11-29-e262-claude"
+ },
+ {
+  "slug": "latetalk-2026-11-30-191-coins",
+  "title": "191: 详解COINS和BIS算力新规：遏制中国前沿科技的三连招",
+  "title_alt": "191: COINS and BIS Compute Rules Explained: Three Moves to Contain China’s Frontier Tech",
+  "show_id": "latetalk",
+  "show": "晚点聊 LateTalk",
+  "lang": "ZH",
+  "date": "2026-11-30",
+  "published_at": "2026-11-29T22:00:00+00:00",
+  "duration_min": 103,
+  "url": "https://bidclub.ai/e/latetalk-2026-11-30-191-coins"
+ },
+ {
+  "slug": "taking-apple-building-cult-following-carl-pei-no",
+  "title": "Taking On Apple & Building a Cult Following | Carl Pei, Nothing",
+  "title_alt": "向 Apple 发起挑战，打造狂热拥趸 | Carl Pei，Nothing",
+  "show_id": "davidsenra",
+  "show": "David Senra",
+  "lang": "EN",
+  "date": "2026-11-29",
+  "published_at": "2026-11-29T13:00:03+00:00",
+  "duration_min": 68,
+  "url": "https://bidclub.ai/e/taking-apple-building-cult-following-carl-pei-no"
+ },
+ {
   "slug": "can-glp-1-market-outpace-ai-market-inside-coming",
   "title": "Longevity Update: Age Reversal Timelines, GLP-1s vs. AI, and the First Human Trials | David Sinclair",
   "title_alt": "长寿新进展：逆龄时间表、GLP-1 与 AI 的比较，以及首批人体试验 | David Sinclair",

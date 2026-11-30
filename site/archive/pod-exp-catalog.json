@@ -1,5 +1,307 @@
 [
  {
+  "id": "q8RMcxsaMeY",
+  "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
+  "channel": "硅谷101播客",
+  "guests": "刘抒睿、Yuanshan、Lin Tian",
+  "published": "2026-11-30",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 6477,
+  "topics": [
+   "数学与科学",
+   "人工智能",
+   "AI 研究",
+   "哲学与文明"
+  ],
+  "url": "https://pod-exp.pages.dev/q8RMcxsaMeY/"
+ },
+ {
+  "id": "36eLVsqES1c",
+  "title": "Black Hat USA 2026 ｜ Bye Bye AI：我们如何黑掉美国前三零售商的 AI 购物助手",
+  "channel": "Black Hat",
+  "guests": "Netanel Rubin、Dan Avraham",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 1744,
+  "topics": [
+   "AI 安全",
+   "AI 智能体",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/36eLVsqES1c/"
+ },
+ {
+  "id": "438fSpJ-FjE",
+  "title": "本体作为智能体的护栏——Frank Coyle（加州大学伯克利分校）",
+  "channel": "AI Engineer",
+  "guests": "Frank Coyle",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 1596,
+  "topics": [
+   "AI 智能体",
+   "AI 安全",
+   "人工智能",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/438fSpJ-FjE/"
+ },
+ {
+  "id": "5lOTtZ6myYk",
+  "title": "99% 的投资者所不知道的 GP Stakes——对话 Michael Rees",
+  "channel": "CAZ Investments",
+  "guests": "Michael Rees",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 3890,
+  "topics": [
+   "投资",
+   "金融基础设施",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/5lOTtZ6myYk/"
+ },
+ {
+  "id": "6zJIyE-Wy_8",
+  "title": "AI 编程的真实代价｜Scott Tolinski（Syntax）",
+  "channel": "AI Engineer",
+  "guests": "Scott Tolinski",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 1613,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "心理与关系"
+  ],
+  "url": "https://pod-exp.pages.dev/6zJIyE-Wy_8/"
+ },
+ {
+  "id": "AVcItaCiGpk",
+  "title": "周末收听：一座满是\"氛围编程者\"的小镇，折射出怎样的中国经济 ｜ Big Take",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Afra Wang",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 3539,
+  "topics": [
+   "人工智能",
+   "AI 编程",
+   "宏观经济",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/AVcItaCiGpk/"
+ },
+ {
+  "id": "FE8To1gW1Jw",
+  "title": "⚡️Qwenputer：LLM 内部的一台计算机｜Yohei Nakajima，Untapped Capital",
+  "channel": "Latent Space",
+  "guests": "Yohei Nakajima",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 1592,
+  "topics": [
+   "AI 智能体",
+   "AI 研究",
+   "投资",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/FE8To1gW1Jw/"
+ },
+ {
+  "id": "OIXNi6e3KYA",
+  "title": "当 AI 繁荣遇上债务威胁（嘉宾：Nouriel Roubini 与 David Brown）｜ U Got Options ｜ 第 14 集",
+  "channel": "Top Traders Unplugged",
+  "guests": "努里埃尔·鲁比尼、大卫·布朗",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 3362,
+  "topics": [
+   "宏观经济",
+   "投资",
+   "量化投资",
+   "期权"
+  ],
+  "url": "https://pod-exp.pages.dev/OIXNi6e3KYA/"
+ },
+ {
+  "id": "gnc7UgWWugE",
+  "title": "深入智能爆炸 —— Will DePue",
+  "channel": "Sabrina Halper Show",
+  "guests": "Will DePue",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 4234,
+  "topics": [
+   "人工智能",
+   "AI 研究",
+   "地缘政治",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/gnc7UgWWugE/"
+ },
+ {
+  "id": "izuAcwXLDso",
+  "title": "写代码这件事解决了：接下来怎么办？｜Simon Willison",
+  "channel": "Lenny's Podcast",
+  "guests": "Simon Willison",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 4434,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "AI 安全",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/izuAcwXLDso/"
+ },
+ {
+  "id": "pm3fH88zpMQ",
+  "title": "叫板苹果，打造狂热追随者 ｜ Nothing 的 Carl Pei",
+  "channel": "David Senra",
+  "guests": "Carl Pei",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 4086,
+  "topics": [
+   "创业与经营",
+   "产品",
+   "消费与文化",
+   "制造业"
+  ],
+  "url": "https://pod-exp.pages.dev/pm3fH88zpMQ/"
+ },
+ {
+  "id": "ptwS_o3JcRg",
+  "title": "独家对话亚马逊CTO Werner Vogels：全球最大云计算巨头，如何建造下一个AI时代？【101视频播客】",
+  "channel": "硅谷101",
+  "guests": "Werner Vogels",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 4504,
+  "topics": [
+   "AI 基础设施",
+   "云基础设施",
+   "人工智能",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/ptwS_o3JcRg/"
+ },
+ {
+  "id": "v9hRtlbUrrM",
+  "title": "《大空头》投资人：市场泡沫破裂之前，这件事总会发生（买家当心）",
+  "channel": "The Iced Coffee Hour",
+  "guests": "Steve Eisman",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-30",
+  "updatedAt": "2026-11-30",
+  "duration": 4522,
+  "topics": [
+   "投资",
+   "信用市场",
+   "宏观经济",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/v9hRtlbUrrM/"
+ },
+ {
+  "id": "wTdwWK0Ax_Q",
+  "title": "Nebius（NBIS）：值 402 美元，还是一把下落的飞刀？｜多头对空头股票分析（TIP865）",
+  "channel": "The Investor’s Podcast",
+  "guests": "Ralph Summerford、Manish Karira",
+  "published": "2026-11-29",
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "duration": 7190,
+  "topics": [
+   "AI 基础设施",
+   "投资",
+   "信用市场",
+   "能源与电网"
+  ],
+  "url": "https://pod-exp.pages.dev/wTdwWK0Ax_Q/"
+ },
+ {
+  "id": "Bh17p93s8O4",
+  "title": "每周 100 万+新项目、6 亿美元 ARR：Lovable CTO Fabian Hedin 谈如何赋能每个人塑造世界",
+  "channel": "Cognitive Revolution \"How AI Changes Everything\"",
+  "guests": "Fabian Hedin",
+  "published": "2026-11-28",
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "duration": 5450,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "企业软件",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/Bh17p93s8O4/"
+ },
+ {
+  "id": "DJ6TPvs9NWw",
+  "title": "信息-市场契合 vs 产品-市场契合 ｜ 创始人应该带着还坏着的产品上线 ｜ Juicebox 联合创始人",
+  "channel": "20VC with Harry Stebbings",
+  "guests": "David Paffenholz",
+  "published": "2026-11-28",
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "duration": 3678,
+  "topics": [
+   "创业与经营",
+   "人工智能",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/DJ6TPvs9NWw/"
+ },
+ {
+  "id": "TbzQG368PIY",
+  "title": "特朗普把 Jensen 带回英伟达，市场在寻找底部｜Basis Points",
+  "channel": "Basis Points ",
+  "guests": "",
+  "published": "2026-11-28",
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "duration": 3887,
+  "topics": [
+   "半导体",
+   "人工智能",
+   "投资",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/TbzQG368PIY/"
+ },
+ {
+  "id": "bUG55deqDXE",
+  "title": "黄仁勋的复活",
+  "channel": "Patrick Boyle",
+  "guests": "",
+  "published": "2026-11-28",
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "duration": 2659,
+  "topics": [
+   "政治与社会",
+   "半导体",
+   "地缘政治",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/bUG55deqDXE/"
+ },
+ {
   "id": "lCtMq8jegvo",
   "title": "深入 AI 训练数据市场——Gabe Greenberg，G2i",
   "channel": "Latent Space",
@@ -15,6 +317,23 @@
    "创业与经营"
   ],
   "url": "https://pod-exp.pages.dev/lCtMq8jegvo/"
+ },
+ {
+  "id": "x9RGaIJz5s4",
+  "title": "比特币因为 AI 正在打折？！",
+  "channel": "Anthony Pompliano",
+  "guests": "Jordi Visser",
+  "published": "2026-11-28",
+  "addedAt": "2026-11-29",
+  "updatedAt": "2026-11-29",
+  "duration": 3396,
+  "topics": [
+   "宏观经济",
+   "投资",
+   "加密与 Web3",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/x9RGaIJz5s4/"
  },
  {
   "id": "JdTec9Uqq4o",
