@@ -1,5 +1,357 @@
 [
  {
+  "id": "2pZ-S_UQkDE",
+  "title": "ServiceNow CEO 为什么说“管理层不能当保姆”｜WSJ Leadership Institute",
+  "channel": "WSJ Podcasts",
+  "guests": "Bill McDermott",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 1715,
+  "topics": [
+   "AI 智能体",
+   "企业软件",
+   "领导力",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/2pZ-S_UQkDE/"
+ },
+ {
+  "id": "36w1oOhID2M",
+  "title": "投资团队环节——高增长策略｜Baron 投资大会 2026",
+  "channel": "Baron Capital",
+  "guests": "Michael Lippert、Ashim Mehra、Alex Umansky",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 2109,
+  "topics": [
+   "投资",
+   "人工智能",
+   "半导体",
+   "航天"
+  ],
+  "url": "https://pod-exp.pages.dev/36w1oOhID2M/"
+ },
+ {
+  "id": "B73FE9Pypt0",
+  "title": "如何构建未来：Supabase",
+  "channel": "Y Combinator",
+  "guests": "Paul Copplestone、Ant Wilson",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 3241,
+  "topics": [
+   "AI 基础设施",
+   "AI 编程",
+   "云基础设施",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/B73FE9Pypt0/"
+ },
+ {
+  "id": "EOV75zYMdmA",
+  "title": "Sarah Bianchi 谈 Jensen Huang 回归的政治余波｜The Real Eisman Playbook 第 86 集",
+  "channel": "Steve Eisman",
+  "guests": "Sarah Bianchi",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 2376,
+  "topics": [
+   "政治与社会",
+   "AI 基础设施",
+   "半导体",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/EOV75zYMdmA/"
+ },
+ {
+  "id": "F-mPAkW9QoE",
+  "title": "OpenAI、Anthropic 与构建持久优势的竞赛",
+  "channel": "a16z",
+  "guests": "Andrey Fradkin",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 2990,
+  "topics": [
+   "创业与经营",
+   "投资",
+   "商业分析",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/F-mPAkW9QoE/"
+ },
+ {
+  "id": "K7oOMbaWHFs",
+  "title": "英伟达董事会是安然以来最糟糕的董事会——原因如下",
+  "channel": "Prof G Markets",
+  "guests": "Scott Galloway",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 3577,
+  "topics": [
+   "商业分析",
+   "领导力",
+   "创业与经营",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/K7oOMbaWHFs/"
+ },
+ {
+  "id": "LPNei_RVVKA",
+  "title": "Andrew Wilkinson：“这些是我想在未来 10 年持有的生意”",
+  "channel": "My First Million",
+  "guests": "Andrew Wilkinson",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 4912,
+  "topics": [
+   "人工智能",
+   "创业与经营",
+   "投资",
+   "心理与关系"
+  ],
+  "url": "https://pod-exp.pages.dev/LPNei_RVVKA/"
+ },
+ {
+  "id": "PiiD_PPZUFs",
+  "title": "Elastic 的 Ajay Nair ｜ AWS re:Invent 2026",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Ajay Nair",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 1503,
+  "topics": [
+   "AI 基础设施",
+   "AI 智能体",
+   "企业软件",
+   "云基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/PiiD_PPZUFs/"
+ },
+ {
+  "id": "Pj7MaKS6nsc",
+  "title": "HPE 释放 AI 动能：从 AI 助手到受治理的 AI 智能体",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Robin Braun、Mick McNeil",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 1755,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "AI 安全",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/Pj7MaKS6nsc/"
+ },
+ {
+  "id": "RYn8d5hmKgw",
+  "title": "他拒绝了 2 亿美元来警告你：他们藏起了那份 60 页的 AI 报告！｜Nate Soares",
+  "channel": "The Diary Of A CEO",
+  "guests": "Nate Soares",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 7379,
+  "topics": [
+   "AI 安全",
+   "人工智能",
+   "机器人与物理 AI",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/RYn8d5hmKgw/"
+ },
+ {
+  "id": "Sb9cgJn331U",
+  "title": "Louis-Vincent Gave 谈美中关系的新态势｜Odd Lots",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Louis-Vincent Gave",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 3359,
+  "topics": [
+   "地缘政治",
+   "宏观经济",
+   "半导体",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/Sb9cgJn331U/"
+ },
+ {
+  "id": "cjiIvQqN5eI",
+  "title": "主动式智能体工程｜Sydney Runkle，LangChain",
+  "channel": "AI Engineer",
+  "guests": "Sydney Runkle",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 1771,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "人工智能",
+   "产品"
+  ],
+  "url": "https://pod-exp.pages.dev/cjiIvQqN5eI/"
+ },
+ {
+  "id": "ht3pzatSBXM",
+  "title": "2026 年科技行业的最佳与最差｜The Vergecast",
+  "channel": "The Verge",
+  "guests": "",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 2332,
+  "topics": [
+   "科技趋势",
+   "AI 编程",
+   "产品",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/ht3pzatSBXM/"
+ },
+ {
+  "id": "i4FQmo2AN18",
+  "title": "Black Hat USA 2026 ｜ GitHub 能看出你正在被入侵",
+  "channel": "Black Hat",
+  "guests": "Yossi Weizman",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 1963,
+  "topics": [
+   "开源软件",
+   "企业软件",
+   "云基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/i4FQmo2AN18/"
+ },
+ {
+  "id": "iVQHJhaO_dY",
+  "title": "获 Andreessen 支持的 CEO：医疗成本上涨时，谁在获利？",
+  "channel": "How I Invest Podcast",
+  "guests": "Chris Ellis",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 4184,
+  "topics": [
+   "生命科学",
+   "人工智能",
+   "创业与经营",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/iVQHJhaO_dY/"
+ },
+ {
+  "id": "ivjKcrht9wk",
+  "title": "以太坊抵御智能合约漏洞攻击的新防线",
+  "channel": "Bankless",
+  "guests": "Odysseas Lamtzidis、Kubi Mensah",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 2797,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/ivjKcrht9wk/"
+ },
+ {
+  "id": "iwFT7xz97f0",
+  "title": "为什么 AI 崩盘可能对风投反而是好事｜为什么超级平台已经赢了｜David Clark",
+  "channel": "20VC with Harry Stebbings",
+  "guests": "David Clark",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 3781,
+  "topics": [
+   "投资",
+   "人工智能",
+   "商业分析",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/iwFT7xz97f0/"
+ },
+ {
+  "id": "usdW05EytZE",
+  "title": "从配对交易中创造阿尔法",
+  "channel": "1000x",
+  "guests": "Huf Haus",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 2027,
+  "topics": [
+   "交易",
+   "加密与 Web3",
+   "量化投资",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/usdW05EytZE/"
+ },
+ {
+  "id": "zbelXJ0zqG0",
+  "title": "《The Signal》圆桌：医疗健康领域的 AI 机遇",
+  "channel": "Morgan Stanley",
+  "guests": "Erin Wright、Matthew Harrison、Terence Flynn",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 2883,
+  "topics": [
+   "人工智能",
+   "生命科学",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/zbelXJ0zqG0/"
+ },
+ {
+  "id": "zpWpkD8PCSs",
+  "title": "前 OpenAI 工程负责人：打造 Sora、IG 的算法、职业成长与晋升",
+  "channel": "Ryan Peterman",
+  "guests": "Thomas Dimson",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 8120,
+  "topics": [
+   "人工智能",
+   "职业发展",
+   "产品"
+  ],
+  "url": "https://pod-exp.pages.dev/zpWpkD8PCSs/"
+ },
+ {
+  "id": "1OdoSzfUkec",
+  "title": "Dario Amodei 与 Daniela Amodei：超级智能 AI 的崛起、人类控制的终结与人类的命运",
+  "channel": "The Builders with Walter Isaacson",
+  "guests": "Dario Amodei、Daniela Amodei",
+  "published": "2026-10-27",
+  "addedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "duration": 2526,
+  "topics": [
+   "人工智能",
+   "AI 安全",
+   "AI 研究",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/1OdoSzfUkec/"
+ },
+ {
   "id": "q8RMcxsaMeY",
   "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
   "channel": "硅谷101播客",

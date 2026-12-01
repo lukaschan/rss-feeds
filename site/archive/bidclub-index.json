@@ -1,5 +1,77 @@
 [
  {
+  "slug": "your-brain-is-not-ram-your-personality-is-wetwar",
+  "title": "Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+  "title_alt": "你的大脑不是 RAM：你的个性存在于湿件之中 — Viren Jain，Google Research",
+  "show_id": "latentspace",
+  "show": "Latent Space",
+  "lang": "EN",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T18:51:36+00:00",
+  "duration_min": 82,
+  "url": "https://bidclub.ai/e/your-brain-is-not-ram-your-personality-is-wetwar"
+ },
+ {
+  "slug": "openai-anthropic-race-build-lasting-advantage",
+  "title": "OpenAI, Anthropic, and the Race to Build a Lasting Advantage",
+  "title_alt": "OpenAI、Anthropic 与打造持久优势的竞赛",
+  "show_id": "a16z",
+  "show": "The a16z Show",
+  "lang": "EN",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T15:30:00+00:00",
+  "duration_min": 50,
+  "url": "https://bidclub.ai/e/openai-anthropic-race-build-lasting-advantage"
+ },
+ {
+  "slug": "generating-alpha-from-pair-trading",
+  "title": "Generating Alpha From Pair Trading",
+  "title_alt": "通过配对交易创造超额收益",
+  "show_id": "1000x",
+  "show": "1000x",
+  "lang": "EN",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T13:48:40+00:00",
+  "duration_min": 34,
+  "url": "https://bidclub.ai/e/generating-alpha-from-pair-trading"
+ },
+ {
+  "slug": "20vc-why-it-s-bs-think-you-can-pick-seed-manager",
+  "title": "20VC: Why It's BS to Think You Can Pick Seed Managers | Why an AI Crash Could Be the Best Thing for VC | Why All Performance Metrics Under Five Years Are BS | Why the Mega Platforms Have Won with David Clark @ VenCap",
+  "title_alt": "20VC：为什么认为自己能挑中种子基金管理人是胡扯 | 为什么 AI 崩盘可能是 VC 的好事 | 为什么 5 年以内的所有业绩指标都是胡扯 | VenCap 的 David Clark 谈大型平台为何胜出",
+  "show_id": "20vc",
+  "show": "20VC",
+  "lang": "EN",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T07:07:00+00:00",
+  "duration_min": 63,
+  "url": "https://bidclub.ai/e/20vc-why-it-s-bs-think-you-can-pick-seed-manager"
+ },
+ {
+  "slug": "zhangxiaojun-2026-11-30",
+  "title": "Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”",
+  "title_alt": "Yu Deng: Will You Be the Last “Purely Human” Fields Medalist? “I'm Afraid So.”",
+  "show_id": "zhangxiaojun",
+  "show": "张小珺Jùn｜商业访谈录",
+  "lang": "ZH",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "duration_min": 197,
+  "url": "https://bidclub.ai/e/zhangxiaojun-2026-11-30"
+ },
+ {
+  "slug": "zhangxiaojun-2026-11-30-cb1091ef",
+  "title": "159. 对数学家邓煜的3小时访谈：你会是最后的“纯人类”菲尔兹奖得主吗？我想恐怕是的",
+  "title_alt": "159. A 3-Hour Interview with Mathematician 邓煜: Will You Be the Last “Purely Human” Fields Medalist? “I’m Afraid So”",
+  "show_id": "zhangxiaojun",
+  "show": "张小珺Jùn｜商业访谈录",
+  "lang": "ZH",
+  "date": "2026-11-30",
+  "published_at": "2026-11-30T00:00:00+00:00",
+  "duration_min": 197,
+  "url": "https://bidclub.ai/e/zhangxiaojun-2026-11-30-cb1091ef"
+ },
+ {
   "slug": "valley101-2026-11-29-e262-claude",
   "title": "E262｜Claude证明黎曼猜想背后：AI数学、Lean验证、与数学研究之美",
   "title_alt": "Behind Claude’s Proof of the Riemann Hypothesis: AI Mathematics, Lean Verification, and the Beauty of Mathematical Research",
@@ -48,6 +120,18 @@
   "url": "https://bidclub.ai/e/can-glp-1-market-outpace-ai-market-inside-coming"
  },
  {
+  "slug": "42zhangjing-2026-11-28-raphael-ai",
+  "title": "佛经倒着读，遍地是需求｜对谈 Raphael AI 创始人刘小排",
+  "title_alt": "Read Buddhist Sutras Backward, and Needs Are Everywhere | A Conversation with Raphael AI Founder 刘小排",
+  "show_id": "42zhangjing",
+  "show": "42章经",
+  "lang": "ZH",
+  "date": "2026-11-28",
+  "published_at": "2026-11-28T13:00:00+00:00",
+  "duration_min": 72,
+  "url": "https://bidclub.ai/e/42zhangjing-2026-11-28-raphael-ai"
+ },
+ {
   "slug": "1m-projects-week-600m-arr-lovable-cto-fabian-hed",
   "title": "1M+ Projects a Week, $600M ARR: Lovable CTO Fabian Hedin on Empowering Everyone to Shape the World",
   "title_alt": "每周新增100万+项目、ARR达6亿美元：Lovable CTO Fabian Hedin谈如何让每个人都能塑造世界",
@@ -70,6 +154,30 @@
   "published_at": "2026-11-28T07:07:00+00:00",
   "duration_min": 61,
   "url": "https://bidclub.ai/e/20vc-why-arr-per-employee-is-bs-metric-message-m"
+ },
+ {
+  "slug": "gaonengliang-2026-11-28-vol-246",
+  "title": "Vol.246 刹车或油门：一个硬科技创业者的抉择与蜕变",
+  "title_alt": "Vol.246 Brake or Accelerator: A Hard-Tech Entrepreneur’s Choices and Transformation",
+  "show_id": "gaonengliang",
+  "show": "高能量",
+  "lang": "ZH",
+  "date": "2026-11-28",
+  "published_at": "2026-11-28T03:00:00+00:00",
+  "duration_min": 75,
+  "url": "https://bidclub.ai/e/gaonengliang-2026-11-28-vol-246"
+ },
+ {
+  "slug": "svvector-2026-11-28-ai-tessellations",
+  "title": "跟美国硅谷校长聊：AI 时代，如何培育天赋儿童｜对话 Tessellations 校长 Luthern Williams",
+  "title_alt": "A Conversation with a Silicon Valley School Head: How to Nurture Gifted Children in the AI Era | Tessellations Head of School Luthern Williams",
+  "show_id": "svvector",
+  "show": "硅谷坐标 Silicon Valley Vector",
+  "lang": "ZH",
+  "date": "2026-11-28",
+  "published_at": "2026-11-28T02:15:21+00:00",
+  "duration_min": 43,
+  "url": "https://bidclub.ai/e/svvector-2026-11-28-ai-tessellations"
  },
  {
   "slug": "inside-ai-training-data-market-gabe-greenberg-g2",
@@ -106,6 +214,18 @@
   "published_at": "2026-11-27T11:00:00+00:00",
   "duration_min": 38,
   "url": "https://bidclub.ai/e/i-is-transforming-mathematics"
+ },
+ {
+  "slug": "gaonengliang-2026-11-27-vol-245",
+  "title": "Vol.245 风投教父与具身黑马：如果泡沫破裂，你还能睡得着吗",
+  "title_alt": "Vol. 245: The Godfather of Venture Capital and an Embodied-AI Dark Horse: If the Bubble Bursts, Can You Still Sleep at Night?",
+  "show_id": "gaonengliang",
+  "show": "高能量",
+  "lang": "ZH",
+  "date": "2026-11-27",
+  "published_at": "2026-11-27T03:00:00+00:00",
+  "duration_min": 123,
+  "url": "https://bidclub.ai/e/gaonengliang-2026-11-27-vol-245"
  },
  {
   "slug": "valley101-2026-11-26-e261",
@@ -288,6 +408,18 @@
   "url": "https://bidclub.ai/e/valley101-2026-11-24-e260-coreweave"
  },
  {
+  "slug": "zhangxiaojun-2026-11-24-158-2026",
+  "title": "158.【2026年复盘】和沈驿康聊，黄仁勋、xAI内幕、RSI、持续学习、去中心化、预训练白盒、硅谷创业地图",
+  "title_alt": "158. [2026 Year in Review] A Conversation with 沈驿康: 黄仁勋, Inside xAI, RSI, Continual Learning, Decentralization, Pretraining’s Black Box, and the Silicon Valley Startup Map",
+  "show_id": "zhangxiaojun",
+  "show": "张小珺Jùn｜商业访谈录",
+  "lang": "ZH",
+  "date": "2026-11-24",
+  "published_at": "2026-11-24T23:30:00+00:00",
+  "duration_min": 203,
+  "url": "https://bidclub.ai/e/zhangxiaojun-2026-11-24-158-2026"
+ },
+ {
   "slug": "responding-objections-recursive-self-improvement",
   "title": "The strongest objections to RSI",
   "title_alt": "对 RSI 最有力的反对意见",
@@ -310,6 +442,18 @@
   "published_at": "2026-11-24T21:27:00+00:00",
   "duration_min": 78,
   "url": "https://bidclub.ai/e/jensen-huang-is-back-inside-nvidia-s-1-trillion"
+ },
+ {
+  "slug": "shizilukou-2026-11-24-ai-ceo",
+  "title": "端侧AI正在迎来历史性拐点？｜对话曾晓东：无界方舟创始人/CEO",
+  "title_alt": "Is On-Device AI Approaching a Historic Inflection Point? | A Conversation with 曾晓东, Founder and CEO of Boundless Ark",
+  "show_id": "shizilukou",
+  "show": "十字路口Crossing",
+  "lang": "ZH",
+  "date": "2026-11-24",
+  "published_at": "2026-11-24T16:15:45+00:00",
+  "duration_min": 68,
+  "url": "https://bidclub.ai/e/shizilukou-2026-11-24-ai-ceo"
  },
  {
   "slug": "scott-wu-cybersecurity-compute-future-engineerin",
@@ -372,6 +516,18 @@
   "url": "https://bidclub.ai/e/trump-s-mission-get-jensen-huang-back-at-nvidia"
  },
  {
+  "slug": "tulongzhishu-2026-11-23-i-m",
+  "title": "\"I'm Back\"---英伟达黄仁勋“王者归来”",
+  "title_alt": "“I’m Back”—Nvidia’s Jensen Huang Returns as King",
+  "show_id": "tulongzhishu",
+  "show": "屠龙之术",
+  "lang": "ZH",
+  "date": "2026-11-23",
+  "published_at": "2026-11-23T18:30:19+00:00",
+  "duration_min": 22,
+  "url": "https://bidclub.ai/e/tulongzhishu-2026-11-23-i-m"
+ },
+ {
   "slug": "why-openai-acquired-biotech-startup",
   "title": "Why OpenAI Acquired a Biotech Startup",
   "title_alt": "为什么 OpenAI 收购一家生物科技初创公司",
@@ -406,6 +562,18 @@
   "published_at": "2026-11-23T12:51:00+00:00",
   "duration_min": 41,
   "url": "https://bidclub.ai/e/episode-1-into-slop"
+ },
+ {
+  "slug": "gaonengliang-2026-11-23-vol-244",
+  "title": "Vol.244 宏观漫谈114｜这一轮AI泡沫已经在破裂了吗（11.20录制）",
+  "title_alt": "Vol.244 Macro Chat 114 | Is This AI Bubble Already Breaking? (Recorded Nov. 20)",
+  "show_id": "gaonengliang",
+  "show": "高能量",
+  "lang": "ZH",
+  "date": "2026-11-23",
+  "published_at": "2026-11-23T11:34:43+00:00",
+  "duration_min": 94,
+  "url": "https://bidclub.ai/e/gaonengliang-2026-11-23-vol-244"
  },
  {
   "slug": "google-s-plan-bring-wall-street-onchain-rich-wid",
@@ -826,6 +994,18 @@
   "published_at": "2026-11-19T00:00:00+00:00",
   "duration_min": 96,
   "url": "https://bidclub.ai/e/latetalk-2026-11-19-189-geodesic"
+ },
+ {
+  "slug": "anthropic-know-before-you-ipo-tanay-jaipuria-win",
+  "title": "⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC",
+  "title_alt": "⚡️Anthropic：IPO前必知——Tanay Jaipuria，Wing VC",
+  "show_id": "latentspace",
+  "show": "Latent Space",
+  "lang": "EN",
+  "date": "2026-11-18",
+  "published_at": "2026-11-18T20:00:20+00:00",
+  "duration_min": 54,
+  "url": "https://bidclub.ai/e/anthropic-know-before-you-ipo-tanay-jaipuria-win"
  },
  {
   "slug": "what-it-takes-build-ai-that-actually-knows-you",
@@ -44482,6 +44662,18 @@
   "published_at": null,
   "duration_min": 55,
   "url": "https://bidclub.ai/e/member-youtube-458bb2fa9c1bca8a1ace"
+ },
+ {
+  "slug": "member-youtube-f0a1453f85a20b4d76f4",
+  "title": "Ramp’s Bet on the 100x Employee",
+  "title_alt": "Ramp押注“100倍员工”",
+  "show_id": "member-youtube-f0a1453f85a20b4d76f4",
+  "show": "Y Combinator",
+  "lang": "EN",
+  "date": "2026-11-18",
+  "published_at": null,
+  "duration_min": 54,
+  "url": "https://bidclub.ai/e/member-youtube-f0a1453f85a20b4d76f4"
  },
  {
   "slug": "member-youtube-92b4f5f041bb60b7f323",
