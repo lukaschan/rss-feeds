@@ -1,5 +1,457 @@
 [
  {
+  "id": "-SNV_ywukkM",
+  "title": "虚拟电厂能帮助满足美国数据中心的用电需求吗？｜Interchange Recharged",
+  "channel": "Wood Mackenzie",
+  "guests": "Amaani Hamid、Julia Bell、Dave Wojciechowski",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 2399,
+  "topics": [
+   "能源与电网",
+   "AI 基础设施",
+   "产业科技"
+  ],
+  "url": "https://pod-exp.pages.dev/-SNV_ywukkM/"
+ },
+ {
+  "id": "4AiKCcx825g",
+  "title": "AWS re:Invent 2026｜开发者主题演讲",
+  "channel": "AWS Events",
+  "guests": "Eric Johnson、Martin Beeby、Neha Rungta、Werner Vogels",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 4608,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "云基础设施",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/4AiKCcx825g/"
+ },
+ {
+  "id": "4BoGWGk87Zc",
+  "title": "调整信用风险：Masters in Business 对话 David Eichhorn",
+  "channel": "Bloomberg Podcasts",
+  "guests": "David Eichhorn",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 4082,
+  "topics": [
+   "信用市场",
+   "投资",
+   "宏观经济",
+   "量化投资"
+  ],
+  "url": "https://pod-exp.pages.dev/4BoGWGk87Zc/"
+ },
+ {
+  "id": "5SLCzk56hb8",
+  "title": "为什么 AI 或许能帮助玩家打造下一个《我的世界》？",
+  "channel": "a16z",
+  "guests": "Jacob Sansbury",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 2656,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "创作者经济",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/5SLCzk56hb8/"
+ },
+ {
+  "id": "69lmLakvDdE",
+  "title": "超级智能 AI 的威胁与人类文明的未来｜Lex Fridman 播客 #506",
+  "channel": "Lex Fridman",
+  "guests": "Daniel Kokotajlo",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 13201,
+  "topics": [
+   "AI 安全",
+   "AI 智能体",
+   "未来社会",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/69lmLakvDdE/"
+ },
+ {
+  "id": "6buC3neYGUc",
+  "title": "Adam Grant：Jensen 重回 Nvidia。换作女性，就不会被请回来。",
+  "channel": "The Prof G Pod – Scott Galloway",
+  "guests": "Adam Grant",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 3537,
+  "topics": [
+   "领导力",
+   "心理与关系",
+   "人工智能",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/6buC3neYGUc/"
+ },
+ {
+  "id": "7uE8ElAMn5Y",
+  "title": "特朗普 14 亿美元加密帝国的真相",
+  "channel": "The New York Times",
+  "guests": "Eric Lipton、David Yaffe-Bellany",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 3865,
+  "topics": [
+   "加密与 Web3",
+   "政治与社会",
+   "金融基础设施",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/7uE8ElAMn5Y/"
+ },
+ {
+  "id": "8ogEp4htoks",
+  "title": "为什么 AI 智能体需要自己的浏览器｜KERNEL 的 Jue 与 Garcia",
+  "channel": "Lightspeed",
+  "guests": "Catherine Jue、Rafael Garcia",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1940,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/8ogEp4htoks/"
+ },
+ {
+  "id": "BQcehJ9m_gI",
+  "title": "70 亿美元公司创始人想用 AI 自动化美国医疗",
+  "channel": "Luba Yudasina",
+  "guests": "Tanay Tandon",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 4699,
+  "topics": [
+   "人工智能",
+   "企业软件",
+   "创业与经营",
+   "产品"
+  ],
+  "url": "https://pod-exp.pages.dev/BQcehJ9m_gI/"
+ },
+ {
+  "id": "G1ROeJuAEwE",
+  "title": "邮件简报还没死，但电子邮件可能快死了｜The Vergecast",
+  "channel": "The Verge",
+  "guests": "Mia Sato",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 2328,
+  "topics": [
+   "创作者经济",
+   "人工智能",
+   "商业分析",
+   "创作"
+  ],
+  "url": "https://pod-exp.pages.dev/G1ROeJuAEwE/"
+ },
+ {
+  "id": "IXnybpmxpPU",
+  "title": "领先九步：我们正在输掉与失控 AI 的战斗吗？",
+  "channel": "Black Hat",
+  "guests": "Tamir Ishay Sharbat、Avishai Efrat",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 3547,
+  "topics": [
+   "AI 安全",
+   "AI 智能体",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/IXnybpmxpPU/"
+ },
+ {
+  "id": "MyIHBhz0_yM",
+  "title": "待售铁路维护公司：1,000 万美元营收，30% 利润率",
+  "channel": "Acquisitions Anonymous Podcast",
+  "guests": "",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1348,
+  "topics": [
+   "创业与经营",
+   "商业分析",
+   "投资",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/MyIHBhz0_yM/"
+ },
+ {
+  "id": "RZRfT7Q5nVE",
+  "title": "黄仁勋在国会作证。以下是我们会问他的问题",
+  "channel": "Pivot with Kara Swisher and Scott Galloway",
+  "guests": "",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 3861,
+  "topics": [
+   "地缘政治",
+   "AI 安全",
+   "半导体",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/RZRfT7Q5nVE/"
+ },
+ {
+  "id": "RxhG9QCs7bI",
+  "title": "Gemini 4 如何让 Google DeepMind 重回前沿｜Melvin Johnson 与 Omar Sanseviero",
+  "channel": "Latent Space",
+  "guests": "Melvin Johnson、Omar Sanseviero",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1739,
+  "topics": [
+   "AI 编程",
+   "模型评测",
+   "AI 智能体",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/RxhG9QCs7bI/"
+ },
+ {
+  "id": "VizvYqqGw6I",
+  "title": "十亿美元级家族办公室：亿万富翁今天都在哪里投资（2026 年 12 月）",
+  "channel": "How I Invest Podcast",
+  "guests": "Adam Mantin",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 3692,
+  "topics": [
+   "投资",
+   "人工智能",
+   "创业与经营",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/VizvYqqGw6I/"
+ },
+ {
+  "id": "X555eMs2yXc",
+  "title": "Andy Warfield 与 Hannes Mühleisen｜CUBE 对话",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Andy Warfield、Hannes Mühleisen",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 2491,
+  "topics": [
+   "云基础设施",
+   "开源软件",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/X555eMs2yXc/"
+ },
+ {
+  "id": "blajkSyrXfE",
+  "title": "Black Hat USA 2026 ｜ 把企业更新服务器变成后门工厂 (0_o)",
+  "channel": "Black Hat",
+  "guests": "bagelByt3s",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1705,
+  "topics": [
+   "企业软件",
+   "科技趋势",
+   "开源软件"
+  ],
+  "url": "https://pod-exp.pages.dev/blajkSyrXfE/"
+ },
+ {
+  "id": "iiM5A0xa5Gg",
+  "title": "AGI 门口的 10 个基本问题 / 对谈万维钢和老喻 - Indigo Talk EP54",
+  "channel": "INDIGO 数字镜像",
+  "guests": "万维钢、老喻",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 6319,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "哲学与文明",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/iiM5A0xa5Gg/"
+ },
+ {
+  "id": "nYXIpFR03sw",
+  "title": "Jensen Huang 会再次被解雇吗？",
+  "channel": "Prof G Markets",
+  "guests": "Rohan Goswami、Ryan Petersen",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1872,
+  "topics": [
+   "半导体",
+   "地缘政治",
+   "商业分析",
+   "制造业"
+  ],
+  "url": "https://pod-exp.pages.dev/nYXIpFR03sw/"
+ },
+ {
+  "id": "p_HCDzpxzUI",
+  "title": "Bill Ackman 谈 Jensen Huang、Anthropic 的 IPO 与打造现代版 Berkshire｜Compound Interest",
+  "channel": "Semafor",
+  "guests": "Bill Ackman",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 3038,
+  "topics": [
+   "投资",
+   "人工智能",
+   "商业分析",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/p_HCDzpxzUI/"
+ },
+ {
+  "id": "sMkeP2FQWbc",
+  "title": "数据团队的新工作是为 AI 提供上下文｜George Fraser，Fivetran",
+  "channel": "AI Engineer",
+  "guests": "George Fraser",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1641,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "商业分析",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/sMkeP2FQWbc/"
+ },
+ {
+  "id": "t0TzWMByweo",
+  "title": "Anthropic 如何成为一家它从未打算成为的公司｜Kevin Roose",
+  "channel": "Silicon Valley 101",
+  "guests": "Kevin Roose",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 4696,
+  "topics": [
+   "人工智能",
+   "AI 安全",
+   "AI 研究",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/t0TzWMByweo/"
+ },
+ {
+  "id": "t7Uq4syagXM",
+  "title": "Stephen Hoge，Moderna, Inc. 总裁｜Baron 投资大会 2026",
+  "channel": "Baron Capital",
+  "guests": "Stephen Hoge",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 2210,
+  "topics": [
+   "生命科学",
+   "商业分析",
+   "投资",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/t7Uq4syagXM/"
+ },
+ {
+  "id": "wvCLBJZm0sg",
+  "title": "Matt Garman，AWS｜AWS re:Invent 2026",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Matt Garman",
+  "published": "2026-12-01",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1711,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "云基础设施",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/wvCLBJZm0sg/"
+ },
+ {
+  "id": "-DTp9KrrgwY",
+  "title": "AI 投资的轻松赚钱时代已经结束",
+  "channel": "iConnections",
+  "guests": "Richard Harris、Jillian Correia、Allen Lau",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1946,
+  "topics": [
+   "投资",
+   "人工智能",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/-DTp9KrrgwY/"
+ },
+ {
+  "id": "CPFzXqnxIfk",
+  "title": "规模化落地企业 AI：MCP 之外的平台挑战——Netflix 的 Utkarsh Shrivastava",
+  "channel": "AI Engineer",
+  "guests": "Utkarsh Shrivastava",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 1650,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "企业软件",
+   "模型评测"
+  ],
+  "url": "https://pod-exp.pages.dev/CPFzXqnxIfk/"
+ },
+ {
+  "id": "wxGF8K5Yk-0",
+  "title": "你的大脑不是 RAM：你的个性在湿件里｜Google Research 的 Viren Jain",
+  "channel": "Latent Space",
+  "guests": "Viren Jain",
+  "published": "2026-11-30",
+  "addedAt": "2026-12-02",
+  "updatedAt": "2026-12-02",
+  "duration": 4875,
+  "topics": [
+   "生命科学",
+   "AI 研究",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/wxGF8K5Yk-0/"
+ },
+ {
   "id": "2pZ-S_UQkDE",
   "title": "ServiceNow CEO 为什么说“管理层不能当保姆”｜WSJ Leadership Institute",
   "channel": "WSJ Podcasts",
