@@ -1,5 +1,542 @@
 [
  {
+  "id": "2kRAjHstUOY",
+  "title": "黄仁勋还会再次辞职吗？Kara 和 Scott 预测……",
+  "channel": "Pivot with Kara Swisher and Scott Galloway",
+  "guests": "",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 4206,
+  "topics": [
+   "半导体",
+   "AI 安全",
+   "政治与社会",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/2kRAjHstUOY/"
+ },
+ {
+  "id": "75p5IoSOGQA",
+  "title": "Kyla Scanlon 谈“Vibecession”，以及为什么经济情绪与数据不符｜Mixed Signals",
+  "channel": "Semafor",
+  "guests": "Kyla Scanlon",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 2188,
+  "topics": [
+   "宏观经济",
+   "政治与社会",
+   "消费与文化",
+   "创作者经济"
+  ],
+  "url": "https://pod-exp.pages.dev/75p5IoSOGQA/"
+ },
+ {
+  "id": "BlfdFsVq8uw",
+  "title": "Bing Gordon 谈万物游戏化｜Odd Lots",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Bing Gordon",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3326,
+  "topics": [
+   "产品",
+   "创意产业",
+   "人工智能",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/BlfdFsVq8uw/"
+ },
+ {
+  "id": "Cpbhw78wR-E",
+  "title": "AI 能攻破加密货币吗？",
+  "channel": "Bankless",
+  "guests": "",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3742,
+  "topics": [
+   "加密与 Web3",
+   "人工智能",
+   "AI 安全",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/Cpbhw78wR-E/"
+ },
+ {
+  "id": "D3xNBPfXLGE",
+  "title": "黄仁勋的证词对英伟达和 AI 竞赛意味着什么｜Semafor Live",
+  "channel": "Semafor",
+  "guests": "Andrew Edgecliffe-Johnson、Reed Albergotti、Rohan Goswami、J.D. Capelouto、Morgan Chalfant、Ashley Gold",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 5198,
+  "topics": [
+   "半导体",
+   "地缘政治",
+   "AI 基础设施",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/D3xNBPfXLGE/"
+ },
+ {
+  "id": "GwiK-LkJGv4",
+  "title": "购物的未来、亚马逊的优势与密码学担忧｜Sharp Tech with Ben Thompson",
+  "channel": "Sharp Tech Podcast",
+  "guests": "",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 5501,
+  "topics": [
+   "AI 智能体",
+   "商业分析",
+   "消费与文化",
+   "AI 编程"
+  ],
+  "url": "https://pod-exp.pages.dev/GwiK-LkJGv4/"
+ },
+ {
+  "id": "H20p4xJ_SH4",
+  "title": "加密货币的椭圆曲线密码学面对 AI 仍然安全吗？并非“无条件”",
+  "channel": "Unchained",
+  "guests": "Justin Drake、Alex Pruden",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3596,
+  "topics": [
+   "加密与 Web3",
+   "AI 安全",
+   "人工智能",
+   "数学与科学"
+  ],
+  "url": "https://pod-exp.pages.dev/H20p4xJ_SH4/"
+ },
+ {
+  "id": "HmUQKXMM6Nk",
+  "title": "沃伦·巴菲特未曾讲述的故事（由他的学生亲述）",
+  "channel": "My First Million",
+  "guests": "Mohnish Pabrai",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 4846,
+  "topics": [
+   "投资",
+   "商业分析",
+   "人生方法"
+  ],
+  "url": "https://pod-exp.pages.dev/HmUQKXMM6Nk/"
+ },
+ {
+  "id": "Hs6nyeN5-bw",
+  "title": "对抗粗制滥造｜Ankit Jain，Aviator",
+  "channel": "AI Engineer",
+  "guests": "Ankit Jain",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1411,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "企业软件",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/Hs6nyeN5-bw/"
+ },
+ {
+  "id": "KpqDOP3YoTo",
+  "title": "走进 Ode：Anthropic 的 15 亿美元 AI 服务押注｜Eddie Siegel 与 Hugh Wimberly",
+  "channel": "Latent Space",
+  "guests": "Eddie Siegel、Hugh Wimberly",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 4507,
+  "topics": [
+   "人工智能",
+   "企业软件",
+   "创业与经营",
+   "AI 编程"
+  ],
+  "url": "https://pod-exp.pages.dev/KpqDOP3YoTo/"
+ },
+ {
+  "id": "LARDNhKdQ14",
+  "title": "黄仁勋蒙羞",
+  "channel": "The Atlantic",
+  "guests": "Matteo Wong",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1728,
+  "topics": [
+   "人工智能",
+   "半导体",
+   "地缘政治",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/LARDNhKdQ14/"
+ },
+ {
+  "id": "LAzdx45_qaY",
+  "title": "我问一位密码学专家：你的比特币安全吗",
+  "channel": "threadguy",
+  "guests": "Nadeem",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1721,
+  "topics": [
+   "加密与 Web3",
+   "AI 安全",
+   "AI 研究",
+   "数学与科学"
+  ],
+  "url": "https://pod-exp.pages.dev/LAzdx45_qaY/"
+ },
+ {
+  "id": "O2NZbIlHUB4",
+  "title": "走进那家把蓝牙连上太空的创业公司",
+  "channel": "Y Combinator",
+  "guests": "Alex Haro、Ben Wild、Patrick Patel",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1340,
+  "topics": [
+   "航天",
+   "产业科技",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/O2NZbIlHUB4/"
+ },
+ {
+  "id": "PIAqyuzMA4k",
+  "title": "大型科技公司就加密行业拉响量子警报｜每周综述",
+  "channel": "Empire",
+  "guests": "Rob Hadick",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 4012,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "投资",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/PIAqyuzMA4k/"
+ },
+ {
+  "id": "PNnrBH0CVbk",
+  "title": "Galaxy 收购 1.03 亿美元 SKY 代币｜与 Max Bareiss 对谈",
+  "channel": "Galaxy",
+  "guests": "Max Bareiss、Beimnet Abebe",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 2310,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "信用市场",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/PNnrBH0CVbk/"
+ },
+ {
+  "id": "Z6vzg4s2R8A",
+  "title": "债务正在考验经济的极限（特邀 Adam Posen）｜全球宏观 [第110集]",
+  "channel": "Top Traders Unplugged",
+  "guests": "Adam Posen",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 4017,
+  "topics": [
+   "宏观经济",
+   "信用市场",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/Z6vzg4s2R8A/"
+ },
+ {
+  "id": "cy3dtWREBnE",
+  "title": "在科幻小说时代交易｜TCAF 271",
+  "channel": "The Compound",
+  "guests": "Shannon Saccocia、Owen Lamont",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 5446,
+  "topics": [
+   "投资",
+   "人工智能",
+   "科技趋势",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/cy3dtWREBnE/"
+ },
+ {
+  "id": "fJ9ikum0zaA",
+  "title": "走进 Artificial Analysis v5：AI 排行榜是如何重建的",
+  "channel": "Latent Space",
+  "guests": "Micah Hill-Smith、George Cameron",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 7423,
+  "topics": [
+   "模型评测",
+   "AI 智能体",
+   "AI 基础设施",
+   "机器人与物理 AI"
+  ],
+  "url": "https://pod-exp.pages.dev/fJ9ikum0zaA/"
+ },
+ {
+  "id": "hUy9XzbPdNo",
+  "title": "人人都押注 OpenAI。他却把基金的 10% 押在了 Anthropic 上",
+  "channel": "How I Invest Podcast",
+  "guests": "Jeff Richards",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3054,
+  "topics": [
+   "投资",
+   "人工智能",
+   "AI 基础设施",
+   "机器人与物理 AI"
+  ],
+  "url": "https://pod-exp.pages.dev/hUy9XzbPdNo/"
+ },
+ {
+  "id": "ijKv4HiYFr0",
+  "title": "在市场周期中坚持投资的重要性",
+  "channel": "Goldman Sachs",
+  "guests": "Sharmin Mossavar-Rahmani",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1268,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "地缘政治",
+   "职业发展"
+  ],
+  "url": "https://pod-exp.pages.dev/ijKv4HiYFr0/"
+ },
+ {
+  "id": "nPVx2GXAG4Y",
+  "title": "AI 打破数学的一年：2026 年回顾",
+  "channel": "IBM Technology",
+  "guests": "Kush Varshney",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3979,
+  "topics": [
+   "数学与科学",
+   "人工智能",
+   "AI 研究"
+  ],
+  "url": "https://pod-exp.pages.dev/nPVx2GXAG4Y/"
+ },
+ {
+  "id": "snQcW7SmYzE",
+  "title": "Paul Kedrosky：AI 热潮尚未结束——至少现在还没有",
+  "channel": "Prof G Markets",
+  "guests": "Paul Kedrosky",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3424,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "投资",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/snQcW7SmYzE/"
+ },
+ {
+  "id": "tbHjX_0jVLA",
+  "title": "黄仁勋的证词“计算”不通｜The Vergecast",
+  "channel": "The Verge",
+  "guests": "",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 6321,
+  "topics": [
+   "人工智能",
+   "半导体",
+   "地缘政治",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/tbHjX_0jVLA/"
+ },
+ {
+  "id": "uSjGUNia9M0",
+  "title": "他 16 岁时在没有 AI 的情况下黑进了美国政府（接下来会发生什么）",
+  "channel": "The Rollup",
+  "guests": "Mustafa Al-Bassam",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3501,
+  "topics": [
+   "AI 智能体",
+   "AI 安全",
+   "加密与 Web3",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/uSjGUNia9M0/"
+ },
+ {
+  "id": "vbLFDuAKZE0",
+  "title": "Covenant 计划如何量产远程导弹",
+  "channel": "a16z",
+  "guests": "Abby Denburg",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 2604,
+  "topics": [
+   "产业科技",
+   "制造业",
+   "地缘政治",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/vbLFDuAKZE0/"
+ },
+ {
+  "id": "wyM8cSv85hk",
+  "title": "为什么 Bot 正火",
+  "channel": "Latent Space",
+  "guests": "Lauren Tan、Matt Palmer",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3758,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "产品",
+   "模型评测"
+  ],
+  "url": "https://pod-exp.pages.dev/wyM8cSv85hk/"
+ },
+ {
+  "id": "yfcHhAiXdm0",
+  "title": "50/30/20 是新的 60/40 吗？私募市场的新时代",
+  "channel": "iConnections",
+  "guests": "Pei Yin",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1809,
+  "topics": [
+   "投资",
+   "信用市场",
+   "人工智能",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/yfcHhAiXdm0/"
+ },
+ {
+  "id": "z4somGCNPZo",
+  "title": "为什么 NVIDIA 正在与竞争对手联手｜Lightwork",
+  "channel": "Lightspeed",
+  "guests": "",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1664,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "AI 基础设施",
+   "数学与科学"
+  ],
+  "url": "https://pod-exp.pages.dev/z4somGCNPZo/"
+ },
+ {
+  "id": "2cad98CN1fY",
+  "title": "我们的主持人给黄仁勋的证词打分",
+  "channel": "Yahoo Finance",
+  "guests": "",
+  "published": "2026-12-03",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1905,
+  "topics": [
+   "半导体",
+   "地缘政治",
+   "投资",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/2cad98CN1fY/"
+ },
+ {
+  "id": "_gAqLAV8S8w",
+  "title": "市场回调更新：我们买入之前必须发生什么｜Ross Haber",
+  "channel": "TraderLion",
+  "guests": "Ross Haber",
+  "published": "2026-12-03",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 5187,
+  "topics": [
+   "交易",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/_gAqLAV8S8w/"
+ },
+ {
+  "id": "hUCn9ZnXujQ",
+  "title": "从空循环构建编码智能体 Harness——Tejas Kumar，IBM",
+  "channel": "AI Engineer",
+  "guests": "Tejas Kumar",
+  "published": "2026-12-03",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 3679,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "AI 基础设施",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/hUCn9ZnXujQ/"
+ },
+ {
+  "id": "oJFEVUVor7I",
+  "title": "DigitalOcean CEO 谈为什么 AI 的下一阶段是推理｜TomorrowX 现场直播",
+  "channel": "After Earnings",
+  "guests": "Paddy Srinivasan",
+  "published": "2026-12-03",
+  "addedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "duration": 1297,
+  "topics": [
+   "AI 基础设施",
+   "云基础设施",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/oJFEVUVor7I/"
+ },
+ {
   "id": "2q3hhDDmgpQ",
   "title": "为什么 ChatGPT 和 Claude 的写作仍然不像人类",
   "channel": "a16z",

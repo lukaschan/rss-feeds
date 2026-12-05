@@ -5,9 +5,24 @@
 <link>https://allin.qiaomu.ai/</link>
 <description>All-In 播客每日新增中文精读（自建 RSS）：存档冻结后新发表的文章，每篇带封面图与中文精读全文，文末附原节目视频链接；冻结前的全部文章见 allin.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 11:06:20 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 03:41:07 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://rss-feeds-8x2.pages.dev/allin-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>E299 黄仁勋遭拷问、英伟达承压、加密恐慌与巴菲特遗产</title>
+<link>https://allin.qiaomu.ai/ep/e299/</link>
+<guid isPermaLink="true">https://allin.qiaomu.ai/ep/e299/</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+<category>All-In</category>
+<description>从黄仁勋听证争议、英伟达与芯片出口政策，到 AI 对加密体系的威胁，再到巴菲特留下的投资遗产与处世之道。 含官方音频、视频与英文文稿。</description>
+<enclosure url="https://allin.qiaomu.ai/og/e299.jpg" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://allin.qiaomu.ai/og/e299.jpg" alt="" /></p>
+<p><em>2026-12-05</em></p>
+<p>从黄仁勋听证争议、英伟达与芯片出口政策，到 AI 对加密体系的威胁，再到巴菲特留下的投资遗产与处世之道。 含官方音频、视频与英文文稿。</p>
+<p>本期站方暂未提供中文精读（无 Markdown 版），以下为本期简介；可通过文末链接观看原节目视频，或打开中文精读网页版查看。</p>
+<hr />
+<p>原节目视频（YouTube）：<a href="https://www.youtube.com/watch?v=JxMjFeuXS3w">https://www.youtube.com/watch?v=JxMjFeuXS3w</a><br />中文精读网页版：<a href="https://allin.qiaomu.ai/ep/e299/">https://allin.qiaomu.ai/ep/e299/</a></p>]]></content:encoded>
+</item>
 <item>
 <title>CrowdStrike CEO：AI 网络攻击浪潮、超高速黑客攻击与补丁难题</title>
 <link>https://allin.qiaomu.ai/ep/crowdstrike-ceo-ai-cyberattack-wave-hyperspeed-hacks/</link>
