@@ -1,5 +1,275 @@
 [
  {
+  "id": "4jC2giO0Ngo",
+  "title": "詹森作证、比特币崩盘、Anthropic 比 META 更值钱、美联储加息｜Basis Points",
+  "channel": "Basis Points ",
+  "guests": "",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 4581,
+  "topics": [
+   "人工智能",
+   "企业软件",
+   "半导体",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/4jC2giO0Ngo/"
+ },
+ {
+  "id": "6qamBMfMLTA",
+  "title": "比特币底部：Cathie Wood 正在关注什么｜In The Know",
+  "channel": "ARK Invest",
+  "guests": "Frank Downing",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 4511,
+  "topics": [
+   "AI 安全",
+   "加密与 Web3",
+   "宏观经济",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/6qamBMfMLTA/"
+ },
+ {
+  "id": "8tfMvZtcKwU",
+  "title": "比特币终于结束了吗？",
+  "channel": "Anthony Pompliano",
+  "guests": "Jordi Visser",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 3642,
+  "topics": [
+   "加密与 Web3",
+   "人工智能",
+   "投资",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/8tfMvZtcKwU/"
+ },
+ {
+  "id": "JxMjFeuXS3w",
+  "title": "黄仁勋遭拷问、英伟达承压、加密恐慌与沃伦·巴菲特的遗产",
+  "channel": "All-In Podcast",
+  "guests": "",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 5200,
+  "topics": [
+   "人工智能",
+   "半导体",
+   "投资",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/JxMjFeuXS3w/"
+ },
+ {
+  "id": "Kq6XmI4w7L4",
+  "title": "Hugging Face CEO 解释：为什么美中 AI 竞赛并不接近",
+  "channel": "Yahoo Finance",
+  "guests": "Clem Delangue",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 1265,
+  "topics": [
+   "开源软件",
+   "AI 基础设施",
+   "AI 安全",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/Kq6XmI4w7L4/"
+ },
+ {
+  "id": "YjTriVKrMnI",
+  "title": "为什么新芯片公司不值得投资、世界模型为何被高估｜对话 Recursive 的 Richard Socher",
+  "channel": "20VC with Harry Stebbings",
+  "guests": "Richard Socher",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 3515,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "AI 智能体",
+   "AI 研究"
+  ],
+  "url": "https://pod-exp.pages.dev/YjTriVKrMnI/"
+ },
+ {
+  "id": "aBuyeswR8zI",
+  "title": "人形机器人可能比我们想象中来得更快",
+  "channel": "Decoder with Nilay Patel",
+  "guests": "Oliver Cameron",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 3260,
+  "topics": [
+   "机器人与物理 AI",
+   "人工智能",
+   "AI 基础设施",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/aBuyeswR8zI/"
+ },
+ {
+  "id": "ccPDvVFIGuI",
+  "title": "周末收听：Power On 对话 Meta 的 Andrew Bosworth 和 Alan Dye，谈他们打算……",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Andrew Bosworth、Alan Dye",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 3877,
+  "topics": [
+   "AI 智能体",
+   "人工智能",
+   "产品",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/ccPDvVFIGuI/"
+ },
+ {
+  "id": "dI43PgZ-e2g",
+  "title": "后加密时代，比特币跌至 5 万美元，伯尼的超级智能禁令｜David Friedberg 做客",
+  "channel": "Peter H. Diamandis",
+  "guests": "Emad Mostaque、David Friedberg",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 7908,
+  "topics": [
+   "AI 安全",
+   "AI 基础设施",
+   "加密与 Web3",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/dI43PgZ-e2g/"
+ },
+ {
+  "id": "jluFLznjXSo",
+  "title": "数据团队的新工作是为 AI 提供上下文｜George Fraser，Fivetran",
+  "channel": "AI Engineer",
+  "guests": "George Fraser",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 1641,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "商业分析",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/jluFLznjXSo/"
+ },
+ {
+  "id": "tHRy7rlm7R4",
+  "title": "紧急直播：比特币报 4.2 万美元",
+  "channel": "threadguy",
+  "guests": "Rasmer、B16Z、Trout、Luke",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 6530,
+  "topics": [
+   "加密与 Web3",
+   "交易",
+   "投资",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/tHRy7rlm7R4/"
+ },
+ {
+  "id": "Bh0huqOUkNI",
+  "title": "OpenAI 增长放缓及其对市场意味着什么｜每周综述",
+  "channel": "Steve Eisman",
+  "guests": "",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 1348,
+  "topics": [
+   "AI 基础设施",
+   "人工智能",
+   "投资",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/Bh0huqOUkNI/"
+ },
+ {
+  "id": "F2daiBeSLOg",
+  "title": "红杉（Sequoia）的 Alfred Lin 谈 AI 投资现状",
+  "channel": "Sources Podcast",
+  "guests": "Alfred Lin",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 4202,
+  "topics": [
+   "人工智能",
+   "投资",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/F2daiBeSLOg/"
+ },
+ {
+  "id": "OU0iA4Xo3Xw",
+  "title": "停止逐条提示，开始委派工作｜Factory 的 Ross Cefalu 与 Dex Horthy",
+  "channel": "AI Engineer",
+  "guests": "Ross Cefalu、Dex Horthy",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 3685,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/OU0iA4Xo3Xw/"
+ },
+ {
+  "id": "dTMqbUqf8JU",
+  "title": "迷因股票与免佣金财报：Vlad Tenev 做客《Masters in Business》｜《Masters in Business》",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Vlad Tenev",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 3609,
+  "topics": [
+   "金融基础设施",
+   "投资",
+   "创业与经营",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/dTMqbUqf8JU/"
+ },
+ {
+  "id": "u3atztzabrs",
+  "title": "142. AI 智能体是新的云客户。谁会拿到钱，以及黄仁勋遭遇重击。",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "",
+  "published": "2026-12-04",
+  "addedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "duration": 4544,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "AI 安全",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/u3atztzabrs/"
+ },
+ {
   "id": "2kRAjHstUOY",
   "title": "黄仁勋还会再次辞职吗？Kara 和 Scott 预测……",
   "channel": "Pivot with Kara Swisher and Scott Galloway",
