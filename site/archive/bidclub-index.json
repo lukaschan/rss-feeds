@@ -1,5 +1,77 @@
 [
  {
+  "slug": "acquired-2026-12-06-lego",
+  "title": "LEGO",
+  "title_alt": "LEGO",
+  "show_id": "acquired",
+  "show": "Acquired",
+  "lang": "EN",
+  "date": "2026-12-06",
+  "published_at": "2026-12-07T03:09:48+00:00",
+  "duration_min": 241,
+  "url": "https://bidclub.ai/e/acquired-2026-12-06-lego"
+ },
+ {
+  "slug": "tulongzhishu-2026-12-06-ai-40",
+  "title": "AI模型“进化论”---孔雀、食物与天敌---40页PPT solo",
+  "title_alt": "The “Evolution” of AI Models: Peacocks, Food and Predators — A 40-Page PPT Solo",
+  "show_id": "tulongzhishu",
+  "show": "屠龙之术",
+  "lang": "ZH",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T18:48:17+00:00",
+  "duration_min": 34,
+  "url": "https://bidclub.ai/e/tulongzhishu-2026-12-06-ai-40"
+ },
+ {
+  "slug": "sam-altman-what-ai-could-make-possible-next",
+  "title": "Sam Altman on Why The Future is Getting Harder to Predict",
+  "title_alt": "萨姆·奥特曼谈未来为何越来越难以预测",
+  "show_id": "a16z",
+  "show": "The a16z Show",
+  "lang": "EN",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T16:13:59+00:00",
+  "duration_min": 46,
+  "url": "https://bidclub.ai/e/sam-altman-what-ai-could-make-possible-next"
+ },
+ {
+  "slug": "why-capital-is-critical-age-ai-scott-wu-cognitio",
+  "title": "Why Capital is Critical in the Age of AI | Scott Wu, Cognition",
+  "title_alt": "为何资本在 AI 时代至关重要｜Scott Wu，Cognition",
+  "show_id": "davidsenra",
+  "show": "David Senra",
+  "lang": "EN",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T13:00:29+00:00",
+  "duration_min": 59,
+  "url": "https://bidclub.ai/e/why-capital-is-critical-age-ai-scott-wu-cognitio"
+ },
+ {
+  "slug": "jev-system-1-model-typesafe-ai-s-diogo-almeida-m",
+  "title": "Jev, the System 1 Model: TypeSafe AI's Diogo Almeida on Maximizing Intelligence/$, from Latent.Space",
+  "title_alt": "Jev，系统1模型：TypeSafe AI 的 Diogo Almeida 谈如何最大化每美元智能，来自 Latent.Space",
+  "show_id": "cogrev",
+  "show": "The Cognitive Revolution",
+  "lang": "EN",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T12:15:25+00:00",
+  "duration_min": 157,
+  "url": "https://bidclub.ai/e/jev-system-1-model-typesafe-ai-s-diogo-almeida-m"
+ },
+ {
+  "slug": "top-100-papers-2026-neurips-2026-preview-alphaxi",
+  "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+  "title_alt": "2026年顶级论文100篇——与 alphaXiv 前瞻 NeurIPS 2026",
+  "show_id": "latentspace",
+  "show": "Latent Space",
+  "lang": "EN",
+  "date": "2026-12-06",
+  "published_at": "2026-12-06T05:37:01+00:00",
+  "duration_min": 90,
+  "url": "https://bidclub.ai/e/top-100-papers-2026-neurips-2026-preview-alphaxi"
+ },
+ {
   "slug": "svvector-2026-12-06-x-ai",
   "title": "硅谷坐标X密码学专家张嘉恒：AI攻破密码学？Anthropic是全球最大网络安全公司？",
   "title_alt": "Silicon Valley Coordinates X: Cryptography Expert Zhang Jiaheng — Can AI Break Cryptography? Is Anthropic the World’s Largest Cybersecurity Company?",

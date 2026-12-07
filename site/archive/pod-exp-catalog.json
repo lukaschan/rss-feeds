@@ -1,5 +1,224 @@
 [
  {
+  "id": "-u0qpWY1_5A",
+  "title": "投资者如何从运动队赚到数百万美元（从球迷到股东）",
+  "channel": "CAZ Investments",
+  "guests": "Ian Charles、David O’Connor、Sam Kennedy",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 4278,
+  "topics": [
+   "投资",
+   "商业分析",
+   "消费与文化",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/-u0qpWY1_5A/"
+ },
+ {
+  "id": "Eqt3VdmhJMw",
+  "title": "“Jensen Huang 撑不过未来 6 个月”",
+  "channel": "RiskReversal Media",
+  "guests": "",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 1949,
+  "topics": [
+   "投资",
+   "半导体",
+   "AI 基础设施",
+   "加密与 Web3"
+  ],
+  "url": "https://pod-exp.pages.dev/Eqt3VdmhJMw/"
+ },
+ {
+  "id": "MM7WTNSd4OE",
+  "title": "云计算的超级碗：给 AWS re:Invent 2026 打分",
+  "channel": "The Enterprise AI Show",
+  "guests": "",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 3688,
+  "topics": [
+   "云基础设施",
+   "AI 基础设施",
+   "AI 智能体",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/MM7WTNSd4OE/"
+ },
+ {
+  "id": "P5goeLMBoI4",
+  "title": "餐厅正在挣扎——这位餐饮大亨为何能蒸蒸日上",
+  "channel": "Prof G Markets",
+  "guests": "Danny Meyer",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 3607,
+  "topics": [
+   "创业与经营",
+   "领导力",
+   "消费与文化"
+  ],
+  "url": "https://pod-exp.pages.dev/P5goeLMBoI4/"
+ },
+ {
+  "id": "Xa6rrKzNTIg",
+  "title": "深入科技行业增长最快的岗位：为什么人人都在招聘前置部署工程师",
+  "channel": "Lenny's Podcast",
+  "guests": "Jack Gaul",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 5624,
+  "topics": [
+   "职业发展",
+   "产品",
+   "企业软件",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/Xa6rrKzNTIg/"
+ },
+ {
+  "id": "YzBZ2b_cdM0",
+  "title": "iPad：史蒂夫·乔布斯如何基本上打造出 iPhone",
+  "channel": "Version History",
+  "guests": "Nilay Patel、Walt Mossberg",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 3837,
+  "topics": [
+   "产品",
+   "消费与文化",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/YzBZ2b_cdM0/"
+ },
+ {
+  "id": "cdl_lJoOG60",
+  "title": "我做过的最好投资如今下跌 95%｜对话 David Fagan 和 Stig Brodersen（TIP867）",
+  "channel": "The Investor’s Podcast",
+  "guests": "David Fagan",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 4575,
+  "topics": [
+   "投资",
+   "心理与关系",
+   "创业与经营",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/cdl_lJoOG60/"
+ },
+ {
+  "id": "lL_hpbKtEnw",
+  "title": "NVIDIA 进入“反派模式”之际，Uber 能赢下这场自动驾驶轮盘赌吗？",
+  "channel": "The Road to Autonomy",
+  "guests": "",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 2406,
+  "topics": [
+   "机器人与物理 AI",
+   "商业分析",
+   "半导体",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/lL_hpbKtEnw/"
+ },
+ {
+  "id": "oXqDllZfe5g",
+  "title": "Sam Altman 谈为什么未来正变得越来越难预测",
+  "channel": "a16z",
+  "guests": "Sam Altman",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 2789,
+  "topics": [
+   "人工智能",
+   "AI 安全",
+   "AI 智能体",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/oXqDllZfe5g/"
+ },
+ {
+  "id": "u-Gy1PQ4dYw",
+  "title": "编程智能体的推理工程｜Philip Kiely，Baseten",
+  "channel": "AI Engineer",
+  "guests": "Philip Kiely",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 1471,
+  "topics": [
+   "AI 基础设施",
+   "AI 智能体",
+   "AI 编程",
+   "模型评测"
+  ],
+  "url": "https://pod-exp.pages.dev/u-Gy1PQ4dYw/"
+ },
+ {
+  "id": "w-qJVSKI0zk",
+  "title": "NeurIPS 2026 前瞻｜alphaXiv 评选的 2026 年百强论文",
+  "channel": "Latent Space",
+  "guests": "Rehaan Ahmad、Lino Le Van、Daniel Kim",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 5277,
+  "topics": [
+   "AI 研究",
+   "AI 智能体",
+   "AI 基础设施",
+   "机器人与物理 AI"
+  ],
+  "url": "https://pod-exp.pages.dev/w-qJVSKI0zk/"
+ },
+ {
+  "id": "y-Z2YeXnMWw",
+  "title": "为什么资本在 AI 时代至关重要｜Scott Wu，Cognition",
+  "channel": "David Senra",
+  "guests": "Scott Wu",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 3564,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "企业软件",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/y-Z2YeXnMWw/"
+ },
+ {
+  "id": "QMtY2ZVLyUY",
+  "title": "智能体形态：从长时程到开放式——Yacine Mahdid，@deeplearningexplained",
+  "channel": "AI Engineer",
+  "guests": "Yacine Mahdid",
+  "published": "2026-12-05",
+  "addedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "duration": 3623,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "AI 研究",
+   "制造业"
+  ],
+  "url": "https://pod-exp.pages.dev/QMtY2ZVLyUY/"
+ },
+ {
   "id": "4jC2giO0Ngo",
   "title": "詹森作证、比特币崩盘、Anthropic 比 META 更值钱、美联储加息｜Basis Points",
   "channel": "Basis Points ",
