@@ -1,5 +1,322 @@
 [
  {
+  "id": "-1rF4zRX2Oo",
+  "title": "90% 代币化股票背后鲜为人知的公司｜Yoshi Yokokawa",
+  "channel": "Empire",
+  "guests": "Yoshi Yokokawa",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 3806,
+  "topics": [
+   "金融基础设施",
+   "加密与 Web3",
+   "投资",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/-1rF4zRX2Oo/"
+ },
+ {
+  "id": "1F9aMrQKhA0",
+  "title": "乐高：有史以来最伟大的玩具（音频）",
+  "channel": "Acquired",
+  "guests": "",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 14483,
+  "topics": [
+   "商业分析",
+   "制造业",
+   "消费与文化",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/1F9aMrQKhA0/"
+ },
+ {
+  "id": "6uRJ2B7h8Oo",
+  "title": "为什么私募股权青睐游泳学校｜Nick Trowbridge 访谈",
+  "channel": "Acquiring Minds",
+  "guests": "Nick Trowbridge",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 4899,
+  "topics": [
+   "创业与经营",
+   "商业分析",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/6uRJ2B7h8Oo/"
+ },
+ {
+  "id": "A0FyesGaIyo",
+  "title": "AI 研究者能跑赢收益递减吗？｜Tom Davidson 谈 AI 起飞",
+  "channel": "Justified Posteriors: The Economics of AI Podcast",
+  "guests": "Tom Davidson",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 5163,
+  "topics": [
+   "AI 研究",
+   "AI 安全",
+   "人工智能",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/A0FyesGaIyo/"
+ },
+ {
+  "id": "BLXKd0IUqM8",
+  "title": "一条规则、一个一次性 Skill：借助 ast-grep 进行 Agent 迁移｜Justin Poehnelt，Helen’s Foundry",
+  "channel": "AI Engineer",
+  "guests": "",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 1445,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "模型评测"
+  ],
+  "url": "https://pod-exp.pages.dev/BLXKd0IUqM8/"
+ },
+ {
+  "id": "FwxsLl2OLIk",
+  "title": "为什么科技巨头将在 2027 年面临新风险｜The Real Eisman Playbook 第 87 期",
+  "channel": "Steve Eisman",
+  "guests": "Craig Moffett、Michael Nathanson",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 3085,
+  "topics": [
+   "投资",
+   "商业分析",
+   "AI 基础设施",
+   "信用市场"
+  ],
+  "url": "https://pod-exp.pages.dev/FwxsLl2OLIk/"
+ },
+ {
+  "id": "JPt21ArQ8Ec",
+  "title": "机器人热潮与现实｜YC Paper Club",
+  "channel": "Y Combinator",
+  "guests": "Yilun Du、Hanming Ye、Vincent Song、Josh Gruenstein、Nolan Fey",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 3831,
+  "topics": [
+   "机器人与物理 AI",
+   "AI 智能体",
+   "AI 研究",
+   "产业科技"
+  ],
+  "url": "https://pod-exp.pages.dev/JPt21ArQ8Ec/"
+ },
+ {
+  "id": "M9fdW0Egz4Q",
+  "title": "AI 小玩意要来了，以及 2027 年的其他科技预测",
+  "channel": "The Verge",
+  "guests": "",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 2034,
+  "topics": [
+   "人工智能",
+   "科技趋势",
+   "产品",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/M9fdW0Egz4Q/"
+ },
+ {
+  "id": "PJl4T1vZ-nI",
+  "title": "为什么优秀工程师都不愿去 Meta 工作｜无人得见的 Elon Musk｜Steve Jurvetson",
+  "channel": "20VC with Harry Stebbings",
+  "guests": "Steve Jurvetson",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 5435,
+  "topics": [
+   "AI 安全",
+   "AI 基础设施",
+   "投资",
+   "航天"
+  ],
+  "url": "https://pod-exp.pages.dev/PJl4T1vZ-nI/"
+ },
+ {
+  "id": "Ra9R_egIXLQ",
+  "title": "如何为一位患者建造一座工厂｜Fred Parietti，Multiply Labs",
+  "channel": "Latent Space",
+  "guests": "Fred Parietti",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 5434,
+  "topics": [
+   "机器人与物理 AI",
+   "生命科学",
+   "制造业",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/Ra9R_egIXLQ/"
+ },
+ {
+  "id": "WCKuil8DKfw",
+  "title": "为什么英伟达将不得不再解雇黄仁勋",
+  "channel": "Prof G Markets",
+  "guests": "",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 3766,
+  "topics": [
+   "半导体",
+   "地缘政治",
+   "加密与 Web3",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/WCKuil8DKfw/"
+ },
+ {
+  "id": "cVP6SOLLR6Q",
+  "title": "他在苹果身上错过了 100 亿美元——随后打造了一家 20 亿美元的公司",
+  "channel": "How I Invest Podcast",
+  "guests": "Matt Brown",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 3478,
+  "topics": [
+   "创业与经营",
+   "领导力",
+   "金融基础设施",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/cVP6SOLLR6Q/"
+ },
+ {
+  "id": "dyeea15BcH8",
+  "title": "模型训练负责人：AI 研究关键概念入门｜Charlie O'Neill",
+  "channel": "Ryan Peterman",
+  "guests": "Charlie O'Neill",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 4205,
+  "topics": [
+   "AI 研究",
+   "AI 基础设施",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/dyeea15BcH8/"
+ },
+ {
+  "id": "foA3Iio0Uzs",
+  "title": "AI Engineer Sydney 2026 主题演讲直播｜第 1 天",
+  "channel": "AI Engineer",
+  "guests": "Shawn “swyx” Wang、Drew Breunig、Mike Chambers、Aaron Villalpando、Tanya Dixit、Dr Sam Donegan",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 8254,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "AI 基础设施",
+   "AI 编程"
+  ],
+  "url": "https://pod-exp.pages.dev/foA3Iio0Uzs/"
+ },
+ {
+  "id": "idy4LyVycis",
+  "title": "335 ｜ Breaking Analysis ｜ AWS 与专长的经济学",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Michael Dell",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 2003,
+  "topics": [
+   "AI 基础设施",
+   "人工智能",
+   "企业软件",
+   "AI 智能体"
+  ],
+  "url": "https://pod-exp.pages.dev/idy4LyVycis/"
+ },
+ {
+  "id": "jq7iCzAwgAM",
+  "title": "透视美国新一轮军备竞赛｜a16z、Saronic、Planet、Booz Allen、Apex 等更多机构",
+  "channel": "Sourcery with Molly O'Shea",
+  "guests": "Dan Wright、Will Marshall、Connor Love、Ian Cinnamon、Andy Markoff、Rob Lehman、John Conafay、Horacio Rozanski",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 3576,
+  "topics": [
+   "地缘政治",
+   "产业科技",
+   "航天",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/jq7iCzAwgAM/"
+ },
+ {
+  "id": "nV0zlmYlfuM",
+  "title": "FTX 差点杀死 Backpack。现在，CFTC 率先批准了它",
+  "channel": "Bankless",
+  "guests": "Armani Ferrante",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 3902,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/nV0zlmYlfuM/"
+ },
+ {
+  "id": "pYrjzlb71ko",
+  "title": "与 Lumen 的 Ana White 一起，通过人才领导力推动人才转型｜Invested at Work",
+  "channel": "Morgan Stanley",
+  "guests": "Ana White",
+  "published": "2026-12-07",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 1560,
+  "topics": [
+   "人工智能",
+   "领导力",
+   "职业发展"
+  ],
+  "url": "https://pod-exp.pages.dev/pYrjzlb71ko/"
+ },
+ {
+  "id": "_uyN-ie7L9g",
+  "title": "机器信任｜CJ Avilla，Anthropic",
+  "channel": "AI Engineer",
+  "guests": "CJ Avilla",
+  "published": "2026-12-06",
+  "addedAt": "2026-12-08",
+  "updatedAt": "2026-12-08",
+  "duration": 1572,
+  "topics": [
+   "AI 智能体",
+   "AI 安全",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/_uyN-ie7L9g/"
+ },
+ {
   "id": "-u0qpWY1_5A",
   "title": "投资者如何从运动队赚到数百万美元（从球迷到股东）",
   "channel": "CAZ Investments",
