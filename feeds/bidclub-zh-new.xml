@@ -5,9 +5,171 @@
 <link>https://bidclub.ai/</link>
 <description>BidClub 每日新增节目（中文版）：存档冻结后新出的期数，全部带中文要点+摘要（不截断，原文链接在条目末尾）；冻结前的全部期数见 bidclub-zh.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 07:45:32 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 06:48:32 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://raw.githubusercontent.com/lukaschan/rss-feeds/main/feeds/bidclub-zh-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>我们为何暂时退出比特币 + Ether.fi CEO称代币市场“失灵”</title>
+<link>https://bidclub.ai/zh/e/why-we-re-out-bitcoin-now-ether-fi-s-ceo-says-to</link>
+<guid isPermaLink="true">https://bidclub.ai/zh/e/why-we-re-out-bitcoin-now-ether-fi-s-ceo-says-to</guid>
+<pubDate>Wed, 09 Dec 2026 03:34:18 +0000</pubDate>
+<category>The Edge Podcast</category>
+<category>edgepod</category>
+<description>杠杆促使DeFi Dad、Nomatic清仓Bitcoin，双方仍不排除回归。Ether.fi营收Q1至Q4翻倍以上，ETHFI仍跟随ETH；Silagadze预计2026年营收约4500万美元、运营盈亏平衡。代币与企业价值的法律连接未定；回购先抵消排放，销毁或待2027年中后期增长及治理批准。</description>
+<content:encoded><![CDATA[<p><img src="https://i1.ytimg.com/vi/TE4axIFVkEk/hqdefault.jpg" alt="" /></p>
+<p><em>The Edge Podcast · DeFi Dad、Nomatic、Mike Silagadze · 2026-12-09 · 60 min · 原语言 EN</em></p>
+<p>杠杆促使DeFi Dad、Nomatic清仓Bitcoin，双方仍不排除回归。Ether.fi营收Q1至Q4翻倍以上，ETHFI仍跟随ETH；Silagadze预计2026年营收约4500万美元、运营盈亏平衡。代币与企业价值的法律连接未定；回购先抵消排放，销毁或待2027年中后期增长及治理批准。</p>
+<h2>要点 TL;DR</h2><ul><li><strong>杠杆让这轮抛售演变成组合重置后，DeFi Dad和Nomatic已彻底清仓Bitcoin。</strong>Dad在5万美元关口失守后不再继续防守仓位；Nomatic持有9年后在约5.8万美元卖出，随后增持长期持有的HYPE，并开始建立Pearl仓位。两人都不排除重新买入，但以长期持有资产作抵押借款耗费的精力超出预期：“占用的精力比我想象的多。”</li><li><strong>两位主持人如今把安全升级能否协调推进，也视为投资逻辑的一部分。</strong>Nomatic担心Bitcoin面对量子风险时各方立场分裂，但他说最近社区的回应“相当积极”。Dad推测Ethereum的后量子工作可能在2027年上半年落地；Nomatic更广泛的教训是“要更快地更新自己的判断”。</li><li><strong>Ether.fi业务增长，并未打破ETHFI与ETH的相关性。</strong>Silagadze称两者价格走势“就是同一条线”，尽管营收从Q1到Q4翻倍以上，卡交易额截至11月增长逾3倍。他预计2026年营收约4500万美元、运营大致盈亏平衡，且营收来源正逐步摆脱对质押的依赖。</li><li><strong>Ether.fi希望企业价值最终能传导给ETHFI持有人，但法律上的连接方式仍未敲定。</strong>Silagadze承认外界担心「股权割韭菜」（“equity rug”），并讨论了收购所得进入信托、换成代币化股权，以及IPO后用所得买入代币等方案。没有一项已经定案；缺少的不是又一次承诺，而是一个“经得起法律检验”的权利安排。</li><li><strong>Ether.fi回购的首要目标是抵消代币排放，只有未来出现盈余才可能销毁。</strong>此前回购计划的目标为5000万美元；Silagadze称计划并未停止，而是转为与营收挂钩的机制。如果业务增长带来足够盈余且治理投票通过，销毁可能在2027年年中至年底启动。</li><li><strong>会员质押让ETHFI当前就有了回购预期之外的用途。</strong>Silagadze称，约两个半月内已有超过3000万枚代币参与质押，按他的估算约占总供应量的3.5%，可换取更高返现和旅行权益等福利。约1%的质押收益并非重点，真正重要的是这些福利：“这本质上是一次利益绑定。”</li><li><strong>Silagadze认为，只要扩大用户覆盖并改善单客经济，营收有望达到10亿美元。</strong>区域牌照应能在2027年解锁更好的本地化产品；永续合约等业务也可能把每用户营收从约700至750美元推向1000美元。若用户达到100万至200万，他认为未来一两年做到这一营收“并非不可能”。</li></ul>
+<h2>摘要 Digest</h2><h4>1. 杠杆终结了主持人长期持有Bitcoin的策略</h4>
+<ul><li>本次组合更新接在周四对Silagadze的采访之后。DeFi Dad称，周五至周六的抛售可能让人联想到2022年6月3AC平仓、Terra-Luna事件后的市场波动，或2018年末的国库资产清算。两位主持人在12月7日周一谈及退出Bitcoin的决定。Dad说，自己此前从未被强平的纪录在上周五被打破。</li><li>对Dad而言，以代币化Bitcoin作抵押借款，既能获得流动性，又不必卖出资产并触发更多税负。他最近估算这部分仓位的平均成本约为4.5万美元，因此把5万美元设为个人防守线。跌破后，“一切都不再有保障”：他不愿再投入资金，最终认赔离场，也是10年来第一次彻底退出Bitcoin。</li><li>Nomatic在持有9年后，于约5.8万美元卖出全部Bitcoin仓位；他此前同样以该仓位作抵押借款。他说自己已经不太想继续持有，只是因为它是Bitcoin才留着——像一件“过去的遗物”。卖出后，他增持长期持有的HYPE，并开始建立Pearl仓位；今后希望减少以抵押品借款。</li><li>代价是灵活性下降：Nomatic的朋友在讨论抄底，他却觉得自己不得不卖出以保住本金。防守抵押品“占用的精力比我想象的多”。Dad回忆，周五晚上自己盯着价格，而不是陪孩子：“我的计划彻底搞砸了。”两人都不排除重新持有Bitcoin。</li></ul>
+<h4>2. 安全协调能力成为资产逻辑的一部分</h4>
+<ul><li>Dad说，Cloudflare CEO发布的一些帖子后来被删除，内容似乎暗示AI在密码学领域取得突破；这些信息加速了他的卖出，但并非唯一原因。他认为Bitcoin归零的可能性很低，但并非不存在。他关注的资本问题是：圈外人会买入吗，还是这只是在加密圈既有投资者之间“击鼓传花”？</li><li>去年Nic Carter提出量子风险后，Nomatic的担忧加深，因为Bitcoin社区的应对显得四分五裂：两个阵营可以围绕“天是蓝的”争论数小时。不过，他也更新了判断：过去24小时的反应“相当积极”，这说明冲击或许促成了社区所需的协调。</li><li>Dad称，Ethereum后量子工作的时间表已经从2029年提前到2027年底，而最新进展显示还可能更早——“也许”在2027年上半年，甚至几个月内。他希望开发团队主动协作、推进迁移，这样就不必担心一条安全方面的新闻在一夜之间让代币暴跌50%。</li><li>调整仓位并不意味着看空反弹：Dad根据过往经验，仍认为Bitcoin未来会创出更高高点。他指出ETH、HYPE、“Pearl”和Zcash相对强势，HYPE/BTC过去一年也创出更高高点。Nomatic的教训是“要更快地更新自己的判断”，几乎每天重新评估持仓。</li></ul>
+<h4>3. Ether.fi业务增长，代币却仍跟随ETH</h4>
+<ul><li>Silagadze称，加密行业的资本形成“脑子坏了，已经失灵”：过去一年，ETHFI和ETH的价格走势“就是同一条线”，尽管按多数指标衡量，Ether.fi的体量已扩大到原来的约3倍，Q1至Q4营收也翻倍以上。他认为这会形成自我强化的困局：如果执行和价值回流都无法改变定价，团队就会问“那为什么还要做？”他也承认，Derive和Hyperliquid凭借叙事实现了脱钩。</li><li>2026年初，Ether.fi每月交易额约为6000万美元。到11月，卡交易额已增长逾3倍，支付交易额每月约5000万至6000万美元。上线仅两个月的借贷市场规模已达约3.5亿美元，其中贷款金额为5000万至6000万美元。用户还可以非托管方式持有代币化股票等资产。</li><li>一年前，质押约占营收的90%；现在约为20%。随着质押收入占比下降，卡业务、借贷和法币业务的占比扩大。Silagadze预计2026年营收约4500万美元，运营大致盈亏平衡。这也限制了分配空间：他说，若每一美元营收都流向代币，业务一年内就会破产。</li><li>主持人的追问揭示了相互冲突的诉求：持有人既希望公司像成长股一样扩张，又希望同时进行类似分红的代币销毁。Hyperliquid的单代币结构是他们提出的对照案例；Silagadze则质疑，5年后公司需要支付薪资、办公室、营销和业务拓展费用时，把所有营收都投入回购是否可行。Nomatic认同，如果再投资能带来指数级增长，回购就没什么道理。</li></ul>
+<h4>4. 代币持有人对企业价值的权利仍未明确</h4>
+<ul><li>Nomatic询问能否把股权和代币持有人的利益合为一体，并援引加密行业“不要信任，亲自验证”的原则。Silagadze承认，「股权割韭菜」确实是合理担忧：有些项目抛弃了代币，让股权获得全部价值。他明确表示“我们希望价值流向代币”，但承诺仍需配套一个“经得起法律检验”的结构；团队还没找到足够稳妥的方案。</li><li>一种可能的路径，是修改实验室公司的设立文件，让公司清算或出售知识产权所得进入信托，再分配给代币持有人。Silagadze称，以基金会为基础的结构可能经得起法律检验，使代币获得企业价值敞口；但他也提醒，这会带来股东方面的复杂问题及其他风险。</li><li>第二种路径是将实验室公司的股权代币化，允许ETHFI持有人用代币兑换这些股权代币。Silagadze说，其他项目做过类似安排，但需要谨慎设计，而且应该是“一次性的”。这样一来，代币持有人获得经济所有权的渠道就会明确。</li><li>第三种路径是等到实验室公司IPO时再解决：用IPO所得在市场上买入流通中的ETHFI，将其纳入公司资产负债表，形成运营业务与数字资产储备并存的结构。关键仍是可信度。Silagadze更希望找到能避免被归类为证券的框架，但也承认，最终可能必须接受证券身份及其复杂性。Ether.fi尚未选择这条路。</li></ul>
+<h4>5. 回购先平衡激励，再考虑减少供应</h4>
+<ul><li>此前回购计划的目标是5000万美元。Silagadze回忆，随着回购推进，团队发现它与项目本身脱节：计划结束后，靠什么维持价值？他说：“我们没有停止回购”，而是把计划转为与营收挂钩的持续回购机制，约3个月前对外公布。</li><li>他提到的分配比例包括质押营收的约10%、Cash业务约70个基点、交易业务约20个基点。实际操作中，Ether.fi把USDC打给基金会，由基金会买入ETHFI，同时也为代币排放提供资金。公开的Dune仪表板会追踪这些资金流；Silagadze称两者“至少应该持平”。</li><li>激励机制调整针对的是一项真实补贴：过去以美元发放的返现，按他的估算综合约为2.2%，高于交换手续费收入，难以持续。现在奖励以ETHFI发放，并配合各条营收线的回购。随着借贷和交易业务增长，Silagadze预计回购金额应能显著超过代币排放，而不是逐步耗尽基金会的代币储备。</li><li>批评回购不是销毁，在供应量层面确有道理，但Silagadze希望保留资金储备。若回购量超过抵消代币排放所需的水平，未来可以考虑销毁；如果交易及其他业务增长符合预期，时间可能在2027年年中至年底。这需要治理提案并付诸执行。他认为回购的主要作用是利益绑定，并称这是“累积代币价值效率最低的方式”。</li></ul>
+<h4>6. 会员权益为质押提供了收益之外的用途</h4>
+<ul><li>ETHFI质押收益约为1%；Silagadze说，收益率后来下调，是因为“收益率似乎并没有影响需求”。会员权益包括更高返现额度、更高限额、机场贵宾室通行、旅行奖励和订阅返利。质押只是晋升更高会员等级的几种方式之一。</li><li>Silagadze称，约两个半月内，已有超过3000万枚ETHFI为会员奖励而质押；按他的估算，这约占总供应量的3.5%。“这本质上是一次利益绑定”：用户获得产品权益，而他认为更大的价值仍在企业本身，以及团队正在探索如何让代币与企业价值相连的机制。</li></ul>
+<h4>7. 轻松获得流动性，让代币发行先于产品</h4>
+<ul><li>谈到“代币工业复合体”，Silagadze认为，低流通量、高完全稀释估值的发行玩法已经走到尽头。低利率和疫情时期的刺激资金曾推动投机叙事；他说，这些用于赌博的资金如今转向了别处，包括AI股票。旧模式让项目“太容易在产品还是空中楼阁时就获得流动性”，鼓励团队先发代币、后做产品。</li><li>他把Ether.fi的代币发行归为“约在2023年”，并称那段时间发行代币的项目几乎都归零了。他说，自己当时已经有足够的财务保障，想做的是让产品真正存在，而不是再拿一笔钱离场。他希望Ether.fi能发展出可信的价值回流模式，并证明做产品是一条更成功的路。</li></ul>
+<h4>8. 扩大区域覆盖、提高单客营收支撑增长目标</h4>
+<ul><li>Silagadze预计，2027年区域牌照将帮助Ether.fi推出能与当地互联网银行竞争的产品，覆盖拉丁美洲、东南亚和中东，也可能包括欧洲。他认为，客户能够顺畅地入金、持有本币并消费后，业务才有望实现显著增长；目前这些环节仍有不少摩擦。</li><li>他把现状比作一座岛上“有这么多黄金、红宝石和其他值钱的东西”，但人们无法抵达。巴西、阿联酋或香港的用户可能在给账户入金时支付外汇成本，消费时又付一次；此外，转账还要付20-30个基点，账户里也没有本币稳定币余额。返现和低成本借款需要补偿这些摩擦；消除摩擦，才是他所说的增长解锁点。</li><li>目前每用户营收约为700至750美元，不含质押收入。随着永续合约和其他产品推出，他认为即使用户群扩大，ARPU也有望升至1000美元左右。若用户达到100万至200万，他估算营收约10亿美元在未来一两年内“并非不可能”。他希望借此证明加密行业“确实能做出真正有用的东西”。</li></ul>
+<p>来源：<a href="https://www.youtube.com/watch?v=TE4axIFVkEk">YouTube</a></p>
+<p>原文链接: <a href="https://bidclub.ai/zh/e/why-we-re-out-bitcoin-now-ether-fi-s-ceo-says-to">https://bidclub.ai/zh/e/why-we-re-out-bitcoin-now-ether-fi-s-ceo-says-to</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Ep. 046 - Amazon造SRAM芯片卖高速Token（AI加速器 / AWS re:Invent）</title>
+<link>https://bidclub.ai/zh/e/ep-046-amazon-built-sram-chip-sell-fast-tokens-a</link>
+<guid isPermaLink="true">https://bidclub.ai/zh/e/ep-046-amazon-built-sram-chip-sell-fast-tokens-a</guid>
+<pubDate>Tue, 08 Dec 2026 18:35:36 +0000</pubDate>
+<category>SemiAnalysis</category>
+<category>semianalysis</category>
+<description>Trainium 3 SR每封装4GB SRAM，近Groq LP30十倍，复用基础设施，预计2027年初量产，主打低成本高速推理。高速Token付费意愿仍分化；Trainium 3部分场景胜过Blackwell，Trainium 4宣称算力提升10倍，光互连部署仍受验证进度影响。</description>
+<content:encoded><![CDATA[<p><img src="https://i1.ytimg.com/vi/D3dB9OAHXSE/hqdefault.jpg" alt="" /></p>
+<p><em>SemiAnalysis · Jordan Nanos、Myron Xie、Clara Ee · 2026-12-08 · 45 min · 原语言 EN</em></p>
+<p>Trainium 3 SR每封装4GB SRAM，近Groq LP30十倍，复用基础设施，预计2027年初量产，主打低成本高速推理。高速Token付费意愿仍分化；Trainium 3部分场景胜过Blackwell，Trainium 4宣称算力提升10倍，光互连部署仍受验证进度影响。</p>
+<h2>要点 TL;DR</h2><ul><li><strong>Amazon的Trainium 3 SR通过增加SRAM、复用现有基础设施，以更低成本切入高速Token推理。</strong>Myron称，每个封装配备4GB SRAM，接近Groq LP30的10倍，并通过DDR5暂存KV cache，支持风冷部署。更多SRAM意味着更少的流水线切分；复用Trainium 3基础设施，也给Amazon带来成本竞争空间。Myron预计该芯片将于2027年初量产。</li><li><strong>超高速Token的付费意愿仍有分歧。</strong>Jordan因AWS已作出投入而“重新考虑”自己此前的怀疑；Myron认为量化和高频交易用户有需求，但不看好大多数客户愿意支付高额溢价。Clara愿意为高速Token付费，理由是它能辅助代理开展分析；她还提到，针对定制化低延迟负载，FPGA正在取代H200或B200。Jordan划分的速度档位约为每秒50、100和200个Token；SRAM芯片则视模型而定，可达每秒500、1,000或4,000个Token。</li><li><strong>Trainium 4宣称的算力提升幅度已从Trainium 3的6×上调至10×，但内存配置仍未敲定。</strong>Myron将升级归因于Opus辅助电路设计；Amazon称这让能效提升了30%。他认为宣传中的5×内存带宽实际可能达不到，并讨论了12-high与8-high HBM4配置。</li><li><strong>AWS的光互连路线图为NPO模块、大型交换机和光学背板打开了机会。</strong>Myron介绍的NeuronLink 1152覆盖16个机架，由两个576芯片平面组成，并通过本地芯片间链路互连。团队“看好NPO”，但会先部署铜互连；大型多pod部署所需的产能应于2027年底就绪，具体节奏仍受验证和供应商导入影响。</li><li><strong>Graviton 5每核成本的优势，可能比CPU性能全面胜出更重要。</strong>Myron认为AMD Venice的核心更强，但商用芯片厂商的利润空间给了Amazon定价余地：“你的利润空间，就是我的机会。”Amazon已确认对外销售Trainium；Myron预计Graviton也可能开放销售。Jordan提出的融资和5年后残值问题仍没有答案。</li><li><strong>在真实工作负载上，定制芯片正成为挑战NVIDIA性能与成本优势的有力选项。</strong>Myron称Trainium 3在部分场景中胜过Blackwell，并认为AI降低了跨越软件门槛的难度。Clara举出的具体降本案例是用无源shuffle box取代有源交换层，使AWS所需的交换ASIC数量“减半”。</li></ul>
+<h2>摘要 Digest</h2><h4>1. Trainium 3 SR以SRAM换取低延迟，并复用现有基础设施</h4>
+<ul><li>Myron强调的关键对比是：Trainium 3 SR每个封装有4GB SRAM，接近Groq LP30的10倍。每个封装采用4颗reticle尺寸裸片组成的MCM，集成在基板上，不使用CoWoS；芯片面积大部分用于SRAM，因此可用于计算的面积相应减少。每个托盘装有8颗芯片，合计32GB。</li><li>Myron表示，这款芯片专为深度解码设计，既能用于解耦解码，也能承担完整的解码流程。层可以在一个sled内、或跨整个sled流水线运行；若层的规模超过单个sled的承载能力，可能需要跨sled切分。机架内流量由NeuronLink处理，每个托盘上的1.6T EFA链路则负责跨机架交接。每个sled还通过CXL连接数TB DDR5，用于暂存KV cache，避免KV cache占用SRAM。</li><li>对Groq和NVIDIA而言，Myron称客户可以使用AFT模式，让Groq不负责注意力计算，也无需存储KV cache。Cerebras每片晶圆有44GB内存，但Myron认为部署成本“高得令人望而却步”：运行一个1万亿参数模型需要20片晶圆。其片外带宽偏低，令张量并行变得困难，且Cerebras没有额外的DRAM卸载方案。Trainium 3 SR和Groq更容易处理这类切分问题。Myron认为Amazon有空间把价格定在NVIDIA之下，但目前Trainium 3 SR只能通过推理即服务模式使用。</li><li>Jordan提到风冷，以及将SR与现有硬件共同部署的可能性。Myron表示，传统风冷数据中心能够支持这种部署；只要有交换机和标准基础网络，扩增机架也很灵活。AWS会复用Trainium 3的背板、管理节点、主节点和NeuronLink交换机。</li><li>Clara解释，EFA基于AWS的SRD协议。该协议于2020年设计，面向多租户和云环境中不规则的流量，与InfiniBand假设网络无损的设计思路不同。EFA网卡部署在GPU服务器上，也用于Trainium和AWS自研ASIC。</li></ul>
+<h4>2. 即使是重度AI用户，对高速Token的需求也不一致</h4>
+<ul><li>Jordan因AWS已作出投入且拥有大客户，正在“重新考虑”自己此前“我不相信高速Token”的立场，但仍质疑这对用户的价值。Myron认为量化和高频交易用户有需求，但大多数人可能不会支付高额溢价。他说，SemiAnalysis会为前沿模型付费，但“我们不被允许使用高速Token”——这可能是公司AI支出面临的最大限制，甚至是唯一限制。</li><li>Clara表示自己愿意为高速Token付费，并认为AI可以承担2到3名分析师的工作。她介绍，团队会部署10–20个代理进行数据清洗和分析校验。她还称，在低延迟负载中，他们会用FPGA取代标准H200或B200，并预计市场会进一步分层，网络配置也会更贴合具体工作负载。</li><li>Jordan设想了标准、高速和超高速档，速度分别约为每秒50、100和200个Token；SRAM芯片则视模型而定，可达每秒500、1,000或4,000个Token。他认为，这种“超超高速档”或许能催生他目前还想象不到的应用。</li><li>供应也限制着这类产品的试用。Myron表示，Cerebras是目前唯一有一定现货供应的选择，Groq刚开始发货，少量Trainium 3 SR芯片则正与Trainium 2一同运行测试。他预计SR要到2027年初才会推出，不会是未来几周内的事。</li></ul>
+<h4>3. Trainium 4上调算力目标，并扩展扩展域网络</h4>
+<ul><li>Amazon更新后的Trainium 4宣传指标是算力达到Trainium 3的10倍，高于去年预览时的6倍。Myron表示，Amazon Annapurna团队借助Opus优化电路设计；Amazon称这让能效提升了30%。其他指标仍包括2倍能效、2倍扩展域带宽和5倍内存带宽；Myron认为最后一项实际可能达不到，因为受到HBM4堆叠限制。</li><li>关于内存配置，Myron表示，官方宣布容量翻倍至80GB，意味着采用12-high HBM4。他还透露，Amazon曾向供应商询问8-high HBM4，称其容量为256GB；他推测Amazon可能推出多个版本，或转向HBM4E，随后表示自己认为Amazon最终会用上8-high。</li><li>Clara认为，AWS的设计思路一贯是让Trainium的链路数量匹配Astera Labs的交换ASIC。Trainium 4保留Trainium 3的链路数量，同时从PCIe 6升级到PCIe 7，使每条通道的带宽翻倍。</li><li>Myron介绍，铜互连NeuronLink 72×2采用每托盘4颗芯片、每个72芯片机架18个托盘的配置。Trainium 4提供320-lane和576-lane两种PCIe 7交换机版本。对于576-lane版本，每个计算托盘有64条芯片间通道，通过Scorpio P PCIe交换机连接。</li><li>光互连NeuronLink 1152覆盖16个、每个装有72颗芯片的机架。为容纳光学器件，托盘缩减至2颗芯片；Myron估计每颗Trainium芯片需要4个NPO模块。两个576芯片平面各由一个576-lane交换网络提供服务，每个托盘内的本地芯片间链路连接Trainium A和Trainium B。Myron称这是一个“完全一致性网络”，但并非NVIDIA式的传统全互连设计。AWS还提供光互连NeuronLink 288和576。</li></ul>
+<h3>核验说明</h3>
+<ul><li>关于HBM容量，转录内容中的说法并未明确吻合：其中将12-high HBM4与80GB联系起来，称8-high HBM4为256GB，同时还提到HBM4E低于38GB。除Myron明确表示预计会采用8-high外，不应推断其他配置。</li></ul>
+<h4>4. NPO拓宽供应链选择，CPO仍受良率制约</h4>
+<ul><li>Myron表示，CPO部署仍因TSMC现有产能的良率问题而延后，NVIDIA可能会尽量拿下这部分产能。他预计，非NVIDIA供应商将更多依赖NPO，并认为NPO生态更成熟。</li><li>Myron称，可靠性数据收集和验证工作正在进行，中国供应商能够以较低成本生产模块。AWS会与熟悉的供应商合作；他提到Luminance这家新兴创业公司，该公司与Aeton关系密切，而Aeton是AWS传统的白牌交换机供应商。</li><li>Jordan将NPO定位为供应链双来源方案，而不是一场“孤注一掷”的技术赌注，Myron表示认同。铜互连会先部署，NPO方案随后不久跟进。Myron表示，大型多pod扩展部署所需产能应于2027年底就绪，但验证工作和AWS能够导入的供应商数量都会影响时间表。他和Clara都看好NPO、高基数交换机和光学背板。</li></ul>
+<h4>5. Graviton的经济性与真实负载表现，强化定制芯片的竞争力</h4>
+<ul><li>Graviton 5采用TSMC N3工艺和多裸片MCM设计。Myron提醒，比较时要注意基准差异：EDA实例对比的是第5代AMD Turin实例，而更新一代的Venice才是更合适的参照；在他看来，Venice的核心强得多。不过，只要定价合适，Amazon仍能以合理利润率提供较低的每核成本。他引用Bezos的话概括这一策略：“你的利润空间，就是我的机会”（“Your margin is my opportunity”）。</li><li>Myron表示，Amazon Silicon如今已成为独立的团队和业务。Amazon CEO确认将对外销售Trainium 3；Myron认为，这也可能扩展到Graviton。Meta宣布了一笔大单，将租用Graviton 5核心，其中很多用于独立的用户沙盒。对“希望尽可能多地获得核心，而不是追求单核性能绝对领先”的客户而言，这可能很有吸引力。Jordan提出的neocloud融资和Graviton 5芯片5年后的残值问题，仍没有答案。</li><li>Clara表示，AWS通过跨代际的机架灵活性和引入众多供应商来控制成本，从而获得议价优势；她还指出，Amazon的warrants有助于识别重要供应商。谈到Graviton 5的网络架构时，她称无源shuffle box取代了有源交换层，所需交换ASIC数量因此大致减半。</li><li>Myron回顾了Trainium的进展：Trainium 2最初只是展现出潜力，Trainium 3则已成为“Amazon版的基础款GB300”（“an Amazon Basics GB300”）；他提到Trainium 3已加入InferenceX，且在部分场景中胜过Blackwell。Jordan指出，SemiAnalysis的工程师可以在Nvidia重点优化的真实工作负载上对其进行基准测试。Myron表示，自己“原本不会预料到”Trainium能在真实部署中胜过Nvidia；他认为，AI让软件更容易开发，降低了定制芯片长期面临的一道门槛。</li></ul>
+<p>来源：<a href="https://www.youtube.com/watch?v=D3dB9OAHXSE">YouTube</a></p>
+<p>原文链接: <a href="https://bidclub.ai/zh/e/ep-046-amazon-built-sram-chip-sell-fast-tokens-a">https://bidclub.ai/zh/e/ep-046-amazon-built-sram-chip-sell-fast-tokens-a</a></p>]]></content:encoded>
+</item>
+<item>
+<title>⚡️ 智能体商业的现状——Apify CEO Jan Čurn</title>
+<link>https://bidclub.ai/zh/e/state-agentic-commerce-jan-urn-ceo-apify</link>
+<guid isPermaLink="true">https://bidclub.ai/zh/e/state-agentic-commerce-jan-urn-ceo-apify</guid>
+<pubDate>Tue, 08 Dec 2026 16:00:00 +0000</pubDate>
+<category>Latent Space</category>
+<category>latentspace</category>
+<description>Apify称ARR约8,000万美元、同比增3倍，需求仍是瓶颈。x402全球月交易额约150万美元，MPP约1,500美元；浮动Actor定价令支付接入复杂。软件开发成本下降之际，Apify押注分发网络效应，但安全事件调查仍未结束。</description>
+<content:encoded><![CDATA[<p><img src="https://i3.ytimg.com/vi/RgKcyG61-3Y/hqdefault.jpg" alt="" /></p>
+<p><em>Latent Space · Jan Čurn、swyx · 2026-12-08 · 24 min · 原语言 EN</em></p>
+<p>Apify称ARR约8,000万美元、同比增3倍，需求仍是瓶颈。x402全球月交易额约150万美元，MPP约1,500美元；浮动Actor定价令支付接入复杂。软件开发成本下降之际，Apify押注分发网络效应，但安全事件调查仍未结束。</p>
+<h2>要点 TL;DR</h2><ul><li><strong>Apify称，智能体支付尚未实质性起量，平台市场业务已强劲增长。</strong> Čurn估算，Apify的ARR约为8,000万美元，正逼近1亿美元，同比增长3倍；约5,000名开发者提供约10万个工具。创作者每月获得约200万美元分成，是去年的4倍；“眼下最大的约束是需求”。</li><li><strong>如今的智能体商业主要仍靠订阅和固定 API key 运转。</strong> Čurn称，x402全球月交易额约150万美元，MPP约1,500美元，并形容其仍处于“原型阶段”。Swyx介绍的模式是按月汇总的订阅账单，用户把 API key 复制到代码里。智能体使用量持续增长，但还没有转化为有规模的自主支付。</li><li><strong>钱包论的基础是更长时间运行的自主任务，但推动普及的契机仍未明确。</strong> Čurn认为，智能体要完成日益复杂的工作，需要资金和“经济自主权”。他也提出，足够多的 API key 或许已经够用；Swyx回应说，可以拿到成千上万个，Čurn则推介 Apify：一把 key 就能接入10万个服务。Swyx还指出，现有钱包的使用率仍然很低。</li><li><strong>工具价格浮动，让支付接入变成一项不小的基础设施工程。</strong> Swyx说，Apify两天前宣布与Stripe支持 MPP，但Čurn表示：“我会说，我们还没完全做到位。”Actor按事件量或算力计费，事前无法确定总价。提前支持这些协议，是为了避免普及到来时再花半年重建计费系统。</li><li><strong>随着软件开发成本下降，Apify的护城河论点聚焦于分发和市场网络效应。</strong> Čurn希望打造一个“无法轻易替换或生成”的网络，并以OpenRouter为参照。拓展到工作流和数据集分发，进一步扩大了这一目标；集成合作则让创作者能触达其他平台上的客户。</li><li><strong>一起尚未解决的安全事件，暴露出增长故事背后的运营风险。</strong> Čurn称调查仍在进行；Apify会做渗透测试，也已获得 SOC 2 认证，但他认为行业可能需要“重新思考整套技术栈”。他相信攻击入口已被关闭，影响看起来有限，但基础设施调整和调查仍在继续。</li></ul>
+<h2>摘要 Digest</h2><h4>1. Apify的市场平台已具规模，需求仍是瓶颈</h4>
+<ul><li>Čurn介绍，Apify约有10万个 Actor，主要是网页数据工具，由约5,000名开发者打造，服务的客户可能也有约10万人。他估算ARR为“我认为我们到了8,000万美元”，正逼近1亿美元，同比增长3倍。被问到大多数客户是否都是智能体时，他补充说，人们仍在直接使用 Apify，只是越来越多地通过自己的智能体使用。</li><li>他描述了经典的市场冷启动困境：没有需求就没有供给，没有供给也就没有需求。一旦买家出现，吸引创作者相对容易；现在的瓶颈是需求。创作者每月获得约200万美元分成，是去年的4倍，一些开发者如今已把 Apify 作为主要收入来源。借助 AI 的“软件工厂”能把一个想法变成 Actor，“一天之内就能做好”。</li><li>他举例说，一个冷门数据源可能吸引约20名客户，每人支付几百美元，这对维护者而言已是一笔可观收入。大型社交、视频、地图和搜索网站是热门目标，但社区还能发掘 Apify 自己无法识别或维护的小众需求：“我们自己根本做不过来。”</li></ul>
+<h4>2. 自主支付规模仍小，计费本身却已很复杂</h4>
+<ul><li>尽管智能体活动增加，Čurn仍说智能体支付“还没有形成规模”：x402全球月交易额约150万美元；Stripe和Tempo推出的开放协议 MPP，交易额约为1,500美元。Swyx介绍了一种信用卡订阅模式（他举例为每月20美元），每月汇总计费，并使用固定 API key。用户通常“只需要来一次我们的界面”拿到 key。</li><li>Čurn关于钱包的论点，从运行时间更长、难度更高的任务出发：智能体需要资金和“经济自主权”。他也主动提出另一种可能：“但如果我有足够多的 API key，也许就够了。”Swyx回应说，可以拿到成千上万个；Čurn随即把它转化为 Apify 的卖点：一把 key 解锁10万个服务。被问到为何仍关注钱包时，Čurn说，Apify希望为他相信终将到来的普及做好准备。</li><li>Swyx说，Apify在采访前两天宣布与Stripe支持 MPP。Čurn指出的难点在于价格浮动：Actor可能按事件量或算力计费，事前无法知道总价。他说：“我会说，我们还没完全做到位”（I would say we’re still not completely there）。提前动手，是为了在自主支付起量时，不必再花半年重建计费系统。</li><li>Čurn当年亲自搭建了 Apify 的计费系统，因为 Braintree 在计费上的投入不多，而当时的 Stripe Billing 太基础，缺少 Apify 所需的使用场景；Apify不想为了迁就系统而改变商业模式。“那段时间我现在还会做噩梦。”后来，发票编号后缀只有3位，系统触及每天1,000张发票的上限；修复后，容量提高到每天10,000张。至于是否整体替换系统，他的回答是：“嗯，它能用。”</li></ul>
+<h4>3. 随着软件开发成本下降，真正可守的资产是网络</h4>
+<ul><li>Čurn用OpenRouter打比方：有人有“200台 Mac mini”，就得有地方卖推理服务；开发者会选择拥有所有模型的市场平台。他把市场平台的主导地位比作短租领域的 Airbnb：供给吸引需求，需求也吸引供给。他认为Stripe愿意为OpenRouter支付溢价，是看中了这张网络；Apify的目标，则是打造一个“无法轻易替换或生成”的工具市场。</li><li>被问到 Apify 为什么没进入 LLM 路由时，Čurn说，公司已有相当规模的业务后，要从零开启一个全新方向并不容易，除非另行组建一支团队。现有算力基础设施也曾带来打造沙盒的可能性。Swyx给出的更简单解释是：“专注。”</li><li>除了数据抓取，Čurn还希望把目前运行在 Apify 之外的工作流纳入平台，依托的是过去10年开发的基础设施。他认为，代码生成变容易，也会让价值更多转向数据集：构建数据，再出售访问权限。数据即服务公司可以把 API 发布到 Apify 上，借助其分发能力，把市场平台拓展到相邻业务。</li></ul>
+<h4>4. 安全仍是尚未解决的运营风险</h4>
+<ul><li>Čurn介绍了一起约两天前发生的事件，调查仍在进行。Apify会做渗透测试，也已获得 SOC 2 认证；但他认为，如今的系统普遍已难以防护，大型平台的攻击面尤其大。只要一名员工的电脑被攻破，攻击者就可能借此进入平台内的其他系统；而这样的平台有数百名员工。他认为，整个行业可能都需要“重新思考整套技术栈”。</li><li>Apify第一时间联系客户，并随着信息逐步明朗，说明哪些数据可能遭到暴露。Čurn说，目前看影响有限，他也相信攻击入口已被关闭；与此同时，团队昼夜不停地工作，并对基础设施进行重构。但这些仍是暂时判断：“调查仍在进行中。”</li></ul>
+<h4>5. 2027年计划以分发为先，钱包催化因素仍不确定</h4>
+<ul><li>在围绕 AX 投入约2年后，Čurn强调 MCP 接入、纯文本界面、skills，以及与 Lovable 等平台的集成合作。创作者只需发布一次，就能触达不同平台上的用户。随着软件开发越来越普及，“分发实际上正在成为真正的瓶颈”；Apify也必须吸引买家，展示把它接入 Claude 后能实现什么。</li><li>Čurn认为，Claude 或 ChatGPT 原生支持支付，可能会成为解锁因素。Swyx提出可以设置一个“每次对话5美元”的勾选项，随后又指出 ChatGPT 已经有钱包，“但就是没人用”；他还提到，其他地方的创作者奖励也只带来有限的钱包使用。两人都没有给出定论：“我们看看”（We’ll see）。</li></ul>
+<p>来源：<a href="https://www.youtube.com/watch?v=RgKcyG61-3Y">YouTube</a></p>
+<p>原文链接: <a href="https://bidclub.ai/zh/e/state-agentic-commerce-jan-urn-ceo-apify">https://bidclub.ai/zh/e/state-agentic-commerce-jan-urn-ceo-apify</a></p>]]></content:encoded>
+</item>
+<item>
+<title>为什么人工智能可能催生新一代电影制片厂 | Jeffrey Katzenberg</title>
+<link>https://bidclub.ai/zh/e/jeffrey-katzenberg-fight-make-toy-story</link>
+<guid isPermaLink="true">https://bidclub.ai/zh/e/jeffrey-katzenberg-fight-make-toy-story</guid>
+<pubDate>Tue, 08 Dec 2026 15:30:06 +0000</pubDate>
+<category>The a16z Show</category>
+<category>a16z</category>
+<description>Katzenberg预计AI将降低动画资本门槛，推动年产量从5部升至25部；大型长片需1.5亿至2.5亿美元，具备竞争力的制片管线约需5亿美元。他认为，老牌公司文化难以再造Pixar，新团队或因此获得机会。但能否落地，仍取决于能否展示AI辅助艺术家的成果，并解决所有权、同意与补偿问题；他仍在摸索具体做法。</description>
+<content:encoded><![CDATA[<p><img src="https://i1.ytimg.com/vi/ly7cXmnB1-Y/hqdefault.jpg" alt="" /></p>
+<p><em>The a16z Show · Jeffrey Katzenberg、Erik Torenberg · 2026-12-08 · 24 min · 原语言 EN</em></p>
+<p>Katzenberg预计AI将降低动画资本门槛，推动年产量从5部升至25部；大型长片需1.5亿至2.5亿美元，具备竞争力的制片管线约需5亿美元。他认为，老牌公司文化难以再造Pixar，新团队或因此获得机会。但能否落地，仍取决于能否展示AI辅助艺术家的成果，并解决所有权、同意与补偿问题；他仍在摸索具体做法。</p>
+<h2>要点 TL;DR</h2><ul><li><strong>Katzenberg预计，AI将降低动画制作的资本门槛，并扩大产量。</strong> 他估算，一部大型动画长片的成本为1.5亿至2.5亿美元，具备竞争力的制片厂则需要5亿美元来搭建制作管线；他认为，这些门槛“很短时间内”就会下降。他预计，动画年产量将从5部增至25部，带来更多岗位，也让更多人有机会讲故事。</li><li><strong>他认为，制片厂文化正在为新入局者打开窗口。</strong> 他称，Michael Eisner顶住Roy Disney的反对，救下了《玩具总动员》；据他估算，这部电影预算约为2100万美元，而《阿拉丁》和《狮子王》的预算是它的两到三倍。至于能否在老牌公司内部再造一家Pixar，他的判断斩钉截铁：“文化上行不通”（“Culturally, it’s not possible”）。</li><li><strong>他的AI主张，是让艺术家使用工具，同时区分推理、创作与创造力。</strong> 他不认同从输入提示词生成5秒内容，就能推导出输入提示词拍出一部电影——“我不这么认为”。他把整个AI行业称为“糟糕的讲故事者”，并认为它的宣传话术令人恐惧。他真正主张的是：“用AI工具帮助艺术家拍电影。”</li><li><strong>在他看来，所有权、同意和补偿，是创意产业可信发展的前提。</strong> 科技与好莱坞彼此需要，但要推动采用，必须“做给人看，而不是光说”。如果“没有任何东西归任何人所有”，他质疑资本主义又该如何维系。</li><li><strong>Katzenberg打算参与引领AI电影制作的复兴，但具体怎么做仍在摸索。</strong> “那篇文章讲的是为什么，接下来要讲怎么做。”被问到担忧中的创作者该从何入手时，他坦言：“我其实也在为我们想办法。”</li></ul>
+<h2>摘要 Digest</h2><h4>1. Pixar的创作潜力挑战了Disney沿袭已久的身份认同</h4>
+<ul><li>Torenberg以《Luxo Jr.》介绍这段经历；Katzenberg回忆，这部Pixar短片在情感表达上实现了突破：计算机动画能让“没有生命的物体”拥有情感。Disney此前在技术层面与Pixar合作过，包括使用Disney开发的计算机动画流程CAPS；Katzenberg记得，Disney当时似乎也开始采用RenderMan。这部短片打破了Disney把Pixar视为北加州科技公司的看法。</li><li>John Lasseter拒绝回到Disney后，Katzenberg试图收购Pixar，但Steve Jobs拒绝了：“我相信这些人，也相信他们正在做的事。”双方随后签下3部电影的合作协议，却遭遇阻力：这家制片厂当时仍深受60或70年手绘动画传统的影响。</li></ul>
+<h4>2. 《玩具总动员》需要高层出面保护，才能完成制作</h4>
+<ul><li>Katzenberg说，进入开发阶段的创意有80%最终无法登上银幕；《玩具总动员》的项目根基并不稳，还一再遭遇挫折。即使Tom Hanks和Tim Allen已经选定出演，Roy Disney仍想叫停项目。Roy名义上负责动画业务；Katzenberg则花了多年赢得他的信任，同时向Roy和Eisner汇报。</li><li>Katzenberg估计，电影预算约为2100万美元；相比之下，《阿拉丁》和《狮子王》的预算是它的两到三倍。Eisner看过故事剪辑、动画测试和预算后说：“去把电影拍出来，Roy那边我来处理。”Katzenberg称：“这就是那部电影得以拍出来的唯一原因。”</li><li>他如今的结论毫不含糊：“就算豁出性命，你也不可能在这些公司里再创办一家Pixar。”他认为，机会属于一支全新的团队：每天起床，都准备好拥抱这些工具。</li></ul>
+<h4>3. AI的营销话术，把生成影像和制作电影混为一谈</h4>
+<ul><li>Torenberg问，从CGI转型的经历中，能否找到克服艺术家抵触情绪的办法。Katzenberg批评整个AI行业是“糟糕的讲故事者”，并将那些令人恐惧、方向错误的宣传话术归因于天真，而非恶意。</li><li>他称，用提示词生成有魅力、好笑或机智的内容，效果非常惊艳；Sora、DeepMind、Veo 3和Nana Banana的作品也很有意思。但他不接受“能用提示词生成5秒内容，就能用提示词拍出一部电影”这种推论：“我不这么认为。”他强调，推理不等于创造力，生成内容也不等于创造力。他真正主张的是“用AI工具帮助艺术家拍电影”。</li></ul>
+<h4>4. 降低资本门槛，是他预测电影产量和就业增长的基础</h4>
+<ul><li>Katzenberg用Spielberg的创作历程打比方：从《大白鲨》里拖在摩托艇后面的塑料鲨鱼，到《侏罗纪公园》。数字技术改变了制作、发行、设备和内容形式；YouTube和TikTok也诞生于数字时代。他预计，AI将自上而下、从技术栈顶端到底部改变一切。</li><li>他估算，一部大型动画长片要花1.5亿至2.5亿美元；要让制片厂具备竞争力，需要5亿美元。这笔钱不只是用来拍一部电影，还要建立一条能让多部作品同时制作的管线。他说，拥有这种资源的公司不到5家。他预计情况“很短时间内”就会改变：动画年产量从5部增至25部，岗位增加，内容也会更加个性化。</li><li>他提出的历史判断是：从1994年的《狮子王》和“1995或1996年”的《玩具总动员》算起，10年后手绘动画电影已降至零，但动画行业就业人数扩大到原来的10倍。他说，目标不是让人失业，也不只是降低成本，而是“把事情做得更好，拓展表达空间”，并把工具交到能讲述更多、不同故事的人手里。</li></ul>
+<h4>5. 好莱坞与科技行业需要靠实际示范和所有权问题来搭桥</h4>
+<ul><li>被问到担忧中的创作者该从何入手，Katzenberg坦言：“我其实也在为我们想办法。”他这次回归是有意为之：“那篇文章讲的是为什么，接下来要讲怎么做。”他希望参与引领一场复兴，涵盖动画、Cameron接下来的2部《阿凡达》，以及目前成本高到难以制作的电视内容。</li><li>他认为，两边都必须认识到彼此不可或缺：“任何一方都不可能脱离另一方取得成功。”他说，科技行业试图与创意群体接触时，伤害已经造成。他也提到Disney自身的科技传统：Walt首先被视为一位技术专家，而Imagineering也一直用新技术辅助讲故事。Katzenberg认为，弥合分歧只能靠做给人看，而不是光说；要以正确的方式做出作品，同时解决挪用、同意和补偿问题。</li><li>他以“C Dance”为例说，如果一个想法刚被说出来就成了任何人都能拿走的东西，他看不出资本主义如何维持下去。如果“没有任何东西归任何人所有”，他说，“那我们就完了”，这种模式最终不会成功。他最后承诺：“我会去试着把这件事解决。”</li></ul>
+<p>来源：<a href="https://www.youtube.com/watch?v=ly7cXmnB1-Y">YouTube</a></p>
+<p>原文链接: <a href="https://bidclub.ai/zh/e/jeffrey-katzenberg-fight-make-toy-story">https://bidclub.ai/zh/e/jeffrey-katzenberg-fight-make-toy-story</a></p>]]></content:encoded>
+</item>
+<item>
+<title>2027年国防展望｜a16z、Saronic、Planet、Booz Allen、Armada、Apex等</title>
+<link>https://bidclub.ai/zh/e/2027-defense-outlook-a16z-saronic-planet-booz-al</link>
+<guid isPermaLink="true">https://bidclub.ai/zh/e/2027-defense-outlook-a16z-saronic-planet-booz-al</guid>
+<pubDate>Tue, 08 Dec 2026 13:56:20 +0000</pubDate>
+<category>Sourcery</category>
+<category>sourcery</category>
+<description>Connor Love预计，科技企业在采购及RDT&amp;E中约0.7%的份额可能增至两至四倍，资金流向制造业供应链。中东数据中心遇袭后，Armada六天内部署，30天内获四套追加订单；公司已宣布500兆瓦，目标明年迈向吉瓦级。</description>
+<content:encoded><![CDATA[<p><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/40429063/40429063-1777331323919-38ab3ebcb33f6.jpg" alt="" /></p>
+<p><em>Sourcery · Molly O'Shea、Dan Wright、Will Marshall、Connor Love、Ian Cinnamon、Andy Markoff、Rob Lehman、John Conafay、Horacio Rozanski · 2026-12-08 · 60 min · 原语言 EN</em></p>
+<p>Connor Love预计，科技企业在采购及RDT&amp;E中约0.7%的份额可能增至两至四倍，资金流向制造业供应链。中东数据中心遇袭后，Armada六天内部署，30天内获四套追加订单；公司已宣布500兆瓦，目标明年迈向吉瓦级。</p>
+<h2>要点 TL;DR</h2><ul><li><strong>国防投资者正把目光投向制造业供应链深处，并关注谁能拿到采购资金。</strong>a16z的Connor Love预计，科技公司目前约占采购及研发、测试与评估（RDT&amp;E）支出的0.7%，这一比例可能升至两倍、三倍或四倍，资本也将沿着“供应链向下游”流动。他希望国防法案规模达到1.5万亿美元，但承认最终金额可能更低；除了预算总额，资金投向科技领域的比例和市场竞争同样重要。</li><li><strong>Armada对2027年的判断是：模块化主权算力将大规模铺开，韧性需求是重要驱动力。</strong>Dan Wright称，目前已宣布部署500兆瓦，希望明年迈向吉瓦级规模，也就是“规模化主权”。一个明确的需求信号是，中东数据中心遇袭后，Armada在6天内完成部署，客户随后在30天内又订购了4套设备。</li><li><strong>Planet的AI机会，既在于加快处理速度，也在于以广域监测补足聚焦单一目标的情报资产。</strong>Will Marshall表示，借助NVIDIA，Planet把每日处理40TB数据所需的时间从数小时缩短至数分钟，效率提升约100倍。美国海军监测南海1300万平方公里海域，展示了这类能力的价值：提供“外围视野”，发现客户原本不知道需要调查的活动。</li><li><strong>Apex预计，眼下的发射运力短缺将在2030至2031年前后再次转为供给过剩。</strong>Ian Cinnamon表示，预购的Falcon 9运力能保障Apex未来数年需求；随着这部分运力开始消退，Starship、Blue Origin、Relativity、Stoke Space和Rocket Lab可能陆续扩大供给。他不认同Starship每公斤100美元的预期，直言“不会”，并看好收购那些建立在不可持续低价发射假设之上的企业。</li><li><strong>SMAC认为，真正能用于战时的AI，必须依靠通信不可靠时也能运行的小模型。</strong>Andy Markoff称，如果美国与中国开战，大型云端模型将“完全无关紧要”——并非因为它们毫无用处，而是前线数据可能无法及时传回作战中心。他的部署思路是把战区目标与本地重新规划衔接起来；但安全许可、涉密基础设施和各军种各自采购，仍是现实障碍。</li><li><strong>生产合同为Rob Lehman的公司提供了明确需求，也支撑其提前投入制造。</strong>他称，公司已签约建造10艘180英尺长的中型无人舰艇；Port Alpha首期占地800英亩，未来可扩至4400英亩。他也警告，自主能力领域正陷入“蛇油沸腾的大锅”：遥控系统无法实现客户期待的人员精简和运营规模。</li><li><strong>Booz Allen认为，2027年将是AI与网络风险的重要年份，但相关挑战仍处于早期阶段。</strong>Horacio Rozanski将当下形容为“战争前的迷雾”，并指出曾被认为还有4至5年才会出现的加密威胁，实际来得更快。他希望到明年，美国能更清楚地认识这些风险，并建立更好的网络防御态势。</li></ul>
+<h2>摘要 Digest</h2><h4>1. Armada将韧性置于主权算力的核心</h4>
+<ul><li>Wright谈主权算力，先从物理设施过度集中说起：菲律宾官员告诉他，当地只有一座26兆瓦的数据中心，构成单点故障风险。中东数据中心遇袭后，Armada在6天内完成一套设备的部署，客户又在30天内追加订购4套。“我倾向于把韧性纳入主权的定义。”</li></ul>
+<ul><li>需求增长带动制造扩张。Armada位于都柏林的第二座工厂Galleon Forge 2已持续生产兆瓦级以上的Leviathan设备。Wright表示，通过与Palantir合作，客户可以运行Palantir Sovereign，并调用NVIDIA的模型；Armada也成为NVIDIA DSX Pod合作伙伴，支持NVIDIA的模块化参考架构。其产品定位涵盖开放权重模型和前沿模型，均可在客户拥有并控制的基础设施上本地运行。</li></ul>
+<ul><li>过去，连接能力是部署瓶颈；Wright现在称，Starlink“已经和地面光纤一样好”。私有5G负责数据接入，LEO和GEO卫星链路承担回传。客户希望多个节点共享微调模型，而非各自孤立运行。Armada的Sovereign SI Grid可在遭受物理攻击或网络攻击后自动切换工作负载；Wright称，关键工作负载“永远不会停摆”。</li></ul>
+<ul><li>Wright预计，2027年将迎来“规模化主权”（sovereignty at scale）：大型数据中心遭遇建设暂停令，模块化部署因而更快；网络攻击也会推高分布式系统需求。Armada已宣布500兆瓦的部署规模；“我正努力明年把它提升到吉瓦级”。通过他称为SI Exports的项目，Armada还与Microsoft和Dell合作，竞逐盟国政府订单，争取让这些政府选择美国基础设施，而非中国的Huawei。</li></ul>
+<h4>2. Planet以更快的影像处理扩大信息可及性</h4>
+<ul><li>Marshall介绍了两层轨道AI：搭载TPU的Google卫星曾以一首俳句完成“Hello, World”时刻，NVIDIA芯片则支持卫星边缘处理。更大的处理能力突破来自与NVIDIA工程师合作：Planet每天处理40TB数据，如今只需数分钟，过去则要数小时，速度约提升100倍。经过6个月的工作，其中一半处理任务已可在“一台放在储物间里的GPU”上完成。</li></ul>
+<ul><li>Marshall强调，Planet AI仍处于“非常早期”的阶段，但使用门槛正在从大型机构向外降低。一项自然保护项目覆盖了200名打击非法活动的护林员；个体农户和地方政府也在使用相关工具，包括用于灾害应对。处理速度提升后，用户浏览数据时有望直接进行超分辨率等操作。他的目标是“让所有人都能使用这些信息”。</li></ul>
+<ul><li>国防客户把Planet用作“外围视野”（peripheral vision）。Marshall称，美国海军监测南海1300万平方公里海域，并与包括菲律宾在内的盟友共享态势图。高精尖传感器负责检查已知目标；广域覆盖则用于发现“未知的未知”。他举例说，系统在伊朗东部山区标记出一处此前未见的设施：“嘿，你们看那边了吗？那里出现了一个全新的目标。”</li></ul>
+<h4>3. a16z看好平台之下的下一轮制造业投资</h4>
+<ul><li>Love预计，美国制造业资产类别将“迅速扩张”，此前5至10年，投资主要集中在系统公司。他以Amka为例：公司既运营工厂，也重新设计执行器、开关等子系统，这些部件位于F-35和Anduril的CCA等平台之下。他说，Honeywell“40年来都没有改过设计”，原因是低层级供应商缺少重新设计所需的资本或动力。</li></ul>
+<ul><li>除预算规模外，资金构成同样重要。Love希望国防法案达到1.5万亿美元，但承认总统提出的金额可能更低。他的设想是，让一家主承包商和一家“新主承包商”在每份未来合同上竞争：竞争压力能推动既有企业改进，也能加快技术采用。他承认并非所有新入局者都能成功，但认为这种竞争“对美国有好处”。</li></ul>
+<ul><li>O’Shea开玩笑说a16z的资金没有上限，Love随即纠正：“资金是有上限的。”不过，他仍认为，历史上的风险投资基金规模相对于科技行业的发展一直偏小。他预计，科技公司在采购及RDT&amp;E支出中的占比，可能从约0.7%升至两倍、三倍或四倍。若机会进一步延伸至国防以外的实体工业基础，制造业的投资空间还会更大。</li></ul>
+<ul><li>Love最看好的是Ceronic，称其在过去一年对美国国防和军人产生了“最大的单项影响”。他提到，前一天又完成了一次飞行员救援。早期怀疑者曾告诉他，国防科技产品会被采购后束之高阁；而如今，他说，若没有这项技术，一名军人“很可能就无法获救”。</li></ul>
+<h4>4. Apex预计发射市场先紧后松，再度转向供给过剩</h4>
+<ul><li>Apex成立刚超过4年，在洛杉矶有400多名员工。Cinnamon表示，公司正在原LAX机场租车设施所在地建设Factory 2，预计1年内迁入。团队扩张后，员工人数有望增至目前约3倍、超过1000人，涵盖工程师、技术人员和生产人员。</li></ul>
+<ul><li>O’Shea把Falcon 9向Starship的过渡视为行业整合问题；Cinnamon则先纠正外界对价格和运力的预期。“我们现在正处于发射运力紧张期”，但获得发射服务的难度仍低于4至5年前。企业曾以为这种改善会一直持续。对于Starship每公斤发射成本可能降到100美元的说法，他明确回答：“不，不会”（no, it won’t）。</li></ul>
+<ul><li>Apex在运力短缺前就买下Falcon 9发射能力，政府客户也另行采购了发射服务，因此未来数年都有运力保障。Cinnamon说，预购运力将在2030或2031年开始消退；届时，他预计Starship、Blue Origin、Relativity、Stoke Space和Rocket Lab陆续投入运营，市场将“再次出现发射运力过剩”。他预计航空航天其他领域也会整合，Apex可能从那些商业模式依赖不可持续的低价轨道运输的公司收购人才。</li></ul>
+<ul><li>Cinnamon对紧迫性的判断，来自他所述的一起事件：中国前一天从一颗卫星上发射了导弹拦截器。他称，美国此前也宣布了一个针对同类能力的项目，最初叫Iron Dome，后来改名Golden Dome。“我们目前正在输掉太空竞赛。”他认为美国有机会赢，但前提是预算保持稳定、行动节奏得当。他说，中国之所以能快速推进，是因为政府与私营企业融为一体；美国可能较慢，但最终成果会更好。谈到发射服务商谁会胜出时，他不愿押注：“成功者越多越好。”</li></ul>
+<h4>5. SMAC让战役目标在失去通信时仍能指导决策</h4>
+<ul><li>Markoff的问题始于服役经历：2016年摩苏尔战役期间，作战资源稀缺，决策依赖PowerPoint、白板和“在餐巾纸上用蜡笔画图”。单纯展示更多数据并没有减轻认知负担：“我真的跟不上。”他和Clint Alaniz于2024年1月创立SMAC，目标是计算、优化并提出决策建议；公司于当年秋季完成B轮融资。</li></ul>
+<ul><li>Omega负责战区目标和战役优化；Markoff预计，到1月它将覆盖全部6个军种。Alpha则利用模型和硬件，把作战意图传递给边缘端的自主系统。产品之一是戴在前臂上的“橄榄球四分卫袖套”。下一年实地测试的目标，是让系统在无需联系总部的情况下进行本地重新规划，同时遵循总部约束——也就是把“指挥官意图执行系统”传递到前臂腕带上。</li></ul>
+<ul><li>Markoff最鲜明的判断是，如果美国与中国开战，大型云端模型将“完全无关紧要”（totally irrelevant if we went to war with China）。他解释，这并不是说这些模型毫无用处，而是依赖云端访问的决策要求前线把数据传回去，而这未必可行。分散式行动要求小模型在数据到达作战中心之前就能采取行动；这也改变了实际作战中“赢得超级智能竞赛”的含义。</li></ul>
+<ul><li>SMAC正把Omega部署到若干军种的涉密环境，并与更大型的数据系统集成。Markoff说，战争部正尝试为新模型和应用打开大门，但运营授权、设施安全许可，以及跨密级使用和重新训练模型所需的基础设施，仍是重要障碍。采购机制还存在另一层错位：“我们仍然按军种采购”，但作战日益联合作战。买进无人机、高端系统和低成本可消耗系统，并不意味着这些装备就能围绕长期目标协同；他认为，项目办公室没有采购这类战役规划能力的激励。</li></ul>
+<h4>6. 生产订单支撑需求到来前的投入</h4>
+<ul><li>Lehman称，海军授予的中型无人水面舰艇生产合同涵盖10艘舰艇，每艘约180英尺长，由其公司位于路易斯安那州Franklin的船厂建造。公司在获得合同前就进行了投入，因此能够证明自己已准备好按期或提前交付。订单也让公司能够安排员工和供应商，同时维持生产线运转，以承接后续海军、盟友及商业需求。</li></ul>
+<ul><li>Lehman称，公司于9月迎来成立4周年，并在周年纪念后的约60天内为Port Alpha举行开工仪式。港区首期占地800英亩，未来可扩至4400英亩；他称这是西半球最大的船厂，并表示建成后的范围足以容纳美国所有现有船厂。他还称，一份早期由NAVSEA授予、以OTA方式签订的造船合同前所未有。接下来的12个月，公司将专注于履行合同、展示实实在在的建造进展，而不是效果图。</li></ul>
+<ul><li>Lehman希望采购决策能选出真正的生产赢家，而不是没完没了地延长试验阶段：“我们没有时间了。”他还表示，自主能力领域充斥着从遥控到全自主船舶的说法，形成一口“蛇油沸腾的大锅”。他认为，遥控系统既无法规模化，也不能充分减少人力。但自主化不意味着不需要人：积极投入、得到适当支持的员工，仍是制造和运营表现的基础。</li></ul>
+<h4>7. Integrate瞄准相互割裂的规划成本</h4>
+<ul><li>Conafay将Integrate描述为一张依赖关系图，把仍依靠零散PDF和项目文件运作的部门中的供应商、承包商和安全环境连接起来。扩大的太空军合同覆盖9个PAE中的8个，已在高密级环境中投入使用。Design West Technologies是其首个海事客户，也是首个准备接入政府客户的商业客户，采用路径与通常由政府带动的方式相反。</li></ul>
+<ul><li>眼下国防行业最常听到的呼声是“通过预算案”。Conafay说，持续决议拖得太久，合同因此迟迟拿不到资金。他用修车打比方说明规划困境：现在付“30美元”，下周再来一次；或者付3000美元，5年后再来。政府总是选择眼下便宜的修补，之后却又不明白为什么还得再跑一趟。</li></ul>
+<ul><li>Conafay称，大型项目触发Nunn–McCurdy机制，意味着进度或成本超支达到10%或以上；这类情况“已经比不发生更常见”，导致能力延迟交付给作战人员。他对明年的期待，一方面是新巴尔的摩船厂取得进展，另一方面是政府能够看清资金流向和建设进展：“把全貌放在同一张图里”。他表示，政府目前做不到这一点。</li></ul>
+<h4>8. Booz Allen认为2027年将是AI与网络安全的重要一年</h4>
+<ul><li>Rozanski谈太平洋地区威慑时，明确采取全域视角：太空和网络能力的重要性不亚于海军实力。在AI与网络安全交汇处，他把当下称作“战争前的迷雾”（the fog before the war）。他说，4股力量正在汇聚，但对话中没有逐一说明。他认为2027年将是重要一年；过去被认为还有4至5年才会出现的加密威胁，实际已近在眼前。不过，他提醒，这些挑战仍处于早期阶段。</li></ul>
+<ul><li>Booz Allen约75%的业务与国家安全有关。Rozanski称，公司是联邦政府最大的AI服务提供商，拥有北美规模最大的网络安全团队。与a16z的合作让Booz Allen可以接触其投资组合中的1100家公司，从中筛选适用于各项任务的技术；其中包括此前从未把政府视为目标市场的医疗健康和金融科技企业。潜在应用包括让支付更安全、更快、更便宜，以及改善退伍军人医疗服务的质量和速度。</li></ul>
+<ul><li>Rozanski表示，政府正转向更标准化的采购方式，但具体任务仍然规模更大、复杂度更高。把技术部署在一家医院，与部署到覆盖广泛的退伍军人事务部（VA）网络，完全不是一回事。同样，为稳定电力、通信和冷却环境设计的技术，部署到沙漠帐篷前也需要重新设计。“这不是把它装进箱子寄过去那么简单。”</li></ul>
+<ul><li>Rozanski希望到明年，美国能够更清楚地认识网络安全形势，并具备更好的防御态势：不再只是把网络风险当作即将到来的问题讨论，也能把它视为已经着手解决的问题，让国家处于更有利的位置。</li></ul>
+<h3>核对说明</h3>
+<p>逐字稿中，Rob Lehman公司的名称在不同位置分别写作“Ceronic”和“Sironic”；本文没有试图判定拼写，而是称其为Lehman的公司。Connor Love提到的公司名称则按逐字稿写作“Ceronic”。</p>
+<p>来源：<a href="https://podcasters.spotify.com/pod/show/sourcery/episodes/2027-Defense-Outlook--a16z--Saronic--Planet--Booz-Allen--Armada--Apex--more-e3to5bs">Podcast</a></p>
+<p>原文链接: <a href="https://bidclub.ai/zh/e/2027-defense-outlook-a16z-saronic-planet-booz-al">https://bidclub.ai/zh/e/2027-defense-outlook-a16z-saronic-planet-booz-al</a></p>]]></content:encoded>
+</item>
 <item>
 <title>市场概述2026年12月8日</title>
 <link>https://bidclub.ai/zh/e/shanghaojin-2026-12-08</link>
