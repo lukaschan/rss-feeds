@@ -1,5 +1,494 @@
 [
  {
+  "id": "1FQdG7VI1SI",
+  "title": "可能扳倒黄仁勋的“冒烟的枪”",
+  "channel": "Prof G Markets",
+  "guests": "Gil Luria、Alex Stamos",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 2799,
+  "topics": [
+   "半导体",
+   "AI 安全",
+   "投资",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/1FQdG7VI1SI/"
+ },
+ {
+  "id": "1mpBtSr36JE",
+  "title": "Elon Musk、Jay-Z 与 Tom Brady 的问题解决者｜Alex Spiro",
+  "channel": "David Senra",
+  "guests": "Alex Spiro",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 3756,
+  "topics": [
+   "领导力",
+   "创业与经营",
+   "人生方法"
+  ],
+  "url": "https://pod-exp.pages.dev/1mpBtSr36JE/"
+ },
+ {
+  "id": "2IUInr-bN7Q",
+  "title": "比特币这次真的死了吗？｜Animal Spirits 494",
+  "channel": "The Compound",
+  "guests": "",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 4115,
+  "topics": [
+   "加密与 Web3",
+   "投资",
+   "宏观经济",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/2IUInr-bN7Q/"
+ },
+ {
+  "id": "8bcxnn6b9No",
+  "title": "我们请了一台商业点子机器上播客",
+  "channel": "My First Million",
+  "guests": "Peter Levin",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 4283,
+  "topics": [
+   "创业与经营",
+   "创意产业",
+   "消费与文化",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/8bcxnn6b9No/"
+ },
+ {
+  "id": "92RPv-nRoH4",
+  "title": "欧洲投资银行行长：为欧洲科技、能源与防务的未来融资｜播客｜In Good Company",
+  "channel": "Norges Bank Investment Management",
+  "guests": "Nadia Calviño",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1779,
+  "topics": [
+   "金融基础设施",
+   "能源与电网",
+   "地缘政治",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/92RPv-nRoH4/"
+ },
+ {
+  "id": "CXJq4lAg4JA",
+  "title": "2027 年的中国与新兴市场｜来自 KraneShares 的 Henry Greene",
+  "channel": "WOLF Financial",
+  "guests": "Henry Greene",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 2114,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "人工智能",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/CXJq4lAg4JA/"
+ },
+ {
+  "id": "CzFFCSy1aro",
+  "title": "“人往后退一点”：在4000个应用和数亿行代码之间，AI如何进化淘宝？",
+  "channel": "硅谷101",
+  "guests": "吕行、孟渊",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 2439,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "AI 编程",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/CzFFCSy1aro/"
+ },
+ {
+  "id": "DC5yOSFDxZk",
+  "title": "全球投资的大主题｜Sonia Shenoy 播客",
+  "channel": "Sonia Shenoy",
+  "guests": "Viram Shah",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1736,
+  "topics": [
+   "投资",
+   "人工智能",
+   "金融基础设施",
+   "生命科学"
+  ],
+  "url": "https://pod-exp.pages.dev/DC5yOSFDxZk/"
+ },
+ {
+  "id": "Hctv7c0tqoc",
+  "title": "Amca 如何把 SpaceX 的打法引入美国制造业",
+  "channel": "a16z",
+  "guests": "Jai Malik",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 2578,
+  "topics": [
+   "制造业",
+   "产业科技",
+   "人工智能",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/Hctv7c0tqoc/"
+ },
+ {
+  "id": "IbIlnjP4qh8",
+  "title": "AI 驱动的可观测性：New Relic 谈自主运维｜AppDevANGLE",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Camden Swita",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1380,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "企业软件",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/IbIlnjP4qh8/"
+ },
+ {
+  "id": "MQixBdoqNVk",
+  "title": "为什么在不确定的经济环境中，规模更加重要",
+  "channel": "Goldman Sachs",
+  "guests": "Tim Ingrassia",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1944,
+  "topics": [
+   "AI 基础设施",
+   "投资",
+   "宏观经济",
+   "制造业"
+  ],
+  "url": "https://pod-exp.pages.dev/MQixBdoqNVk/"
+ },
+ {
+  "id": "PupJU3ly5bo",
+  "title": "深入解析 Roundhill 的 MAGP ETF｜Drew Pettit 与 Gav Blaxberg",
+  "channel": "WOLF Financial",
+  "guests": "Drew Pettit",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1853,
+  "topics": [
+   "投资",
+   "人工智能",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/PupJU3ly5bo/"
+ },
+ {
+  "id": "S6r0rjsbcGg",
+  "title": "用 48 人打造一家裸金属云服务商：Railway",
+  "channel": "The Pragmatic Engineer",
+  "guests": "Jake Cooper",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 5923,
+  "topics": [
+   "云基础设施",
+   "AI 基础设施",
+   "AI 编程",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/S6r0rjsbcGg/"
+ },
+ {
+  "id": "WTuYj8AOn50",
+  "title": "加密恐慌内幕",
+  "channel": "New York Times Podcasts",
+  "guests": "Dustin Volz",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1456,
+  "topics": [
+   "AI 安全",
+   "人工智能",
+   "地缘政治",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/WTuYj8AOn50/"
+ },
+ {
+  "id": "XX3lawamE40",
+  "title": "即将到来的 AI 就业冲击 ｜ The David Frum Show",
+  "channel": "The Atlantic",
+  "guests": "Erik Brynjolfsson",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 3340,
+  "topics": [
+   "人工智能",
+   "未来社会",
+   "AI 安全",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/XX3lawamE40/"
+ },
+ {
+  "id": "XmK2XIVL74E",
+  "title": "840 亿美元投资者：私募信贷还没有迎来自己的 2008 年",
+  "channel": "How I Invest Podcast",
+  "guests": "Emma Bewley",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 3795,
+  "topics": [
+   "信用市场",
+   "投资",
+   "职业发展",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/XmK2XIVL74E/"
+ },
+ {
+  "id": "dZ47mLPSqGY",
+  "title": "为什么大多数候选药物会失败，以及 AI 能如何提供帮助｜NVIDIA AI Podcast",
+  "channel": "NVIDIA",
+  "guests": "Gabriele Corso",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1487,
+  "topics": [
+   "生命科学",
+   "人工智能",
+   "开源软件",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/dZ47mLPSqGY/"
+ },
+ {
+  "id": "fp2k4LzwYv4",
+  "title": "一些金融业现有企业将会消失",
+  "channel": "RiskReversal Media",
+  "guests": "Gareth Jones",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 3262,
+  "topics": [
+   "金融基础设施",
+   "人工智能",
+   "AI 智能体",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/fp2k4LzwYv4/"
+ },
+ {
+  "id": "oJcENOj6a4o",
+  "title": "比特币的下一步：新签名、冻结币和更大的区块？",
+  "channel": "Bankless",
+  "guests": "Rob Hamilton",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 4968,
+  "topics": [
+   "加密与 Web3",
+   "人工智能",
+   "数学与科学"
+  ],
+  "url": "https://pod-exp.pages.dev/oJcENOj6a4o/"
+ },
+ {
+  "id": "qm7g9mjZgcY",
+  "title": "Exa 以 5 亿美元 D 轮融资达到 70 亿美元估值",
+  "channel": "Sourcery with Molly O'Shea",
+  "guests": "Will Bryk",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 2534,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "创业与经营",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/qm7g9mjZgcY/"
+ },
+ {
+  "id": "rtKssDXyHys",
+  "title": "Norges Bank、Temasek 谈全球投资",
+  "channel": "Bloomberg Live",
+  "guests": "Malin Norberg、Chin Yee Png",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1377,
+  "topics": [
+   "投资",
+   "人工智能",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/rtKssDXyHys/"
+ },
+ {
+  "id": "wPoXRWqbUe4",
+  "title": "如何使用 AI 加速量子计算",
+  "channel": "NVIDIA",
+  "guests": "Sam Stanwick",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 2431,
+  "topics": [
+   "数学与科学",
+   "AI 基础设施",
+   "人工智能",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/wPoXRWqbUe4/"
+ },
+ {
+  "id": "y2AE_XfmGLk",
+  "title": "开放模型与前沿实验室之战——Replit 的 Amjad Masad ｜ Future Proof",
+  "channel": "Semafor",
+  "guests": "Amjad Masad",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 3247,
+  "topics": [
+   "开源软件",
+   "AI 基础设施",
+   "半导体",
+   "AI 智能体"
+  ],
+  "url": "https://pod-exp.pages.dev/y2AE_XfmGLk/"
+ },
+ {
+  "id": "yaBglH-3wW4",
+  "title": "量子恐慌、NSA 打压与加密战争模式｜The Chopping Block",
+  "channel": "Unchained",
+  "guests": "Nadim Kobeissi",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 3676,
+  "topics": [
+   "加密与 Web3",
+   "AI 研究",
+   "数学与科学",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/yaBglH-3wW4/"
+ },
+ {
+  "id": "zd-Cw-bSwnk",
+  "title": "OPSWAT 的 Benny Czarny ｜ CyberShift 播客",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Benny Czarny",
+  "published": "2026-12-09",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1794,
+  "topics": [
+   "AI 安全",
+   "AI 基础设施",
+   "企业软件",
+   "产业科技"
+  ],
+  "url": "https://pod-exp.pages.dev/zd-Cw-bSwnk/"
+ },
+ {
+  "id": "-mnSlsGtYtY",
+  "title": "工作中的 AI 智能体：自动化、监控与可靠性｜AI:AM",
+  "channel": "Cognitive Revolution \"How AI Changes Everything\"",
+  "guests": "Ben Hillech",
+  "published": "2026-12-08",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 9766,
+  "topics": [
+   "AI 智能体",
+   "模型评测",
+   "AI 安全",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/-mnSlsGtYtY/"
+ },
+ {
+  "id": "I-50cZOE7xg",
+  "title": "科技市场波动：始终紧盯目标｜网络研讨会",
+  "channel": "Baron Capital",
+  "guests": "Michael Lippert",
+  "published": "2026-12-08",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 3594,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "投资",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/I-50cZOE7xg/"
+ },
+ {
+  "id": "kVrbqGu1NQM",
+  "title": "Ollama 如何在服务 1000 万开发者的同时保持精简",
+  "channel": "Y Combinator",
+  "guests": "Michael Chiang",
+  "published": "2026-12-08",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 1431,
+  "topics": [
+   "AI 基础设施",
+   "开源软件",
+   "创业与经营",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/kVrbqGu1NQM/"
+ },
+ {
+  "id": "y1a3_sic0tU",
+  "title": "比特币到底触底了吗？",
+  "channel": "Anthony Pompliano",
+  "guests": "Polina Pompliano",
+  "published": "2026-12-08",
+  "addedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "duration": 2512,
+  "topics": [
+   "加密与 Web3",
+   "投资",
+   "宏观经济",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/y1a3_sic0tU/"
+ },
+ {
   "id": "0JDvKMRKRaM",
   "title": "E264｜密码破译、模型成精、操控人类，聊聊AI安全与人机共存的未来",
   "channel": "硅谷101播客",
