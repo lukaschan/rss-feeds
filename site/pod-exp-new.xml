@@ -5,9 +5,709 @@
 <link>https://pod-exp.pages.dev/</link>
 <description>Field Notes 每日新增文章（自建 RSS）：存档冻结后新发表的篇目，只放摘要 + 原文链接（全文太长，不进 feed）；冻结前的全部篇目见 pod-exp.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 11 Dec 2026 11:36:31 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 11:52:40 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://rss-feeds-8x2.pages.dev/pod-exp-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Mamdani 市长在“向富人征税”计划中点名 Elon Musk 与 Jeff Bezos</title>
+<link>https://pod-exp.pages.dev/2JLUd6GUXyc/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/2JLUd6GUXyc/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Pivot with Kara Swisher and Scott Galloway</category>
+<category>政治与社会</category>
+<category>人工智能</category>
+<category>AI 安全</category>
+<category>宏观经济</category>
+<description>本期 Pivot 先讨论微软总裁 Brad Smith 对 AI 失控风险与 2027 年安全立法的警告、特朗普以乌克兰援助为谈判筹码、Nvidia 迟交 10-Q 与 Jensen Huang 一美元年薪背后的治理疑云，以及美联储在政治压力下再次加息。后半段专访纽约市长 Zohran Mamdani：他解释以高收入者和高利润企业为对象、每年筹资约 80 亿美元的富人税方案，回应资本外流、租金稳定、Amazon 配送外包与市政节约等质疑，并点名 Elon Musk 和 Jeff Bezos。节目还谈到 AOC 的 2028 参议院选择、Mamdani 不能竞选总统的宪法限制，以及《时代》将 Anthropic CEO Dario Amodei 评为年度人物所暴露的 AI 权力、财富与问责问题。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/2JLUd6GUXyc/cover.webp" alt="" /></p>
+<p><em>Pivot with Kara Swisher and Scott Galloway · 播出 2026-12-11 · 时长 1:05:56</em></p>
+<p>本期 Pivot 先讨论微软总裁 Brad Smith 对 AI 失控风险与 2027 年安全立法的警告、特朗普以乌克兰援助为谈判筹码、Nvidia 迟交 10-Q 与 Jensen Huang 一美元年薪背后的治理疑云，以及美联储在政治压力下再次加息。后半段专访纽约市长 Zohran Mamdani：他解释以高收入者和高利润企业为对象、每年筹资约 80 亿美元的富人税方案，回应资本外流、租金稳定、Amazon 配送外包与市政节约等质疑，并点名 Elon Musk 和 Jeff Bezos。节目还谈到 AOC 的 2028 参议院选择、Mamdani 不能竞选总统的宪法限制，以及《时代》将 Anthropic CEO Dario Amodei 评为年度人物所暴露的 AI 权力、财富与问责问题。</p>
+<h2>章节</h2><ul><li>0:01 开场：Scott 的 AOC 风波</li><li>4:01 从外貌争议到嘉宾预告</li><li>6:30 微软警告 AI 正在失控</li><li>10:30 AI 需要公开的压力测试</li><li>11:07 特朗普拿乌克兰援助当筹码</li><li>15:07 赞助口播与节目回归</li><li>17:10 Nvidia 申报文件里的疑点</li><li>21:11 薪酬、所有者与“无害化”的财报</li><li>23:18 龙虾沙拉为什么引爆怒火</li><li>24:28 美联储再次加息</li><li>28:29 通胀、房价与中场赞助</li><li>32:29 纽约市长 Zohran Mamdani 登场</li><li>33:58 Mamdani 的富人税方案</li><li>37:59 如果富人税适得其反怎么办</li><li>39:40 是否愿意根据证据修正政策</li><li>40:48 点名 Musk 与 Bezos</li><li>43:15 Scott 与 Mamdani 辩论租金稳定</li><li>46:16 监管 Amazon 的最后一公里配送</li><li>47:27 AOC、2028 与市政节约</li><li>51:28 嘉宾下线、赞助与生日闲聊</li><li>55:28 芝加哥、Obama Center 与《时代》年度人物</li><li>58:13 年度人物衡量的是影响力，不是美德</li><li>1:02:14 Anthropic 的财富效应与结尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/2JLUd6GUXyc/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>NVIDIA 为什么打造面向太空的数据中心机架｜Lightwork</title>
+<link>https://pod-exp.pages.dev/2zlgsBkjFFQ/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/2zlgsBkjFFQ/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Lightspeed</category>
+<category>航天</category>
+<category>AI 基础设施</category>
+<category>消费与文化</category>
+<category>科技趋势</category>
+<description>本期 Lightwork 从 FCC 批准 SpaceX 部署最多一百万颗可作为 AI 数据中心的卫星谈起，讨论轨道经济的里程碑、太空垃圾和凯斯勒综合征，以及发射成本距离盈亏平衡仍有多远。随后，节目分析 NVIDIA 为卫星重新设计的 NVL 72 机架、K2 Space 2028 年火星任务如何用量产卫星平台降低深空任务成本。后半段转向 Meta Muse Charm 与个人设备形态，认为“少屏幕、少通知”可能是抗数字分心的新卖点；再以 A24 融资和《纽约时报》收购 Letterboxd 为例，讨论品味、策展、社区与线下体验的稀缺溢价。最后播报 Mecka 与 Punctua 两笔 Lightspeed 生态融资。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/2zlgsBkjFFQ/cover.webp" alt="" /></p>
+<p><em>Lightspeed · 播出 2026-12-11 · 时长 30:20</em></p>
+<p>本期 Lightwork 从 FCC 批准 SpaceX 部署最多一百万颗可作为 AI 数据中心的卫星谈起，讨论轨道经济的里程碑、太空垃圾和凯斯勒综合征，以及发射成本距离盈亏平衡仍有多远。随后，节目分析 NVIDIA 为卫星重新设计的 NVL 72 机架、K2 Space 2028 年火星任务如何用量产卫星平台降低深空任务成本。后半段转向 Meta Muse Charm 与个人设备形态，认为“少屏幕、少通知”可能是抗数字分心的新卖点；再以 A24 融资和《纽约时报》收购 Letterboxd 为例，讨论品味、策展、社区与线下体验的稀缺溢价。最后播报 Mecka 与 Punctua 两笔 Lightspeed 生态融资。</p>
+<h2>章节</h2><ul><li>0:00 欢迎来到 Lightwork</li><li>0:39 SpaceX 的百万卫星数据中心</li><li>2:44 轨道计算的挑战</li><li>5:33 NVIDIA 为太空打造的 AI 机架</li><li>7:27 K2 Space 的火星任务</li><li>10:30 Meta 的 Muse Charm 上架</li><li>12:49 个人设备的未来</li><li>16:50 个人设备的未来</li><li>16:57 A24 的 4 亿美元融资</li><li>20:58 A24 的 4 亿美元融资</li><li>22:29 《纽约时报》收购 Letterboxd</li><li>26:35 《纽约时报》收购 Letterboxd</li><li>28:53 Mecka 完成 1.26 亿美元 C 轮融资</li><li>29:30 Punctua 走出隐身状态</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/2zlgsBkjFFQ/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>边境上的上帝模式：攻破全球护照、签证和移民系统</title>
+<link>https://pod-exp.pages.dev/38doGobtS88/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/38doGobtS88/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Black Hat</category>
+<category>企业软件</category>
+<category>政治与社会</category>
+<category>科技趋势</category>
+<description>独立安全研究员 Eaton Zveare 在 Black Hat Europe 2026 briefing 中，首次公开讲述他如何在尼日利亚、埃塞俄比亚、斐济、斯里兰卡、赞比亚和加纳的护照、签证、移民及边境管理系统中发现系统性 API 漏洞。这些漏洞包括对象级授权失效、功能级授权失效、认证缺失，以及利用客户端 JavaScript 绕过登录等。它们暴露了数百万人的护照、指纹、行程、酒店和签证材料，甚至能让人批准护照、撤销签证、把旅客加入观察名单。Zveare 还复盘了负责任披露过程：承包商通常反应迅速，而不少国家 CERT 长期无响应。演讲最后的警告是，AI 自动化工具会把过去数月的手工探测压缩到一天，国家安全系统不应暴露在公开互联网上。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/38doGobtS88/cover.webp" alt="" /></p>
+<p><em>Black Hat · 播出 2026-12-11 · 时长 39:40</em></p>
+<p>独立安全研究员 Eaton Zveare 在 Black Hat Europe 2026 briefing 中，首次公开讲述他如何在尼日利亚、埃塞俄比亚、斐济、斯里兰卡、赞比亚和加纳的护照、签证、移民及边境管理系统中发现系统性 API 漏洞。这些漏洞包括对象级授权失效、功能级授权失效、认证缺失，以及利用客户端 JavaScript 绕过登录等。它们暴露了数百万人的护照、指纹、行程、酒店和签证材料，甚至能让人批准护照、撤销签证、把旅客加入观察名单。Zveare 还复盘了负责任披露过程：承包商通常反应迅速，而不少国家 CERT 长期无响应。演讲最后的警告是，AI 自动化工具会把过去数月的手工探测压缩到一天，国家安全系统不应暴露在公开互联网上。</p>
+<h2>章节</h2><ul><li>0:08 开场、真实影响与尼日利亚入口</li><li>4:08 尼日利亚：从普通账号到护照后台</li><li>8:08 BEMIS：边境系统的万能钥匙</li><li>12:08 尼日利亚收尾与埃塞俄比亚双令牌漏洞</li><li>16:09 埃塞俄比亚签证数据与斐济的“慷慨”API</li><li>20:09 斐济余波与斯里兰卡遣返系统</li><li>24:12 斯里兰卡：已被别人捷足先登；赞比亚 ZIMS</li><li>28:15 赞比亚收尾与加纳 eCams</li><li>32:15 加纳收尾与负责任披露</li><li>36:16 为什么是这六国、系统性教训与结尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/38doGobtS88/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>大多数交易者永远无法全职交易的六个原因（残酷真话）</title>
+<link>https://pod-exp.pages.dev/3ifhBu7bDl8/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/3ifhBu7bDl8/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>B The Trader</category>
+<category>交易</category>
+<category>心理与关系</category>
+<category>人生方法</category>
+<description>Tanner 曾是 prop 交易员，后来转为独立交易者和交易教练。他结合自己六年的交易经历，谈了目标设定、亏损、纪律、准备、风险管理、挫折感、失败、犹豫、社交媒体幻觉，以及交易作为个人成长旅程的一面。他的核心经验并不花哨：把风险放在第一位，接受亏损但不合理化亏损；用“过桥”仪式把交易和生活切开；在结构仍有效时拿住盈利单；别把单笔交易当成翻本工具；在生活其他领域建立纪律；并承认真正稳定的交易者通常需要多年积累，而不是社交媒体包装出来的快速成功。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/3ifhBu7bDl8/cover.webp" alt="" /></p>
+<p><em>B The Trader · 播出 2026-12-11 · 时长 37:23</em></p>
+<p>Tanner 曾是 prop 交易员，后来转为独立交易者和交易教练。他结合自己六年的交易经历，谈了目标设定、亏损、纪律、准备、风险管理、挫折感、失败、犹豫、社交媒体幻觉，以及交易作为个人成长旅程的一面。他的核心经验并不花哨：把风险放在第一位，接受亏损但不合理化亏损；用“过桥”仪式把交易和生活切开；在结构仍有效时拿住盈利单；别把单笔交易当成翻本工具；在生活其他领域建立纪律；并承认真正稳定的交易者通常需要多年积累，而不是社交媒体包装出来的快速成功。</p>
+<h2>章节</h2><ul><li>0:01 开场、目标与时间线</li><li>4:01 数字目标、亏损与“过桥”</li><li>8:02 每笔交易都独立，纪律从生活来</li><li>12:03 准备、FOMC 与风险优先</li><li>16:05 低胜率、高 R 倍数与拿住盈利单</li><li>20:05 挫折感、纸割式小亏与失败</li><li>24:06 失败、犹豫与社交媒体失真</li><li>28:07 透明展示、行业真相与时间门槛</li><li>32:08 扩展 playbook、旅程与完美交易者</li><li>36:10 后端功课与收尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/3ifhBu7bDl8/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Canva CEO：那场出乎我们意料的 AI 突破</title>
+<link>https://pod-exp.pages.dev/5dEAwHdLBZY/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/5dEAwHdLBZY/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Rapid Response</category>
+<category>人工智能</category>
+<category>创业与经营</category>
+<category>产品</category>
+<category>领导力</category>
+<description>Canva 联合创始人兼 CEO Melanie Perkins 在裁员 22%、约 1,200 人之后，解释为什么把这一年称为公司的“重新创立”。她讲述新产品 Kora 如何在多条工作流意外汇合后，于数周内从内部工具走向全面发布：目标小队打破组织壁垒，AI 服务成本自 4 月以来下降 90%，文档、网站、演示文稿和表格可以在同一系统内流转。Perkins 还谈到“合适的智能做合适的任务”、创造力与生产力之间的市场空白，以及为什么人们喜欢用 AI 创作却不喜欢消费 AI 的直接产物。她最后分享复杂决策框架、保持非上市状态的价值，以及 Canva 打造高价值公司并尽可能行善的两步计划。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/5dEAwHdLBZY/cover.webp" alt="" /></p>
+<p><em>Rapid Response · 播出 2026-12-11 · 时长 22:58</em></p>
+<p>Canva 联合创始人兼 CEO Melanie Perkins 在裁员 22%、约 1,200 人之后，解释为什么把这一年称为公司的“重新创立”。她讲述新产品 Kora 如何在多条工作流意外汇合后，于数周内从内部工具走向全面发布：目标小队打破组织壁垒，AI 服务成本自 4 月以来下降 90%，文档、网站、演示文稿和表格可以在同一系统内流转。Perkins 还谈到“合适的智能做合适的任务”、创造力与生产力之间的市场空白，以及为什么人们喜欢用 AI 创作却不喜欢消费 AI 的直接产物。她最后分享复杂决策框架、保持非上市状态的价值，以及 Canva 打造高价值公司并尽可能行善的两步计划。</p>
+<h2>章节</h2><ul><li>0:01 开场、赞助环节与裁员背景</li><li>4:01 从组织惯性到 Kora 的意外汇合</li><li>8:02 从内部工具到全面发布</li><li>12:04 Kora 的工作方式、岗位变化与成本分层</li><li>16:04 创造力与生产力之间，以及领导者的重置</li><li>20:06 上市节奏、两步计划与结语</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/5dEAwHdLBZY/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>George Noble：Nvidia 可能再跌 75%</title>
+<link>https://pod-exp.pages.dev/6OwK5RP54Z0/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/6OwK5RP54Z0/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Prof G Markets</category>
+<category>投资</category>
+<category>半导体</category>
+<category>AI 基础设施</category>
+<category>宏观经济</category>
+<description>George Noble 认为，Nvidia 的核心问题不只是中国出口管制或高管丑闻，而是整个 AI 生态的循环融资正在收紧：下游客户缺少投资回报率，NeoCloud 和风投支持的 AI 初创公司难以持续，损失中国销售还会通过高经营杠杆放大盈利下滑。他把当前市场反应比作安然时期，认为市盈率和共识盈利低估了周期反转风险。扩展到市场层面，他预计科技和金融承压，能源、黄金和白银股更有吸引力。对 Tesla 与 SpaceX，他认为自动驾驶、机器人和 AI 叙事掩盖了现金流为负、估值过高和资本消耗；合理价值可能远低于市价。节目最后讨论了 AI 泡沫、机构信任崩塌以及“只要数字上涨”的市场激励。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/6OwK5RP54Z0/cover.webp" alt="" /></p>
+<p><em>Prof G Markets · 播出 2026-12-11 · 时长 58:55</em></p>
+<p>George Noble 认为，Nvidia 的核心问题不只是中国出口管制或高管丑闻，而是整个 AI 生态的循环融资正在收紧：下游客户缺少投资回报率，NeoCloud 和风投支持的 AI 初创公司难以持续，损失中国销售还会通过高经营杠杆放大盈利下滑。他把当前市场反应比作安然时期，认为市盈率和共识盈利低估了周期反转风险。扩展到市场层面，他预计科技和金融承压，能源、黄金和白银股更有吸引力。对 Tesla 与 SpaceX，他认为自动驾驶、机器人和 AI 叙事掩盖了现金流为负、估值过高和资本消耗；合理价值可能远低于市价。节目最后讨论了 AI 泡沫、机构信任崩塌以及“只要数字上涨”的市场激励。</p>
+<h2>章节</h2><ul><li>0:02 预览</li><li>0:48 广告：Xero</li><li>1:35 访谈开场：George Noble</li><li>2:38 为什么做空 Nvidia</li><li>6:38 利润率、经营杠杆与 30 美元股价</li><li>10:40 10-Q、安然影子与市场傲慢</li><li>14:40 市盈率为什么可能是陷阱</li><li>18:23 AI 生态进入 2027 年会怎样</li><li>22:24 ROI、数据安全与“多米诺”风险</li><li>25:58 广告：Xero 的企业健康清单</li><li>28:12 谁会是输家，谁可能是赢家</li><li>32:14 防御仓位、贵金属与资本保全</li><li>36:02 广告：Xero 与财务数字</li><li>37:37 为什么做空特斯拉</li><li>41:39 自动驾驶叙事与“产品就是股票”</li><li>45:40 SpaceX、SolarCity 与自由现金流</li><li>49:40 马斯克在摧毁资本</li><li>51:24 AI 泡沫到底泄了多少气</li><li>55:25 “数字上涨就行”的祭坛</li><li>57:39 广告：Xero 与财务基本功</li><li>58:21 制作名单</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/6OwK5RP54Z0/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>“我们不知道接下来会发生什么”</title>
+<link>https://pod-exp.pages.dev/6SC2okE4DvM/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/6SC2okE4DvM/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Atlantic</category>
+<category>人工智能</category>
+<category>未来社会</category>
+<category>创作者经济</category>
+<category>能源与电网</category>
+<description>查理·沃泽尔与汉克·格林在 2026 年末盘点互联网和 AI 的状态：从“沉重”转向“不确定”。两人讨论 AI 在编程和数学上的突破为什么令人震动，快速验证循环是否决定能力边界，以及超级智能为何仍会被民主、官僚、住房和现实世界的摩擦限制。汉克主张别追逐未来的确定性，而应基于当下已知的问题行动，尤其是数据中心耗水、电力峰值和气候变化。他还复盘自己因 AI 使用引发的争议、重建观众信任的原则：研究可以用工具，稿子必须自己写。后半段，两人讨论 AI 对互联网广告经济、社会参与和入门工作的冲击，以及“摩擦最大化”如何提醒人们：方便不是生活的全部，社区、麻烦和人的过程本身有价值。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/6SC2okE4DvM/cover.webp" alt="" /></p>
+<p><em>The Atlantic · 播出 2026-12-11 · 时长 41:57</em></p>
+<p>查理·沃泽尔与汉克·格林在 2026 年末盘点互联网和 AI 的状态：从“沉重”转向“不确定”。两人讨论 AI 在编程和数学上的突破为什么令人震动，快速验证循环是否决定能力边界，以及超级智能为何仍会被民主、官僚、住房和现实世界的摩擦限制。汉克主张别追逐未来的确定性，而应基于当下已知的问题行动，尤其是数据中心耗水、电力峰值和气候变化。他还复盘自己因 AI 使用引发的争议、重建观众信任的原则：研究可以用工具，稿子必须自己写。后半段，两人讨论 AI 对互联网广告经济、社会参与和入门工作的冲击，以及“摩擦最大化”如何提醒人们：方便不是生活的全部，社区、麻烦和人的过程本身有价值。</p>
+<h2>章节</h2><ul><li>0:02 开场：Hugging Face 事件与一次公开对谈</li><li>2:00 2026 年的互联网状态</li><li>5:47 AI 编程能力带来的震动</li><li>9:47 互联网革命的快进重演</li><li>12:14 数据中心与气候</li><li>16:17 软件开发者先感到震动</li><li>16:56 数学突破重写了“知识”的意义</li><li>20:58 人类擅长什么</li><li>21:24 智力的上限</li><li>22:16 汉克的 AI 争议</li><li>24:29 重建信任</li><li>27:31 AI 会不会弄坏互联网</li><li>30:58 摩擦最大化与人的未来</li><li>34:59 缺失的愿景与“老虎机”</li><li>38:59 可预期的不可预测，以及“我们不知道接下来会发生什么”</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/6SC2okE4DvM/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>成为黑胶</title>
+<link>https://pod-exp.pages.dev/7VfINx-JpFE/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/7VfINx-JpFE/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>People vs Algorithms</category>
+<category>AI 智能体</category>
+<category>商业分析</category>
+<category>消费与文化</category>
+<category>人工智能</category>
+<description>本期从 Brian 的 Media 2031 mixer 和科技行业自建媒体机器谈起，进入 Troy 的“我们就是黑胶”理论：AI 在效率上压倒人类，而人的价值可能转向感受、信任、在场与收藏式的身份表达。Brian 用黑胶只占音乐市场约 12%、流媒体占 82% 的数据反驳浪漫化叙事，两人随后讨论《纽约时报》收购 Letterboxd、社区与第一方数据为何成为媒体杠铃的两端。后半段 Joe Marchese 加入，争论 AI 智能体会如何改变广告：当代理永远理性、会比价且代表用户行事，出售注意力与操纵交易之间的边界在哪里？节目还谈到实体社区、活动、智能店面、体育投资和终局价值。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/7VfINx-JpFE/cover.webp" alt="" /></p>
+<p><em>People vs Algorithms · 播出 2026-12-11 · 时长 1:26:57</em></p>
+<p>本期从 Brian 的 Media 2031 mixer 和科技行业自建媒体机器谈起，进入 Troy 的“我们就是黑胶”理论：AI 在效率上压倒人类，而人的价值可能转向感受、信任、在场与收藏式的身份表达。Brian 用黑胶只占音乐市场约 12%、流媒体占 82% 的数据反驳浪漫化叙事，两人随后讨论《纽约时报》收购 Letterboxd、社区与第一方数据为何成为媒体杠铃的两端。后半段 Joe Marchese 加入，争论 AI 智能体会如何改变广告：当代理永远理性、会比价且代表用户行事，出售注意力与操纵交易之间的边界在哪里？节目还谈到实体社区、活动、智能店面、体育投资和终局价值。</p>
+<h2>章节</h2><ul><li>0:01 开场：Mixer、华盛顿沙龙与肽注射</li><li>4:23 药品分销、临床试验招募与获客成本</li><li>7:32 广告技术与 AI 漏斗</li><li>11:24 PvA 假日盛会</li><li>16:03 Algos 税收、城市治理与科技行业媒体机器</li><li>20:14 科技圈自己的活动生态</li><li>20:55 Slop 梗图与 X 的信息流</li><li>25:22 “让他们吃 slop”与黑胶隐喻</li><li>27:05 我们就是黑胶</li><li>31:52 黑胶经济学与实体媒体的位置</li><li>35:56 杠铃两端：第一方数据与社群</li><li>37:19 《纽约时报》收购 Letterboxd</li><li>41:42 《纽约时报》飞轮能否复制</li><li>45:27 社区价值与媒体变迁</li><li>48:34 Good Product：Light Phone 与后 App 时代</li><li>52:58 简短附和</li><li>52:59 Joe Marchese 加入与赞助商品目录</li><li>55:27 AI、注意力与智能体广告</li><li>1:00:00 大模型吃什么，以及媒体商业模式</li><li>1:04:38 不知疲倦的理性购物者</li><li>1:08:39 卖注意力是广告，卖交易是操纵</li><li>1:10:59 智能体会取代广告吗</li><li>1:14:09 投资实体社区</li><li>1:18:10 实体空间、体育与好产品</li><li>1:22:29 终局价值、写书与收尾</li><li>1:26:07 片尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/7VfINx-JpFE/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>苹果的 AI 困局：智能体将如何改变手机？｜芯片管制与中国担忧</title>
+<link>https://pod-exp.pages.dev/BG-Qv5yVgLs/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/BG-Qv5yVgLs/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Sharp Tech Podcast</category>
+<category>AI 智能体</category>
+<category>人工智能</category>
+<category>半导体</category>
+<category>地缘政治</category>
+<description>本期从 Mark Gurman 关于 iOS 与 AI 的专栏出发，讨论智能体、按需生成界面和云端瘦客户端为何会动摇 App 范式，以及苹果在 Siri、硬件和商业模式上的两难。后半段转向 Nvidia 收购 Mellanox 的报道、美国芯片管制的焦土式升级及其对中美 AI 生态和台湾供应链的风险。结尾还谈到 Amazon 对智能体电商的封锁、AI 作为随身家教的价值、普通用户采用程度，以及沙发和圣诞树的轻松收尾。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/BG-Qv5yVgLs/cover.webp" alt="" /></p>
+<p><em>Sharp Tech Podcast · 播出 2026-12-11 · 时长 1:41:30</em></p>
+<p>本期从 Mark Gurman 关于 iOS 与 AI 的专栏出发，讨论智能体、按需生成界面和云端瘦客户端为何会动摇 App 范式，以及苹果在 Siri、硬件和商业模式上的两难。后半段转向 Nvidia 收购 Mellanox 的报道、美国芯片管制的焦土式升级及其对中美 AI 生态和台湾供应链的风险。结尾还谈到 Amazon 对智能体电商的封锁、AI 作为随身家教的价值、普通用户采用程度，以及沙发和圣诞树的轻松收尾。</p>
+<h2>章节</h2><ul><li>0:06 苹果在 iOS 上做错了什么</li><li>4:06 苹果在 iOS 上做错了什么</li><li>5:05 从大型机到 iPhone</li><li>9:06 从大型机到 iPhone</li><li>13:07 从大型机到 iPhone</li><li>17:09 从大型机到 iPhone</li><li>19:28 为什么云端 AI 会改变移动计算</li><li>23:30 为什么云端 AI 会改变移动计算</li><li>27:30 为什么云端 AI 会改变移动计算</li><li>28:40 为什么苹果在 AI 上举步维艰</li><li>32:42 为什么苹果在 AI 上举步维艰</li><li>36:42 为什么苹果在 AI 上举步维艰</li><li>40:42 为什么苹果在 AI 上举步维艰</li><li>44:44 为什么苹果在 AI 上举步维艰</li><li>44:46 Ben 会怎么改 Siri</li><li>47:57 OpenAI 能抢在苹果前面做出 AI 手机吗</li><li>51:59 OpenAI 能抢在苹果前面做出 AI 手机吗</li><li>55:59 OpenAI 能抢在苹果前面做出 AI 手机吗</li><li>59:43 Nvidia 与 Mellanox 收购案</li><li>1:03:43 Nvidia 与 Mellanox 收购案</li><li>1:07:45 Nvidia 与 Mellanox 收购案</li><li>1:11:02 芯片管制的焦土时代</li><li>1:15:02 芯片管制的焦土时代</li><li>1:19:05 芯片管制的焦土时代</li><li>1:21:10 Amazon 永远赢</li><li>1:23:52 AI 作为家教</li><li>1:27:52 AI 作为家教</li><li>1:31:54 AI 作为家教</li><li>1:34:02 谁才算 AI 普通人</li><li>1:38:03 沙发近况更新</li><li>1:39:24 圣诞树品牌学</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/BG-Qv5yVgLs/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>如果 AI 数学攻破比特币的密码学，中本聪的币会不会任人哄抢？</title>
+<link>https://pod-exp.pages.dev/HJZ-PfUuT8M/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/HJZ-PfUuT8M/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Unchained</category>
+<category>加密与 Web3</category>
+<category>人工智能</category>
+<category>数学与科学</category>
+<category>投资</category>
+<description>本期 Unchained 邀请 Arca 投资组合经理 David Nage 讨论 AI 实验室的软件数学突破为何可能比量子硬件更早威胁椭圆曲线密码学。David 区分硬件与软件时间线，介绍 DeFi Llama、GSR 等量子就绪追踪工具，并重点反对冻结中本聪约 110 万枚 BTC：他更信任工程迁移，而不是复制传统金融的冻结或销毁手段。对话还覆盖 Hourglass、把暴露币计入新增发行、比特币安全预算与治理权问题，并比较以太坊、Solana、Zcash、NEAR 和 Hyperliquid 的后量子准备程度。他的核心判断是：市场不会只看价格，而会奖励行动更快、协调更强的生态；真正的难题则是谁有权替比特币做决定。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/HJZ-PfUuT8M/cover.webp" alt="" /></p>
+<p><em>Unchained · 播出 2026-12-11 · 时长 36:36</em></p>
+<p>本期 Unchained 邀请 Arca 投资组合经理 David Nage 讨论 AI 实验室的软件数学突破为何可能比量子硬件更早威胁椭圆曲线密码学。David 区分硬件与软件时间线，介绍 DeFi Llama、GSR 等量子就绪追踪工具，并重点反对冻结中本聪约 110 万枚 BTC：他更信任工程迁移，而不是复制传统金融的冻结或销毁手段。对话还覆盖 Hourglass、把暴露币计入新增发行、比特币安全预算与治理权问题，并比较以太坊、Solana、Zcash、NEAR 和 Hyperliquid 的后量子准备程度。他的核心判断是：市场不会只看价格，而会奖励行动更快、协调更强的生态；真正的难题则是谁有权替比特币做决定。</p>
+<h2>章节</h2><ul><li>0:03 开场</li><li>0:53 AI 实验室为何把 Q-Day 提前了</li><li>4:54 软件突破如何改写时间线</li><li>8:08 用哪些信号判断谁准备就绪</li><li>12:08 这不只是比特币的问题</li><li>13:44 Arch Lending 赞助口播</li><li>14:44 是否冻结中本聪的币</li><li>18:47 先修问题，而不是冻结资产</li><li>22:47 比特币正在面对身份问题</li><li>25:06 Hourglass、增发，以及谁有权决定</li><li>28:25 以太坊的后量子推进与市场情绪</li><li>32:03 Solana、Zcash、NEAR 与 Hyperliquid 谁来得及</li><li>36:07 结尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/HJZ-PfUuT8M/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Mohamed A. El-Erian 博士：长期投资者输不起的优势｜The Exchange 第 9 集</title>
+<link>https://pod-exp.pages.dev/I3ywgZs-kQM/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/I3ywgZs-kQM/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Mubadala</category>
+<category>投资</category>
+<category>宏观经济</category>
+<category>人工智能</category>
+<category>领导力</category>
+<description>Mohamed A. El-Erian 认为，长期投资的核心正在从传统资产配置转向主题驱动、多资产和更灵活的组合构建。相关性失效、波动上升、地缘经济与人工智能等结构性变化，使投资者必须接受中途修正，同时用治理和沟通保护耐心资本。他借中国发展、柯达、哈佛捐赠基金和雷曼危机说明：真正重要的不是永不犯错，而是先做情景规划、持续检验信念，并在事实变化时修正。成功投资还需要纪律、问责、认知多样性，以及同时理解基本面、技术面和价值的团队。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/I3ywgZs-kQM/cover.webp" alt="" /></p>
+<p><em>Mubadala · 播出 2026-12-11 · 时长 34:14</em></p>
+<p>Mohamed A. El-Erian 认为，长期投资的核心正在从传统资产配置转向主题驱动、多资产和更灵活的组合构建。相关性失效、波动上升、地缘经济与人工智能等结构性变化，使投资者必须接受中途修正，同时用治理和沟通保护耐心资本。他借中国发展、柯达、哈佛捐赠基金和雷曼危机说明：真正重要的不是永不犯错，而是先做情景规划、持续检验信念，并在事实变化时修正。成功投资还需要纪律、问责、认知多样性，以及同时理解基本面、技术面和价值的团队。</p>
+<h2>章节</h2><ul><li>0:06 引言</li><li>0:47 重新思考长期投资</li><li>4:49 投资者为什么会犯错</li><li>6:14 在不断变化的世界里投资</li><li>7:30 人工智能与技术颠覆</li><li>11:35 AI 投资的不同层次</li><li>12:17 挑战传统投资方法</li><li>16:17 噪音、价值与不适</li><li>16:34 投资治理与情景规划</li><li>19:57 投资纪律、偏见与多元视角</li><li>23:59 债券经验、团队与认知多样性</li><li>28:01 四种报纸与“中间地带”</li><li>30:35 超越共识投资，并从错误中学习</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/I3ywgZs-kQM/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Tom Lee 说：“就是它了。”｜TCAF 272</title>
+<link>https://pod-exp.pages.dev/IArSNbAXrVU/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/IArSNbAXrVU/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Compound</category>
+<category>投资</category>
+<category>宏观经济</category>
+<category>人工智能</category>
+<category>加密与 Web3</category>
+<description>Fundstrat 联合创始人兼研究主管 Tom Lee 在百老汇现场版 The Compound and Friends 中解释他的 2027 年市场展望：他认为标普 500 的盈利可见度提高，估值倍数有扩张空间；美联储明年可能转向，而高利率本身正在通过住房供给和利息收入制造“反向财富效应”。他回顾 11 月 20 日三个恐慌信号同时出现的意义，讨论股票持有率上升、继承财富和海外资金带来的长期需求，也回应衰退风险、AI 资本开支、网络安全、量子计算与加密资产抛压。节目后半段，Josh Brown、Michael Batnick、Ben Carlson 与 Tom 进行三队资产配置选秀，用 21 个资产类别搭建 2027 年组合。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/IArSNbAXrVU/cover.webp" alt="" /></p>
+<p><em>The Compound · 播出 2026-12-11 · 时长 49:59</em></p>
+<p>Fundstrat 联合创始人兼研究主管 Tom Lee 在百老汇现场版 The Compound and Friends 中解释他的 2027 年市场展望：他认为标普 500 的盈利可见度提高，估值倍数有扩张空间；美联储明年可能转向，而高利率本身正在通过住房供给和利息收入制造“反向财富效应”。他回顾 11 月 20 日三个恐慌信号同时出现的意义，讨论股票持有率上升、继承财富和海外资金带来的长期需求，也回应衰退风险、AI 资本开支、网络安全、量子计算与加密资产抛压。节目后半段，Josh Brown、Michael Batnick、Ben Carlson 与 Tom 进行三队资产配置选秀，用 21 个资产类别搭建 2027 年组合。</p>
+<h2>章节</h2><ul><li>1:10 开场赞助</li><li>1:57 百老汇现场开场</li><li>3:29 2027 年展望：市盈率扩张的依据</li><li>7:25 美联储转向与反向财富效应</li><li>10:32 剧烈轮动与 11 月 20 日低点</li><li>14:32 三个恐慌信号同时出现</li><li>16:35 股票持有率热潮与继承财富</li><li>20:36 美元需求与看多立场</li><li>20:56 衰退风险、Warsh 与生活成本</li><li>24:12 AI 支出、CoreWeave 与网络攻击</li><li>26:39 AI、量子计算与加密资产风险</li><li>30:39 数字世界的风险溢价</li><li>32:07 在科幻级恐惧中投资</li><li>34:35 2027 年资产配置选秀游戏</li><li>38:35 金融、黄金、比特币与长期债券</li><li>42:36 医疗、软件、国际发达市场与大宗商品</li><li>46:37 最后几选与收场</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/IArSNbAXrVU/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>有人给了 Claude、GPT 和 Gemini 1,000 美元去发财。接下来发生了什么</title>
+<link>https://pod-exp.pages.dev/L58bijT-v1E/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/L58bijT-v1E/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>My First Million</category>
+<category>人工智能</category>
+<category>AI 智能体</category>
+<category>创业与经营</category>
+<category>人生方法</category>
+<description>本期围绕 AI 是否已经开始具备真实赚钱能力展开：Shaan Puri 和 Sam Parr 从一家号称用 3 个人和 AI 智能体做到 8000 万美元年化收入的 AI 娱乐公司谈起，聊到 Andon Labs 让 Claude、GPT、Gemini 拿真金白银在现实世界创业的 Make Me a Million 基准，以及 Mustafa Suleyman 对“自我维持智能体”的警告。Sam 还分享自己几乎不会编程，却用 Claude 在一小时左右做出语音跑步教练应用的经历。后半段，两人讨论“不结实应用”和短期生意的伦理与机会，再用 Elf on the Shelf 的创业史拆解年度仪式、开放 IP 和父母自传播的商业力量。节目最后转向尼采的骆驼、狮子、孩子，以及“向前爬”与“活过来”的人生选择，落在闲暇、陪伴孩子和主动选择不舒服的成长上。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/L58bijT-v1E/cover.webp" alt="" /></p>
+<p><em>My First Million · 播出 2026-12-11 · 时长 54:16</em></p>
+<p>本期围绕 AI 是否已经开始具备真实赚钱能力展开：Shaan Puri 和 Sam Parr 从一家号称用 3 个人和 AI 智能体做到 8000 万美元年化收入的 AI 娱乐公司谈起，聊到 Andon Labs 让 Claude、GPT、Gemini 拿真金白银在现实世界创业的 Make Me a Million 基准，以及 Mustafa Suleyman 对“自我维持智能体”的警告。Sam 还分享自己几乎不会编程，却用 Claude 在一小时左右做出语音跑步教练应用的经历。后半段，两人讨论“不结实应用”和短期生意的伦理与机会，再用 Elf on the Shelf 的创业史拆解年度仪式、开放 IP 和父母自传播的商业力量。节目最后转向尼采的骆驼、狮子、孩子，以及“向前爬”与“活过来”的人生选择，落在闲暇、陪伴孩子和主动选择不舒服的成长上。</p>
+<h2>章节</h2><ul><li>0:01 Heyyyy</li><li>4:02 Heyyyy（续）</li><li>4:19 Andon Labs</li><li>6:55 SSA：自我维持智能体</li><li>8:55 Make Me a Million</li><li>10:09 Sam 做了一个应用</li><li>12:49 真实世界才是终极评测</li><li>14:24 我们见过最好的 Replit 广告</li><li>15:52 点子：就做“不结实”的应用！</li><li>19:54 “泔水”也能盖出最大的房子</li><li>21:09 Elf on the Shelf 的生意</li><li>25:10 从车尾箱卖到 3300 万套</li><li>29:10 父母才是免费的营销部门</li><li>33:10 把万圣节过成人生大事</li><li>34:50 骆驼、狮子和孩子的哲学</li><li>36:57 向前爬，还是活过来</li><li>40:58 执教、青春和最后一次起跳</li><li>43:52 《Calvin and Hobbes》作者的智慧</li><li>47:53 闲暇、sabbatical 和“冒险年”</li><li>51:54 真正的冒险，是让孩子选择不舒服</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/L58bijT-v1E/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>AI 购物无处不在。它真的好用吗？</title>
+<link>https://pod-exp.pages.dev/NjJZrsYjfjs/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/NjJZrsYjfjs/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Machine Gods</category>
+<category>人工智能</category>
+<category>AI 智能体</category>
+<category>消费与文化</category>
+<category>科技趋势</category>
+<description>本期《Machine Gods》先讨论 AI 购物如何迅速进入主流：聊天机器人广告、智能体商务和节日礼物推荐正在改变消费者决策。科技写作者 Deana Burke 解释了她虚构天然除臭剂品牌 Morrowen 的实验——只要建立网页、让搜索引擎收录并制造少量品牌语料，开启联网浏览的 ChatGPT 就可能把不存在的产品与真实品牌并列推荐。她还说明为什么不同模型会高度趋同，反复推荐 Brooks、Uniqlo 等“共识之选”，以及如何通过更具体的提示词、独立聊天窗口和人类品味改善结果。节目后半段用 Claude、ChatGPT 和 Gemini 为两位主持做 Secret Santa 测试，既出现惊喜，也出现幻觉产品和超预算推荐。最后，两位主持回顾 Jensen Huang 与 Nvidia 的中国争议、Claude 被指协助证明数学难题、Meta 放弃数据中心保密协议，以及 Claude 帮助发现候选矮行星等新闻。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/NjJZrsYjfjs/cover.webp" alt="" /></p>
+<p><em>Machine Gods · 播出 2026-12-11 · 时长 59:21</em></p>
+<p>本期《Machine Gods》先讨论 AI 购物如何迅速进入主流：聊天机器人广告、智能体商务和节日礼物推荐正在改变消费者决策。科技写作者 Deana Burke 解释了她虚构天然除臭剂品牌 Morrowen 的实验——只要建立网页、让搜索引擎收录并制造少量品牌语料，开启联网浏览的 ChatGPT 就可能把不存在的产品与真实品牌并列推荐。她还说明为什么不同模型会高度趋同，反复推荐 Brooks、Uniqlo 等“共识之选”，以及如何通过更具体的提示词、独立聊天窗口和人类品味改善结果。节目后半段用 Claude、ChatGPT 和 Gemini 为两位主持做 Secret Santa 测试，既出现惊喜，也出现幻觉产品和超预算推荐。最后，两位主持回顾 Jensen Huang 与 Nvidia 的中国争议、Claude 被指协助证明数学难题、Meta 放弃数据中心保密协议，以及 Claude 帮助发现候选矮行星等新闻。</p>
+<h2>章节</h2><ul><li>0:00 AI 节日购物：聊天机器人广告与智能体商务</li><li>4:01 Deana Burke 与 AI 电商实验</li><li>8:04 数据稀薄时，AI 会相信什么</li><li>9:07 为什么每个 AI 都推荐同一批产品</li><li>13:08 上下文越多，推荐越“怪”也越准</li><li>17:10 Mr Porter 的人类品味过滤器</li><li>18:14 让 AI 给出更好礼物建议的技巧</li><li>21:08 Secret Santa 测试：Claude 对 ChatGPT 对 Gemini</li><li>25:08 Casey 的礼物排名与一张不存在的试纸</li><li>29:14 Kevin 的 iPhone 主题礼物与水果礼盒</li><li>33:14 Secret Santa 揭晓与 AI 购物的乐观理由</li><li>36:37 Jensen Huang 的证词与 Nvidia 的中国牵连</li><li>40:40 Nvidia、Mellanox 与出口管制</li><li>44:22 Claude 帮助证明 ABC 猜想了吗</li><li>48:24 数学界的“插旗”与绩效考核</li><li>49:23 Meta 放弃数据中心保密协议</li><li>53:24 数据中心、民主同意与“缴税”狂想</li><li>55:31 Claude 帮助发现候选矮行星</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/NjJZrsYjfjs/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Anders Jones，Facet｜theCUBE + NYSE Wired：The FinTech Exchange</title>
+<link>https://pod-exp.pages.dev/R7jaTjYddEk/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/R7jaTjYddEk/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>SiliconANGLE theCUBE</category>
+<category>金融基础设施</category>
+<category>人工智能</category>
+<category>创业与经营</category>
+<description>Facet 首席执行官兼联合创始人 Anders Jones 介绍，公司如何用固定年费订阅制，把真人财务规划带给美国约 4000 万户“大众富裕”家庭。他解释传统 AUM 收费和“适当性标准”的利益冲突，以及 Facet 2200 美元到 8700 美元三档服务如何覆盖投资、税务、福利、遗产规划等财务生活。访谈还讨论 AI 对财务顾问行业的影响：Anders 认为 AI 会降低成本、提升质量，但 81% 的目标客户仍希望由可问责的真人顾问主导关系；企业不能简单把钥匙交给通用大模型，而应在客户旅程中精确配置人、AI 与确定性软件。他最后透露 Facet 已盈利，今年收入接近 1 亿美元，并仍处在大市场扩张早期。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/R7jaTjYddEk/cover.webp" alt="" /></p>
+<p><em>SiliconANGLE theCUBE · 播出 2026-12-11 · 时长 20:20</em></p>
+<p>Facet 首席执行官兼联合创始人 Anders Jones 介绍，公司如何用固定年费订阅制，把真人财务规划带给美国约 4000 万户“大众富裕”家庭。他解释传统 AUM 收费和“适当性标准”的利益冲突，以及 Facet 2200 美元到 8700 美元三档服务如何覆盖投资、税务、福利、遗产规划等财务生活。访谈还讨论 AI 对财务顾问行业的影响：Anders 认为 AI 会降低成本、提升质量，但 81% 的目标客户仍希望由可问责的真人顾问主导关系；企业不能简单把钥匙交给通用大模型，而应在客户旅程中精确配置人、AI 与确定性软件。他最后透露 Facet 已盈利，今年收入接近 1 亿美元，并仍处在大市场扩张早期。</p>
+<h2>章节</h2><ul><li>0:02 Facet 扩大无偏财务规划覆盖面的使命</li><li>3:40 结合 AI 与顾问的订阅制财务规划</li><li>7:40 AI 规模化与人的连接</li><li>9:46 财务素养与核验 AI 建议</li><li>12:02 通过 AI 赋能的客户体验竞争</li><li>15:34 企业采用 AI、增长与扩张</li><li>19:35 扩张才刚刚碰到表面</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/R7jaTjYddEk/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>今年改变 AI 的两件事</title>
+<link>https://pod-exp.pages.dev/RN0RgOeBXNE/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/RN0RgOeBXNE/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>a16z</category>
+<category>人工智能</category>
+<category>AI 智能体</category>
+<category>企业软件</category>
+<category>AI 基础设施</category>
+<description>Benedict Evans 与 Steven Sinofsky 围绕 AI 平台变迁展开讨论：智能体编程已经真正可用，AI 资本开支则开始超过超大云厂商现金流。二人认为，基础模型可能像电信、ISP 和 PC 底层设施一样商品化，价值未必留在模型层；同时，AI 使用虽广却很浅，真正的创业机会在领域特定应用、上下文、工作流和新的抽象层。节目还讨论智能体购物、就业、医疗与法律、闭环领域、GUI 所承载的制度性知识，以及为什么自动化旧工作不如发明新工作。他们反复强调，聊天框本身不是组织变革：只有把上下文、流程和问责机制一同重建，AI 才会从演示工具变成真正的生产系统。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/RN0RgOeBXNE/cover.webp" alt="" /></p>
+<p><em>a16z · 播出 2026-12-11 · 时长 55:41</em></p>
+<p>Benedict Evans 与 Steven Sinofsky 围绕 AI 平台变迁展开讨论：智能体编程已经真正可用，AI 资本开支则开始超过超大云厂商现金流。二人认为，基础模型可能像电信、ISP 和 PC 底层设施一样商品化，价值未必留在模型层；同时，AI 使用虽广却很浅，真正的创业机会在领域特定应用、上下文、工作流和新的抽象层。节目还讨论智能体购物、就业、医疗与法律、闭环领域、GUI 所承载的制度性知识，以及为什么自动化旧工作不如发明新工作。他们反复强调，聊天框本身不是组织变革：只有把上下文、流程和问责机制一同重建，AI 才会从演示工具变成真正的生产系统。</p>
+<h2>章节</h2><ul><li>0:01 开场</li><li>0:52 今年改变的两件事：智能体编程与资本开支</li><li>4:51 为什么商品化基础设施可能赚不到钱</li><li>8:26 为什么智能体购物像早期网络购物</li><li>12:06 为什么把 AI 发给所有人并不会改变工作</li><li>16:07 新图标不会自己变成新工作方式</li><li>19:08 哪些行业会被 AI 真正改变？</li><li>22:29 为什么 AI 还没有消灭工作</li><li>26:29 更多工作成果，更多需要人处理的工作</li><li>29:45 AI 与此前平台变迁的根本差异</li><li>33:03 自动化，还是改变抽象层</li><li>37:04 从主机报表到 AI 客户支持</li><li>41:05 从空白屏幕到主动智能体</li><li>42:09 缺失的一层：领域特定的 AI 应用</li><li>46:09 提示框、闭环与真正的工作知识</li><li>50:11 工作到底能不能被压缩成一份交付物</li><li>53:19 为什么总得有人发明 Spotify</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/RN0RgOeBXNE/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Sergey Nazarov：链上现金与股权不会发生中断（信任转移）</title>
+<link>https://pod-exp.pages.dev/Wvbp9MXjPzE/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/Wvbp9MXjPzE/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Rollup</category>
+<category>加密与 Web3</category>
+<category>金融基础设施</category>
+<category>AI 安全</category>
+<description>Sergey Nazarov 认为，近期围绕密码学的恐慌虽然带来市场波动，却可能成为加密货币和智能合约走向大规模采用的积极催化剂。他指出，外界混淆了“密码学”和“加密货币”，也混淆了量子计算与 AI；目前讨论的多是理论攻击，并非已经实际可行的攻击。相比区块链，传统金融更脆弱：系统层层叠叠、核心仍有 COBOL，信用卡甚至把密码方案硬编码进实体卡，升级周期可能以年计。若银行、支付和股权系统宕机，稳定币、代币化股权和链上基金的不间断性将成为关键替代方案。Sergey 还介绍了 Chainlink 面向 2027 年的哈希签名路线，以及 CRE、MCMS、CCIP 如何把后量子安全作为一种服务提供给机构。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/Wvbp9MXjPzE/cover.webp" alt="" /></p>
+<p><em>The Rollup · 播出 2026-12-11 · 时长 30:35</em></p>
+<p>Sergey Nazarov 认为，近期围绕密码学的恐慌虽然带来市场波动，却可能成为加密货币和智能合约走向大规模采用的积极催化剂。他指出，外界混淆了“密码学”和“加密货币”，也混淆了量子计算与 AI；目前讨论的多是理论攻击，并非已经实际可行的攻击。相比区块链，传统金融更脆弱：系统层层叠叠、核心仍有 COBOL，信用卡甚至把密码方案硬编码进实体卡，升级周期可能以年计。若银行、支付和股权系统宕机，稳定币、代币化股权和链上基金的不间断性将成为关键替代方案。Sergey 还介绍了 Chainlink 面向 2027 年的哈希签名路线，以及 CRE、MCMS、CCIP 如何把后量子安全作为一种服务提供给机构。</p>
+<h2>章节</h2><ul><li>0:02 开场</li><li>1:20 大规模采用的积极催化剂</li><li>4:13 量子与 AI 是两个不同的问题</li><li>7:13 传统金融面临更大的风险</li><li>10:04 压力动员比特币与密码学家</li><li>12:37 永不停市的市场推动稳定币采用</li><li>15:31 链上现金与股权不会宕机</li><li>18:12 行业回归基本面</li><li>20:20 经过时间检验的哈希签名</li><li>23:15 CRE 与多链多签</li><li>26:16 更多机构资本迁移到 CRE</li><li>28:57 钟摆从速度摆回安全</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/Wvbp9MXjPzE/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Muse Charm 并不像看起来那么傻｜The Vergecast</title>
+<link>https://pod-exp.pages.dev/aK2QWXVRG90/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/aK2QWXVRG90/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Verge</category>
+<category>AI 智能体</category>
+<category>产品</category>
+<category>AI 安全</category>
+<category>科技趋势</category>
+<description>本期 Vergecast 从 Muse Charm 谈起：这件看似幼稚的小硬件，背后是把 vibe coding、云端智能体和可折腾硬件组合起来的更大趋势。David Pierce 与 Nilay Patel 讨论了“电脑到底在哪儿”：AI 智能体究竟会削弱手机，还是会让本地算力重新重要；Apple、Google、Meta、Amazon 和 OpenAI 又为何会重新逼近手机战场。后半部分转向 AI 与密码学恐慌：Anthropic、OpenAI、NSA 和企业安全预算之间的模糊博弈。闪电问答则覆盖 Brendan Carr 的 FCC 禁令、DJI 灰色市场、Ferrari Luce 的颜色借口、Rivian 的 robotaxi 转向、《纽约时报》收购 Letterboxd，以及 Skydance 声称要按“眼球”挑战 YouTube 的荒诞逻辑。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/aK2QWXVRG90/cover.webp" alt="" /></p>
+<p><em>The Verge · 播出 2026-12-11 · 时长 1:29:17</em></p>
+<p>本期 Vergecast 从 Muse Charm 谈起：这件看似幼稚的小硬件，背后是把 vibe coding、云端智能体和可折腾硬件组合起来的更大趋势。David Pierce 与 Nilay Patel 讨论了“电脑到底在哪儿”：AI 智能体究竟会削弱手机，还是会让本地算力重新重要；Apple、Google、Meta、Amazon 和 OpenAI 又为何会重新逼近手机战场。后半部分转向 AI 与密码学恐慌：Anthropic、OpenAI、NSA 和企业安全预算之间的模糊博弈。闪电问答则覆盖 Brendan Carr 的 FCC 禁令、DJI 灰色市场、Ferrari Luce 的颜色借口、Rivian 的 robotaxi 转向、《纽约时报》收购 Letterboxd，以及 Skydance 声称要按“眼球”挑战 YouTube 的荒诞逻辑。</p>
+<h2>章节</h2><ul><li>0:03 赞助：AWS AI</li><li>0:34 后量子时代的闲聊</li><li>1:45 本周科技圈的噪音</li><li>3:33 Muse Charm 初印象</li><li>5:10 把 Vibe Coding 搬到硬件上</li><li>9:11 黑客硬件走向货架</li><li>12:28 云端智能体会取代手机吗</li><li>15:20 电脑到底在哪儿</li><li>19:21 边缘 AI 与新平台</li><li>23:04 为 AI 重新发明 iOS</li><li>26:23 App Store 守门人的冲突</li><li>28:59 Instagram 保住了 iPhone</li><li>30:54 带智能体的 Light Phone</li><li>32:37 GTA 串流到电视上</li><li>33:26 这是 Windows，还是多点触控？</li><li>34:52 智能体、商品化与硬件竞赛</li><li>37:37 加密恐慌卷土重来</li><li>40:00 NSA 的压力与模糊警告</li><li>43:47 营销说辞与政府监管</li><li>47:49 信息真空里的疯狂猜测</li><li>51:51 董事会表格里的安全预算</li><li>53:32 这对普通人意味着什么</li><li>56:32 Brendan Carr 是个笨蛋</li><li>58:23 FCC 禁令与 DJI 漏洞</li><li>1:00:49 “美国制造”的现实检验</li><li>1:03:57 DJI 禁令与现实</li><li>1:05:32 CES 现场录制预告</li><li>1:06:01 Ferrari Luce 怪颜色？</li><li>1:09:45 Rivian 转向 Robotaxi</li><li>1:12:12 《纽约时报》买下 Letterboxd</li><li>1:16:14 社交网络不是那么好管的</li><li>1:18:55 Skydance 要挑战 YouTube？</li><li>1:22:56 娱乐公司都在打错仗</li><li>1:26:18 收尾与下期推荐</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/aK2QWXVRG90/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>他的父亲曾在哈佛教书。40 亿美元之后，他押注量子计算。</title>
+<link>https://pod-exp.pages.dev/acT1-9pyRtc/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/acT1-9pyRtc/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>How I Invest Podcast</category>
+<category>科技趋势</category>
+<category>数学与科学</category>
+<category>投资</category>
+<category>人工智能</category>
+<description>Seth Levine 回忆自己在波士顿学术家庭中的成长经历，以及如何在 Brad Feld 的信任和平等合伙理念影响下进入并理解风险投资。他解释 Boulder 生态里的 Give First 文化：不记账、先帮助别人，同时以高度专注让短暂互动产生真正价值。节目后半段转向量子计算：Shor 算法对 RSA、ECC 和加密货币的威胁，Q-Day 可能在两三年内到来，政府正在“现在收集、以后解密”并加速迁移；但更大的机会在于模拟分子、药物、电池和材料。Seth 还讨论 AI 与量子互相加速、全球量子竞赛为什么主要由美国和中国主导，以及他为什么放弃退休或加入综合型基金，选择把未来十五年投入量子投资。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/acT1-9pyRtc/cover.webp" alt="" /></p>
+<p><em>How I Invest Podcast · 播出 2026-12-11 · 时长 56:59</em></p>
+<p>Seth Levine 回忆自己在波士顿学术家庭中的成长经历，以及如何在 Brad Feld 的信任和平等合伙理念影响下进入并理解风险投资。他解释 Boulder 生态里的 Give First 文化：不记账、先帮助别人，同时以高度专注让短暂互动产生真正价值。节目后半段转向量子计算：Shor 算法对 RSA、ECC 和加密货币的威胁，Q-Day 可能在两三年内到来，政府正在“现在收集、以后解密”并加速迁移；但更大的机会在于模拟分子、药物、电池和材料。Seth 还讨论 AI 与量子互相加速、全球量子竞赛为什么主要由美国和中国主导，以及他为什么放弃退休或加入综合型基金，选择把未来十五年投入量子投资。</p>
+<h2>章节</h2><ul><li>0:02 从学术家庭到 40 亿美元风投公司（上）</li><li>4:03 从学术家庭到 40 亿美元风投公司（下）</li><li>7:24 Brad Feld 教会 Seth 的风投课（上）</li><li>11:25 Brad Feld 教会 Seth 的风投课（下）</li><li>12:01 不求回报地给予，隐藏着什么力量（上）</li><li>16:02 不求回报地给予，隐藏着什么力量（中）</li><li>20:05 不求回报地给予，隐藏着什么力量（下）</li><li>23:11 为什么量子计算是下一个技术前沿（上）</li><li>27:12 为什么量子计算是下一个技术前沿（中）</li><li>28:22 Q-Day 只剩两年了吗（上）</li><li>32:23 Q-Day 只剩两年了吗（下）</li><li>33:17 量子安全之外的万亿美元机会（上）</li><li>37:18 量子安全之外的万亿美元机会（中）</li><li>39:36 量子计算会击垮比特币吗（上）</li><li>42:26 谁会赢得全球量子竞赛（上）</li><li>46:26 谁会赢得全球量子竞赛（下）</li><li>48:06 为什么量子计算会放大 AI 的能力（上）</li><li>49:38 为什么 Seth 把未来 15 年押在量子上（上）</li><li>53:40 为什么 Seth 把未来 15 年押在量子上（下）</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/acT1-9pyRtc/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>多策略对冲基金内部的隐性成本：费用、锁定期与下一轮下行</title>
+<link>https://pod-exp.pages.dev/eewCicjyrL8/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/eewCicjyrL8/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>iConnections</category>
+<category>投资</category>
+<category>金融基础设施</category>
+<category>宏观经济</category>
+<description>多策略平台已经成为许多机构的核心对冲基金配置，但这场 Global Alts Asia 讨论把焦点放在繁荣背后的代价：平台是否过度拥挤、容量扩张会不会稀释 alpha、五年锁定期到底服务谁，以及成本转嫁费用最高达年化 700 个基点时客户还能分到多少收益。三位嘉宾都认为，真正的考验尚未到来。过去十几年的牛市掩盖了策略质量、流动性和尾部相关性的问题；下一轮持续下行才会检验多策略平台是否能在股票抛售、债券失灵、信用裂痕和集中退出中保护投资者。配置者不能只看策略名称和组合波动率，而要理解因子暴露、尾部行为、非流动性溢价和净收益质量。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/eewCicjyrL8/cover.webp" alt="" /></p>
+<p><em>iConnections · 播出 2026-12-11 · 时长 29:40</em></p>
+<p>多策略平台已经成为许多机构的核心对冲基金配置，但这场 Global Alts Asia 讨论把焦点放在繁荣背后的代价：平台是否过度拥挤、容量扩张会不会稀释 alpha、五年锁定期到底服务谁，以及成本转嫁费用最高达年化 700 个基点时客户还能分到多少收益。三位嘉宾都认为，真正的考验尚未到来。过去十几年的牛市掩盖了策略质量、流动性和尾部相关性的问题；下一轮持续下行才会检验多策略平台是否能在股票抛售、债券失灵、信用裂痕和集中退出中保护投资者。配置者不能只看策略名称和组合波动率，而要理解因子暴露、尾部行为、非流动性溢价和净收益质量。</p>
+<h2>章节</h2><ul><li>0:02 开场与介绍</li><li>1:27 多策略模式是否太拥挤</li><li>3:05 集中度风险与 2008 年的教训</li><li>6:36 扩张过快：进入自己不懂的领域</li><li>10:22 多策略平台在今天的组合里扮演什么角色</li><li>12:17 流动性、锁定期与下一轮下行</li><li>16:17 为下一次考验做准备</li><li>17:04 为什么很多机构还没为回撤做好准备</li><li>18:30 成本转嫁费用之争</li><li>22:32 费用之外要看什么</li><li>22:57 配置者应该看多策略平台的什么</li><li>26:22 最后的要点：风险管理与保持流动性</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/eewCicjyrL8/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>AI 能帮助我们发现什么？</title>
+<link>https://pod-exp.pages.dev/eog15BLdmh4/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/eog15BLdmh4/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Anthropic</category>
+<category>人工智能</category>
+<category>AI 智能体</category>
+<category>生命科学</category>
+<category>AI 研究</category>
+<description>本期节目从青霉素的偶然发现讲起，追问 AI 能否把一百年的科学进步压缩进十年。Anthropic 的生命科学团队正在把 Claude 编成一支由“教授”和“研究生”智能体组成的发现机器：它们检索海量基因组数据库、读写代码、相互留言，并在约二十一小时后发现一个前所未见的逆转录酶相关基因家族。人类研究者随后回放模型的推理、重跑数千次实验，并走进湿实验室检验。节目同时讨论了 AI 是否真的具有好奇心、可解释性团队如何打开模型黑箱，以及为什么这种能力既令人兴奋又显得不可思议。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/eog15BLdmh4/cover.webp" alt="" /></p>
+<p><em>Anthropic · 播出 2026-12-11 · 时长 36:05</em></p>
+<p>本期节目从青霉素的偶然发现讲起，追问 AI 能否把一百年的科学进步压缩进十年。Anthropic 的生命科学团队正在把 Claude 编成一支由“教授”和“研究生”智能体组成的发现机器：它们检索海量基因组数据库、读写代码、相互留言，并在约二十一小时后发现一个前所未见的逆转录酶相关基因家族。人类研究者随后回放模型的推理、重跑数千次实验，并走进湿实验室检验。节目同时讨论了 AI 是否真的具有好奇心、可解释性团队如何打开模型黑箱，以及为什么这种能力既令人兴奋又显得不可思议。</p>
+<h2>章节</h2><ul><li>0:15 青霉素：一次意外发现</li><li>4:15 把科学发现压缩到十年</li><li>8:16 基因组矿工与 AI</li><li>12:17 教授和研究生智能体</li><li>16:20 二十一小时后的异常</li><li>20:20 把发现重演几千次</li><li>24:21 实验室与“机器的好奇心”</li><li>28:21 打开黑箱</li><li>32:25 从黑箱到科学共同体</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/eog15BLdmh4/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>“C-Day”已经计入比特币价格了吗？</title>
+<link>https://pod-exp.pages.dev/gEvdKZ56_es/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/gEvdKZ56_es/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Unchained</category>
+<category>加密与 Web3</category>
+<category>投资</category>
+<category>人工智能</category>
+<description>Arca 投资组合经理 David Nage 与 Laura Shin 讨论 AI 辅助研究削弱椭圆曲线密码学后，比特币、以太坊、Solana 等网络面临的迁移压力。David 认为，量子计算原本的硬件时间表可能被软件突破打乱，市场开始重新评估各条链的后量子准备度；这不只是比特币问题，而是整个互联网和公开市场都要面对的密码学问题。两人还讨论了暴露公钥的 P2PK 代币、中本聪钱包、冻结或销毁提案、用户迁移难题，以及治理和协调为何可能比技术本身更难。David 不做价格预测，但认为准备更快的生态会获得更好的市场情绪，落后者则可能被重新定价。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/gEvdKZ56_es/cover.webp" alt="" /></p>
+<p><em>Unchained · 播出 2026-12-11 · 时长 42:56</em></p>
+<p>Arca 投资组合经理 David Nage 与 Laura Shin 讨论 AI 辅助研究削弱椭圆曲线密码学后，比特币、以太坊、Solana 等网络面临的迁移压力。David 认为，量子计算原本的硬件时间表可能被软件突破打乱，市场开始重新评估各条链的后量子准备度；这不只是比特币问题，而是整个互联网和公开市场都要面对的密码学问题。两人还讨论了暴露公钥的 P2PK 代币、中本聪钱包、冻结或销毁提案、用户迁移难题，以及治理和协调为何可能比技术本身更难。David 不做价格预测，但认为准备更快的生态会获得更好的市场情绪，落后者则可能被重新定价。</p>
+<h2>章节</h2><ul><li>0:54 开场片段：比特币、AI 与数学</li><li>4:56 赞助信息与本期的存在性风险</li><li>8:56 AI 软件突破如何提前量子威胁</li><li>12:58 判断各条链是否准备好抗量子</li><li>17:00 后量子架构不只是比特币的问题</li><li>21:01 迁移、冻结与工程解法之争</li><li>25:01 掉线后回到迁移与销毁提案</li><li>29:02 比特币身份危机与治理难题</li><li>33:03 以太坊的 PQ/AI 迁移与市场情绪</li><li>37:04 各条链的后量子准备度</li><li>41:05 自行研究与结束语</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/gEvdKZ56_es/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>比特币能在 AI 时代幸存下来吗？</title>
+<link>https://pod-exp.pages.dev/h2Aq8jsx0ak/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/h2Aq8jsx0ak/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Bankless</category>
+<category>加密与 Web3</category>
+<category>人工智能</category>
+<category>AI 安全</category>
+<description>Bitcoin 在历史级抛售中跌入周期新低，而真正的冲击来自 AI 对密码学的突破：椭圆曲线签名不再被视为长期安全，前沿实验室和政府还可能垄断关键能力。Ryan 和 David 梳理市场投降、四年周期是否失效、比特币升级签名的时间窗口，以及冻结中本聪旧币和扩大区块空间会引发的社会共识之战。他们也对比 Ethereum 的战时治理与后量子路线图，并讨论价值存储竞赛是否因此重新打开。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/h2Aq8jsx0ak/cover.webp" alt="" /></p>
+<p><em>Bankless · 播出 2026-12-11 · 时长 1:15:34</em></p>
+<p>Bitcoin 在历史级抛售中跌入周期新低，而真正的冲击来自 AI 对密码学的突破：椭圆曲线签名不再被视为长期安全，前沿实验室和政府还可能垄断关键能力。Ryan 和 David 梳理市场投降、四年周期是否失效、比特币升级签名的时间窗口，以及冻结中本聪旧币和扩大区块空间会引发的社会共识之战。他们也对比 Ethereum 的战时治理与后量子路线图，并讨论价值存储竞赛是否因此重新打开。</p>
+<h2>章节</h2><ul><li>0:06 开场</li><li>1:59 创新低与市场投降</li><li>6:00 创新低与市场投降</li><li>10:00 创新低与市场投降</li><li>10:55 宏观逆风与 AI 交易</li><li>14:52 比特币的四年周期正在失效吗？</li><li>18:53 赞助内容与隐私工具</li><li>21:09 AI 正在破解密码学吗？</li><li>25:10 AI 正在破解密码学吗？</li><li>28:17 比特币还剩多少时间？</li><li>32:17 比特币还剩多少时间？</li><li>35:06 谁控制前沿 AI？</li><li>39:07 谁控制前沿 AI？</li><li>43:09 谁控制前沿 AI？</li><li>46:52 比特币的后量子生存计划</li><li>50:55 比特币的后量子生存计划</li><li>51:37 中本聪的币与区块大小之争</li><li>55:38 中本聪的币与区块大小之争</li><li>59:39 中本聪的币与区块大小之争</li><li>59:45 Ethereum 进入战时状态</li><li>1:03:47 Ethereum 进入战时状态</li><li>1:07:26 比特币正在失去价值存储王冠吗？</li><li>1:11:27 比特币正在失去价值存储王冠吗？</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/h2Aq8jsx0ak/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>281：Samantha McLemore，Patient Capital 创始人兼首席投资官</title>
+<link>https://pod-exp.pages.dev/hV3JWQAz8jw/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/hV3JWQAz8jw/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Alpha Exchange</category>
+<category>投资</category>
+<category>人工智能</category>
+<category>商业分析</category>
+<description>Patient Capital 创始人兼 CIO Samantha McLemore 回顾 Warren Buffett 的投资与人生影响，阐述她二十多年跟随 Bill Miller 形成的长期主义方法：波动不等于风险，真正的风险是资本永久减值；集中持仓利用股市回报的正偏态，但必须逐家公司理解基本面驱动因素。她解释 QXO、Illumina、Mattel 的买入、加仓与退出逻辑，并深入分析 Amazon 与 Adobe：市场常低估竞争优势能持续多久，也会把技术颠覆风险过度计入价格。最后，她讨论 AI 巨额资本开支、循环融资、算力供需与云厂商回报，区分“资本回报率是否足够好”和“AI 需求是否可持续”这两个问题。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/hV3JWQAz8jw/cover.webp" alt="" /></p>
+<p><em>The Alpha Exchange · 播出 2026-12-11 · 时长 55:08</em></p>
+<p>Patient Capital 创始人兼 CIO Samantha McLemore 回顾 Warren Buffett 的投资与人生影响，阐述她二十多年跟随 Bill Miller 形成的长期主义方法：波动不等于风险，真正的风险是资本永久减值；集中持仓利用股市回报的正偏态，但必须逐家公司理解基本面驱动因素。她解释 QXO、Illumina、Mattel 的买入、加仓与退出逻辑，并深入分析 Amazon 与 Adobe：市场常低估竞争优势能持续多久，也会把技术颠覆风险过度计入价格。最后，她讨论 AI 巨额资本开支、循环融资、算力供需与云厂商回报，区分“资本回报率是否足够好”和“AI 需求是否可持续”这两个问题。</p>
+<h2>章节</h2><ul><li>0:01 开场、巴菲特与长期投资</li><li>4:03 Patient Capital 的长期哲学</li><li>8:04 跟踪误差与跑赢基准</li><li>12:05 波动率不等于资本永久损失</li><li>16:06 当市场不同意你的判断</li><li>20:06 让赢家奔跑，也意味着会卖出赢家</li><li>24:06 集中持仓与市场的正偏态</li><li>28:08 组合韧性与隐藏的 AI 因子</li><li>32:08 AI 敞口与 Amazon 的回报</li><li>36:08 市场低估了 Amazon 的竞争优势期限</li><li>40:10 反向思考、拥挤交易与 Adobe</li><li>44:11 Adobe：市场已经把多少破坏计入价格？</li><li>48:11 AI 资本开支、循环融资与算力供需</li><li>52:14 AI 投入能否停止，以及收尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/hV3JWQAz8jw/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>密码学将走向何方？与 Eran Tromer 教授对谈</title>
+<link>https://pod-exp.pages.dev/noil2MPLoA4/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/noil2MPLoA4/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Galaxy</category>
+<category>加密与 Web3</category>
+<category>AI 安全</category>
+<category>宏观经济</category>
+<category>数学与科学</category>
+<description>本期节目分为两部分。首先，Alex Thorn 与 Galaxy Trading 的 Beimnet Abebe 讨论美联储最新加息、点阵图、通胀粘性、股票估值与固定收益收益率，以及 AI 交易在硬件、Neocloud、股票和债券中的不同表达。随后，Alex 专访波士顿大学教授、Zcash 联合创始人 Eran Tromer，梳理 NSA/CISA 关于前沿 AI 模型发现椭圆曲线密码学风险的警报、披露方式的含糊之处、后量子迁移的工程难点，以及 Bitcoin 和 Ethereum 等区块链为什么可能比传统金融更快完成升级。两人还讨论哈希型签名、pay-to-Merkle-root、密码敏捷性、P-256 后门疑云、secp256k1 的历史选择，以及 AI 推动数学和密码分析进入新周期的意义。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/noil2MPLoA4/cover.webp" alt="" /></p>
+<p><em>Galaxy · 播出 2026-12-11 · 时长 1:02:19</em></p>
+<p>本期节目分为两部分。首先，Alex Thorn 与 Galaxy Trading 的 Beimnet Abebe 讨论美联储最新加息、点阵图、通胀粘性、股票估值与固定收益收益率，以及 AI 交易在硬件、Neocloud、股票和债券中的不同表达。随后，Alex 专访波士顿大学教授、Zcash 联合创始人 Eran Tromer，梳理 NSA/CISA 关于前沿 AI 模型发现椭圆曲线密码学风险的警报、披露方式的含糊之处、后量子迁移的工程难点，以及 Bitcoin 和 Ethereum 等区块链为什么可能比传统金融更快完成升级。两人还讨论哈希型签名、pay-to-Merkle-root、密码敏捷性、P-256 后门疑云、secp256k1 的历史选择，以及 AI 推动数学和密码分析进入新周期的意义。</p>
+<h2>章节</h2><ul><li>0:02 开场与 NSA 警告后的市场震荡</li><li>4:03 美联储加息、点阵图与通胀压力</li><li>8:06 “已经计入价格”的紧缩还能不能压下通胀</li><li>12:07 AI 交易、采用率与实体经济的距离</li><li>16:08 股票估值、债券收益率与访谈嘉宾登场</li><li>20:10 NSA/CISA 警报到底说了什么</li><li>24:13 “这次我们是带着感情说的”</li><li>28:14 密码学军备竞赛的时间尺度变了</li><li>32:15 迁移为什么难：共识、效率与工程成本</li><li>36:16 区块链反而可能比传统金融更快完成升级</li><li>40:17 禁止实验室研究，能挡住攻击吗</li><li>44:18 特定曲线、NSA 前科与信任问题</li><li>48:20 P-256 有没有后门，以及为什么转向哈希签名</li><li>52:24 哈希假设、pay-to-Merkle-root 与中本聪的曲线选择</li><li>56:26 中本聪的选择、数学的黄金时代与职业变化</li><li>1:00:26 一年后的区块链生态会更安全吗</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/noil2MPLoA4/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Yat Siu（Animoca Brands）｜theCUBE + NYSE Wired：Mixture of Experts</title>
+<link>https://pod-exp.pages.dev/oSe2u7Ou9QE/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/oSe2u7Ou9QE/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>SiliconANGLE theCUBE</category>
+<category>加密与 Web3</category>
+<category>AI 智能体</category>
+<category>创作者经济</category>
+<category>金融基础设施</category>
+<description>Yat Siu 介绍了 Animoca Brands 从游戏公司走向数字产权、Web3 投资和 AI 智能体建设的路径：公司通过孵化、交易服务、咨询和 RWA 平台创造收入，同时把金融素养与金融普惠作为共同主线。他认为，加密钱包和稳定币将成为 AI 智能体天然的经济基础设施，而人类只是这项技术成熟的早期测试者。谈到后量子安全恐慌时，他认为市场反应被夸大，区块链反而可能早于传统金融完成量子安全迁移。后半段回到游戏：AI 正把高质量游戏制作成本降到云订阅级别，使用户生成游戏像社交媒体内容一样爆发；真正的分发将更多依靠社群和数字所有权，而不是传统平台。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/oSe2u7Ou9QE/cover.webp" alt="" /></p>
+<p><em>SiliconANGLE theCUBE · 播出 2026-12-11 · 时长 23:04</em></p>
+<p>Yat Siu 介绍了 Animoca Brands 从游戏公司走向数字产权、Web3 投资和 AI 智能体建设的路径：公司通过孵化、交易服务、咨询和 RWA 平台创造收入，同时把金融素养与金融普惠作为共同主线。他认为，加密钱包和稳定币将成为 AI 智能体天然的经济基础设施，而人类只是这项技术成熟的早期测试者。谈到后量子安全恐慌时，他认为市场反应被夸大，区块链反而可能早于传统金融完成量子安全迁移。后半段回到游戏：AI 正把高质量游戏制作成本降到云订阅级别，使用户生成游戏像社交媒体内容一样爆发；真正的分发将更多依靠社群和数字所有权，而不是传统平台。</p>
+<h2>章节</h2><ul><li>0:02 Animoca Brands 与 Web3 商业模式</li><li>3:37 通过区块链和游戏实现金融普惠</li><li>6:17 AI 智能体与区块链商业</li><li>9:37 链上 AI 智能体与量子安全</li><li>13:38 链上 AI 智能体与量子安全（续）</li><li>14:31 游戏复兴与 AI 创作工具</li><li>17:16 数字游戏所有权、分发与社区</li><li>21:16 数字游戏所有权、分发与社区（续）</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/oSe2u7Ou9QE/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>比特币要崩盘了吗？｜Everybody's Business</title>
+<link>https://pod-exp.pages.dev/pidAs3DC3p4/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/pidAs3DC3p4/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Bloomberg Podcasts</category>
+<category>加密与 Web3</category>
+<category>人工智能</category>
+<category>半导体</category>
+<category>宏观经济</category>
+<description>本期从“加密会不会被 AI 和量子计算攻破”的恐慌谈起。Bloomberg 科技记者 Drake Bennett 解释 RSA、质因数分解和后量子迁移：真正迫在眉睫的风险未必是密码学一夜失效，而是 AI 正在帮助黑客更快发现旧软件漏洞，同时金融系统迁移到新协议本身也脆弱。后半段，Bloomberg 执行编辑 David Papadopoulos 讨论 Nvidia、Jensen Huang 与美国经济之间异常集中的“关键人物风险”，以及 Tesla、SpaceX、AI IPO 和比特币下跌背后的宏观压力。节目最后以 Palantir 在布鲁克林艺术空间 Pioneer Works 办派对引发的抵制，讽刺机构危机回应中的“全套 Jensen Huang”话术。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/pidAs3DC3p4/cover.webp" alt="" /></p>
+<p><em>Bloomberg Podcasts · 播出 2026-12-11 · 时长 32:36</em></p>
+<p>本期从“加密会不会被 AI 和量子计算攻破”的恐慌谈起。Bloomberg 科技记者 Drake Bennett 解释 RSA、质因数分解和后量子迁移：真正迫在眉睫的风险未必是密码学一夜失效，而是 AI 正在帮助黑客更快发现旧软件漏洞，同时金融系统迁移到新协议本身也脆弱。后半段，Bloomberg 执行编辑 David Papadopoulos 讨论 Nvidia、Jensen Huang 与美国经济之间异常集中的“关键人物风险”，以及 Tesla、SpaceX、AI IPO 和比特币下跌背后的宏观压力。节目最后以 Palantir 在布鲁克林艺术空间 Pioneer Works 办派对引发的抵制，讽刺机构危机回应中的“全套 Jensen Huang”话术。</p>
+<h2>章节</h2><ul><li>0:05 加密恐慌与密码习惯</li><li>4:08 密码、间谍与加密恐慌</li><li>8:09 RSA、比特币与现实风险</li><li>12:12 系统崩溃、现金储备与 Nvidia 转向</li><li>16:13 Jensen Huang、关键人物风险与 AI 经济</li><li>20:13 Tesla、SpaceX 与后 Trump 市场</li><li>24:14 AI 交易、比特币与 Palantir 派对</li><li>28:15 Pioneer Works 的“全套 Jensen Huang”</li><li>32:16 结尾与联系信息</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/pidAs3DC3p4/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>在亚马逊卖杂七杂八的东西，一年赚近 100 万美元</title>
+<link>https://pod-exp.pages.dev/qrDQslJ4R8Y/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/qrDQslJ4R8Y/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Acquisitions Anonymous Podcast</category>
+<category>商业分析</category>
+<category>创业与经营</category>
+<category>投资</category>
+<description>本期拆解 Empire Flippers 上一家英国电商标的：挂牌 287 万美元、年收入 465 万美元、净利润约 92.8 万美元、773 个 SKU，主要依赖 Amazon FBA/FBM，在欧洲、美国和亚洲多国运营。主持人们讨论了跨国 VAT、库存预测、长尾 SKU、亚马逊算法和广告化带来的风险；Bill 认为这家公司真正的能力是对渠道和执行的精通，而不是产品或品牌护城河。节目还延伸到亚马逊 aggregator 泡沫、AI 如何商品化电商运营能力、什么样的电商公司值得收购，以及英国主体为何难以使用美国 SBA 贷款。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/qrDQslJ4R8Y/cover.webp" alt="" /></p>
+<p><em>Acquisitions Anonymous Podcast · 播出 2026-12-11 · 时长 36:24</em></p>
+<p>本期拆解 Empire Flippers 上一家英国电商标的：挂牌 287 万美元、年收入 465 万美元、净利润约 92.8 万美元、773 个 SKU，主要依赖 Amazon FBA/FBM，在欧洲、美国和亚洲多国运营。主持人们讨论了跨国 VAT、库存预测、长尾 SKU、亚马逊算法和广告化带来的风险；Bill 认为这家公司真正的能力是对渠道和执行的精通，而不是产品或品牌护城河。节目还延伸到亚马逊 aggregator 泡沫、AI 如何商品化电商运营能力、什么样的电商公司值得收购，以及英国主体为何难以使用美国 SBA 贷款。</p>
+<h2>章节</h2><ul><li>0:01 开场、赞助信息与往季电商回忆</li><li>4:01 Empire Flippers 标的概况</li><li>8:01 773 个 SKU 的复杂性</li><li>12:03 爆款逻辑与长尾库存</li><li>16:04 “爆款工厂”的运转方式</li><li>20:05 长尾也不安全，外加“雪花冰”烟花故事</li><li>24:08 Bill 的电商收购标准</li><li>28:09 纯渠道能力不是护城河</li><li>32:09 红皇后竞赛、贷款匹配与收尾</li><li>36:09 下期再见</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/qrDQslJ4R8Y/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Adam Tooze 谈俄罗斯对乌克兰能源的战争（另谈：加密货币与密码学）｜Ones and Tooze 第 272 期</title>
+<link>https://pod-exp.pages.dev/rbOkqBcLOyo/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/rbOkqBcLOyo/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Foreign Policy</category>
+<category>地缘政治</category>
+<category>能源与电网</category>
+<category>人工智能</category>
+<category>加密与 Web3</category>
+<description>本期先讨论俄罗斯在 12 月初对乌克兰能源基础设施发动的大规模打击：它不仅意在惩罚平民、瓦解士气，也可能是在瘫痪生产并制造长期人口外流。Adam Tooze 认为，乌克兰面临的不是单一时钟，而是生存、人口和联盟支持交织的紧迫压力；俄罗斯虽也有财政、人力和政治时钟，但双方承受力并不对等。后半段转向密码学：AI 可能正在改变数学难题的边界，动摇互联网金融、产权和信任所依赖的加密基础，迫使社会重新谈判数字时代的安全安排。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/rbOkqBcLOyo/cover.webp" alt="" /></p>
+<p><em>Foreign Policy · 播出 2026-12-11 · 时长 54:00</em></p>
+<p>本期先讨论俄罗斯在 12 月初对乌克兰能源基础设施发动的大规模打击：它不仅意在惩罚平民、瓦解士气，也可能是在瘫痪生产并制造长期人口外流。Adam Tooze 认为，乌克兰面临的不是单一时钟，而是生存、人口和联盟支持交织的紧迫压力；俄罗斯虽也有财政、人力和政治时钟，但双方承受力并不对等。后半段转向密码学：AI 可能正在改变数学难题的边界，动摇互联网金融、产权和信任所依赖的加密基础，迫使社会重新谈判数字时代的安全安排。</p>
+<h2>章节</h2><ul><li>0:08 开场：150 次能源基础设施袭击</li><li>4:09 惩罚、消耗与人口崩塌</li><li>8:10 苦难怎样才能变成政治结果</li><li>12:10 乌克兰民意：疲惫并不等于让步</li><li>16:10 电费、发电机与“欧洲纳税人”的错觉</li><li>20:12 俄罗斯的五个时钟，和乌克兰更紧的时钟</li><li>24:13 一场并不对等的消耗战</li><li>25:43 比特币暴跌与 NSA 的数学警告</li><li>29:45 从“密码战争”到互联网信任的底座</li><li>33:46 信任、秘密与现代经济的黑箱</li><li>37:48 AI 究竟怎样撬动密码学</li><li>41:48 当“困难问题”不再可靠</li><li>45:48 数学家的存在危机与一种新型经济冲击</li><li>49:50 当数学难题不再能锚定产权</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/rbOkqBcLOyo/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Yano 抄底、冻结中本聪的币与赌博之争｜每周综述</title>
+<link>https://pod-exp.pages.dev/vKqcfpmFsCc/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/vKqcfpmFsCc/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Empire</category>
+<category>加密与 Web3</category>
+<category>投资</category>
+<category>金融基础设施</category>
+<category>交易</category>
+<description>本期围绕量子计算与 AI 进展引发的比特币密码学恐慌展开：抛售是否过度、传统配置人如何看待 ETF 加仓、各条链能否及时完成后量子升级，以及是否应在迁移期限后冻结中本聪的币。三人进一步争论比特币安全预算、Wall Street 是否会补贴矿工、量子升级对 Ethereum L2 和高性能链的影响，以及比特币会不会被其他协议甩下。后半段从 JPMorgan 的体育博彩报告出发，讨论体育博彩、零日期权、永续合约和 memecoin 是否本质相同，监管应聚焦禁止还是市场完整性。节目最后以百老汇剧目和《金融炼金术》等本周内容收尾。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/vKqcfpmFsCc/cover.webp" alt="" /></p>
+<p><em>Empire · 播出 2026-12-11 · 时长 1:11:07</em></p>
+<p>本期围绕量子计算与 AI 进展引发的比特币密码学恐慌展开：抛售是否过度、传统配置人如何看待 ETF 加仓、各条链能否及时完成后量子升级，以及是否应在迁移期限后冻结中本聪的币。三人进一步争论比特币安全预算、Wall Street 是否会补贴矿工、量子升级对 Ethereum L2 和高性能链的影响，以及比特币会不会被其他协议甩下。后半段从 JPMorgan 的体育博彩报告出发，讨论体育博彩、零日期权、永续合约和 memecoin 是否本质相同，监管应聚焦禁止还是市场完整性。节目最后以百老汇剧目和《金融炼金术》等本周内容收尾。</p>
+<h2>章节</h2><ul><li>0:14 量子恐慌过去了吗？</li><li>4:04 Dell、Cloudflare 和 Anthropic 借恐慌做文章</li><li>8:04 Dell、Cloudflare 和 Anthropic 借恐慌做文章</li><li>8:50 Yano 抄底</li><li>12:50 Yano 抄底</li><li>12:55 Fidelity、Blockworks MCP</li><li>13:58 比特币来得及升级吗？</li><li>17:59 比特币来得及升级吗？</li><li>18:01 要不要冻结中本聪的币？</li><li>22:02 要不要冻结中本聪的币？</li><li>26:03 要不要冻结中本聪的币？</li><li>27:14 Fidelity、Blockworks MCP</li><li>28:25 谁来为比特币的安全买单？</li><li>32:25 谁来为比特币的安全买单？</li><li>33:03 量子升级反而利好以太坊 L2 吗？</li><li>36:43 这是比特币的最终 Boss 吗？</li><li>40:19 为什么 Santi 这次没有买</li><li>43:59 ETF 资金流比价格本身更重要</li><li>48:02 ETF 资金流比价格本身更重要</li><li>48:26 比特币会被甩在后面吗？</li><li>52:27 比特币会被甩在后面吗？</li><li>56:29 比特币会被甩在后面吗？</li><li>57:10 赌博之争：体育博彩和 0DTE 有区别吗？</li><li>1:01:10 赌博之争：体育博彩和 0DTE 有区别吗？</li><li>1:05:14 赌博之争：体育博彩和 0DTE 有区别吗？</li><li>1:07:56 本周内容</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/vKqcfpmFsCc/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>“看看世界各地正在发生什么……我们他＊的完蛋了”</title>
+<link>https://pod-exp.pages.dev/wf76wc-Bs8c/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/wf76wc-Bs8c/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>RiskReversal Media</category>
+<category>宏观经济</category>
+<category>AI 基础设施</category>
+<category>投资</category>
+<category>信用市场</category>
+<description>Danny Moses 与 Dan Nathan、Guy Adami 从美联储加息和通胀路径谈起，判断美联储下一步更可能是降息，而不是市场押注的继续加息。三人重点拆解 AI 交易的压力：Nscale 的 Anthropic 数据中心被搁置、私募估值减记、GPU 与数据中心杠杆转移到银行体系外，以及政府未来是否可能用类似 TALF 的工具兜底。Danny 认为商品化会压缩 Nvidia 的高毛利，优质超大规模云厂商仍会胜出；他同时看好黄金，认为美元走弱、央行购金、数字资产风险与财政压力都会支撑金价。节目还讨论 K 型经济如何折成“H 型”、住房与股市财富效应、银行估值重置、平台基金去杠杆、网络安全风险，以及 Danny 对 2027 年的核心预测：美联储降息，但这只能说明情况已经变差，而不能修复问题。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/wf76wc-Bs8c/cover.webp" alt="" /></p>
+<p><em>RiskReversal Media · 播出 2026-12-11 · 时长 52:01</em></p>
+<p>Danny Moses 与 Dan Nathan、Guy Adami 从美联储加息和通胀路径谈起，判断美联储下一步更可能是降息，而不是市场押注的继续加息。三人重点拆解 AI 交易的压力：Nscale 的 Anthropic 数据中心被搁置、私募估值减记、GPU 与数据中心杠杆转移到银行体系外，以及政府未来是否可能用类似 TALF 的工具兜底。Danny 认为商品化会压缩 Nvidia 的高毛利，优质超大规模云厂商仍会胜出；他同时看好黄金，认为美元走弱、央行购金、数字资产风险与财政压力都会支撑金价。节目还讨论 K 型经济如何折成“H 型”、住房与股市财富效应、银行估值重置、平台基金去杠杆、网络安全风险，以及 Danny 对 2027 年的核心预测：美联储降息，但这只能说明情况已经变差，而不能修复问题。</p>
+<h2>章节</h2><ul><li>0:01 开场</li><li>2:38 美联储加息</li><li>6:39 加息路径的反直觉后果</li><li>7:09 AI 数据中心被搁置</li><li>11:10 银行体系外的杠杆</li><li>13:56 AI 会得到救助吗</li><li>17:57 Nvidia 看到了什么</li><li>21:58 GPU 商品化</li><li>24:42 黄金的行情结束了吗</li><li>28:42 实物黄金与金矿股</li><li>29:24 美元、债务与 K 型经济</li><li>33:24 住房裂缝与财富效应</li><li>34:42 板块与银行</li><li>38:43 收益率曲线与银行重置</li><li>41:58 什么能阻止抛售</li><li>45:58 救助手册、庄家与网络风险</li><li>49:59 最后的问题</li><li>50:04 Danny 的 2027 年预测</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/wf76wc-Bs8c/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>InfoScale 的 Joseph D'Angelo ｜ AI 网络安全与韧性峰会</title>
+<link>https://pod-exp.pages.dev/zPvhiyf_uEk/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/zPvhiyf_uEk/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>SiliconANGLE theCUBE</category>
+<category>AI 安全</category>
+<category>企业软件</category>
+<category>人工智能</category>
+<description>本期围绕 AI 时代的网络韧性展开。Joe D'Angelo 认为，企业不能再用传统的 RPO、RTO 或单一基础设施健康度来衡量恢复能力，而要从业务结果、收入、声誉和客户体验倒推关键服务，理解应用、数据和依赖关系共同构成的运营状态。面对 AI 驱动的威胁，组织需要可观测性、自动化和经过验证的恢复点，但自动化不能变成无人监管的“全自动”。他建议 CIO 和 CISO 从业务风险映射做起，让安全策略顺应人性，把韧性变成跨团队运动，并在利用 AI 的同时始终保持治理和人的控制。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/zPvhiyf_uEk/cover.webp" alt="" /></p>
+<p><em>SiliconANGLE theCUBE · 播出 2026-12-11 · 时长 27:51</em></p>
+<p>本期围绕 AI 时代的网络韧性展开。Joe D'Angelo 认为，企业不能再用传统的 RPO、RTO 或单一基础设施健康度来衡量恢复能力，而要从业务结果、收入、声誉和客户体验倒推关键服务，理解应用、数据和依赖关系共同构成的运营状态。面对 AI 驱动的威胁，组织需要可观测性、自动化和经过验证的恢复点，但自动化不能变成无人监管的“全自动”。他建议 CIO 和 CISO 从业务风险映射做起，让安全策略顺应人性，把韧性变成跨团队运动，并在利用 AI 的同时始终保持治理和人的控制。</p>
+<h2>章节</h2><ul><li>0:08 AI 正在改写网络韧性</li><li>4:08 在速度、风险与治理之间求平衡</li><li>8:10 从业务结果倒推关键服务</li><li>12:12 事件之后，怎样判断服务能安全恢复</li><li>16:12 恢复能力必须能测试、能证明</li><li>20:14 自动化，但不能“全自动”</li><li>24:14 给 CIO 和 CISO 的第一步建议</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/zPvhiyf_uEk/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Nvidia 还能跌多少？｜LFTC</title>
+<link>https://pod-exp.pages.dev/-E4y_1FjWHA/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/-E4y_1FjWHA/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Compound</category>
+<category>投资</category>
+<category>半导体</category>
+<category>AI 基础设施</category>
+<description>Michael Batnick 与 Trivariate Research 创始人 Adam Parker、Alger 投资组合经理 Ankur Crawford 回顾 2026 年 AI 交易的剧烈波动：Nvidia 从高点急跌但大盘并未同步崩溃，市场开始从 AI 收入受益者转向 AI 生产力受益者。三人讨论 hyperscaler 资本开支、2028 年需求前置或回落的风险、反 AI 情绪与数据中心建设约束，以及 Mag 7 与其余 493 只股票表现反转。节目还解释为何“变便宜”的股票常常更值得警惕、卖方一致预期为何失真、存储芯片短缺如何把毛利率推到极端水平，以及中国 NAND 竞争者对 SanDisk 的威胁。最后，两人评估 Nvidia 在剔除亚洲风险后的盈利底线，并给出半导体长期跑赢标普 500 的理由。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/-E4y_1FjWHA/cover.webp" alt="" /></p>
+<p><em>The Compound · 播出 2026-12-10 · 时长 26:56</em></p>
+<p>Michael Batnick 与 Trivariate Research 创始人 Adam Parker、Alger 投资组合经理 Ankur Crawford 回顾 2026 年 AI 交易的剧烈波动：Nvidia 从高点急跌但大盘并未同步崩溃，市场开始从 AI 收入受益者转向 AI 生产力受益者。三人讨论 hyperscaler 资本开支、2028 年需求前置或回落的风险、反 AI 情绪与数据中心建设约束，以及 Mag 7 与其余 493 只股票表现反转。节目还解释为何“变便宜”的股票常常更值得警惕、卖方一致预期为何失真、存储芯片短缺如何把毛利率推到极端水平，以及中国 NAND 竞争者对 SanDisk 的威胁。最后，两人评估 Nvidia 在剔除亚洲风险后的盈利底线，并给出半导体长期跑赢标普 500 的理由。</p>
+<h2>章节</h2><ul><li>0:19 广告、开场与 2026 年回望</li><li>4:20 2026 年的 AI 交易与 CEO 傲慢</li><li>8:21 AI 资本开支与反 AI 情绪</li><li>12:22 便宜股票、卖方预期与买方预期</li><li>16:24 存储芯片短缺与中国竞争者</li><li>20:25 市场机会与英伟达听证风波</li><li>24:26 英伟达下行空间与半导体长期前景</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/-E4y_1FjWHA/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>美联储加息，接下来会怎样？</title>
+<link>https://pod-exp.pages.dev/-GcHQe0FUFQ/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/-GcHQe0FUFQ/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>1000x</category>
+<category>宏观经济</category>
+<category>加密与 Web3</category>
+<category>投资</category>
+<category>信用市场</category>
+<description>本期 1000x 围绕美联储加息后的市场脆弱性展开：Avi 仍在场边等待一次全线下跌约 10% 的投降式出清，Jonah 则认为 12 月主要是 CTA 追杀跌破均线的资产，到了 1 月资金别无选择、会重新买入股票。两人详细讨论比特币后量子升级风险、MicroStrategy/Saylor 的偿付压力，以及“比特币版 CDO”的杠杆结构。随后话题转向零利率时代债务到期、私募和房地产等非流动性资产重定价，并用 2008 年衰退研究解释为何股市财富效应比房市本身更重要。后半段围绕 Mamdani 的“向富人征税”论点、纽约税率与人口流出、社会主义和监管边界展开争论，最后落在加密做市商出清、山寨币流动性枯竭，以及为什么部分无收入代币可能成为最好的做空标的。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/-GcHQe0FUFQ/cover.webp" alt="" /></p>
+<p><em>1000x · 播出 2026-12-10 · 时长 53:57</em></p>
+<p>本期 1000x 围绕美联储加息后的市场脆弱性展开：Avi 仍在场边等待一次全线下跌约 10% 的投降式出清，Jonah 则认为 12 月主要是 CTA 追杀跌破均线的资产，到了 1 月资金别无选择、会重新买入股票。两人详细讨论比特币后量子升级风险、MicroStrategy/Saylor 的偿付压力，以及“比特币版 CDO”的杠杆结构。随后话题转向零利率时代债务到期、私募和房地产等非流动性资产重定价，并用 2008 年衰退研究解释为何股市财富效应比房市本身更重要。后半段围绕 Mamdani 的“向富人征税”论点、纽约税率与人口流出、社会主义和监管边界展开争论，最后落在加密做市商出清、山寨币流动性枯竭，以及为什么部分无收入代币可能成为最好的做空标的。</p>
+<h2>章节</h2><ul><li>0:02 开场预告</li><li>1:09 Avi 聊起恐怖片</li><li>3:05 比特币较高点跌了 65%</li><li>5:46 美联储加息，后面还有两次</li><li>8:35 “这就是比特币版 CDO”</li><li>12:37 比特币仓位与股票话题的过渡</li><li>12:47 为什么一月才是买点</li><li>16:48 投降式出清带来的资金回流</li><li>17:02 “特朗普护盘”失灵了</li><li>21:05 耐心就是一切</li><li>21:54 零利率时代的债开始到期</li><li>25:56 私募市场和小企业的痛苦</li><li>27:46 2008 年衰退到底怎么来的</li><li>31:48 佛罗里达卖家愿意七折脱手</li><li>32:52 Mamdani 与离开纽约的税率账</li><li>36:54 多少税率会逼 Avi 离开纽约</li><li>40:55 纽约为什么会走到这一步</li><li>44:57 社会主义、腐败与监管光谱</li><li>48:15 加密做市商正在接连爆掉</li><li>52:16 堕落产业、结尾与免责声明</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/-GcHQe0FUFQ/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>为“2008 年 2.0”做好准备：以下是如何挺过去｜Ted Oakley</title>
+<link>https://pod-exp.pages.dev/-iRzQe0tGdY/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/-iRzQe0tGdY/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>David Lin </category>
+<category>投资</category>
+<category>宏观经济</category>
+<category>信用市场</category>
+<category>人工智能</category>
+<description>Ted Oakley 认为，2027 年将成为市场艰难的一年：实体经济正在放缓，美联储仍在向后看，若继续加息可能直接把经济推入衰退。AI 建设仍处金融投机阶段，巨额资本开支越来越依赖债务，信用市场已经开始反映风险。房地产尤其是多户住宅存在显著压力，股市集中度也使指数投资者误以为分散、实则暴露在少数大科技股上。他主张提高国债与现金等价物比例，尽早持有黄金，等待恐慌性抛售带来真正便宜的资产；年轻人也不必满仓，而年长投资者更应把年龄与风险承受能力放在一起考虑。投资的本质，是用 1 美元买到值 2 美元的东西，并长期跑赢通胀、保住购买力。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/-iRzQe0tGdY/cover.webp" alt="" /></p>
+<p><em>David Lin  · 播出 2026-12-10 · 时长 51:10</em></p>
+<p>Ted Oakley 认为，2027 年将成为市场艰难的一年：实体经济正在放缓，美联储仍在向后看，若继续加息可能直接把经济推入衰退。AI 建设仍处金融投机阶段，巨额资本开支越来越依赖债务，信用市场已经开始反映风险。房地产尤其是多户住宅存在显著压力，股市集中度也使指数投资者误以为分散、实则暴露在少数大科技股上。他主张提高国债与现金等价物比例，尽早持有黄金，等待恐慌性抛售带来真正便宜的资产；年轻人也不必满仓，而年长投资者更应把年龄与风险承受能力放在一起考虑。投资的本质，是用 1 美元买到值 2 美元的东西，并长期跑赢通胀、保住购买力。</p>
+<h2>章节</h2><ul><li>0:00 开场</li><li>1:03 2027 年市场展望与衰退风险</li><li>5:04 收益率曲线与经济放缓</li><li>5:55 通胀与能源价格</li><li>9:28 AI 泡沫与信用风险</li><li>13:32 投机、信用违约互换与 AI 修正</li><li>15:39 经济走弱与防御性板块</li><li>19:46 必需消费品、科技股与防御性</li><li>23:47 科技是必需品，但买点仍重要</li><li>25:11 市场集中度与 2007 年的相似之处</li><li>27:50 黄金、白银与债券市场展望</li><li>31:54 长端利率、通胀与美联储</li><li>34:29 房地产市场与买入时机</li><li>38:25 投资组合配置与投资策略</li><li>42:26 熊市底部、现金与 2008 年的教训</li><li>46:31 投资的本质与退休风险</li><li>50:36 结尾</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/-iRzQe0tGdY/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>AI:AM：让我赚个一百万？前沿模型 ≤10²⁶、Leopold 的“黑洞”与开放式 AI 的崛起</title>
+<link>https://pod-exp.pages.dev/11fgc9bbytM/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/11fgc9bbytM/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Cognitive Revolution "How AI Changes Everything"</category>
+<category>人工智能</category>
+<category>AI 智能体</category>
+<category>AI 安全</category>
+<category>AI 基础设施</category>
+<description>本期《AI:AM》围绕一个核心问题展开：当 AI 进入真实世界，它究竟在优化谁的目标。节目先从 Anthropic 联合创始人关于多数已发布前沿模型训练量低于 10²⁶ FLOP 的披露谈起，讨论出口管制、中国算力与芯片追踪的可执行边界；随后转向生产环境中的智能体错位、个人智能体之间的信息共享，以及 Ken Stanley 对开放式发现、目标优化与人类独特性的辩护。后半部分集中检验 Leopold Aschenbrenner 旗下 Situational Awareness 的“价值黑洞”论：前沿模型公司是否会吸走经济中其他公司的价值，知识产权和利润率是否还能存在。节目最后用 Erik Nordlander 的投资视角和 Andon Labs 的“Make Me a Million”真实创业实验，对照这一宏大叙事与现实能力之间的差距，并回到人类是否会在 AI 扩张中被反向优化或失去权力的问题。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/11fgc9bbytM/cover.webp" alt="" /></p>
+<p><em>Cognitive Revolution "How AI Changes Everything" · 播出 2026-12-10 · 时长 2:11:37</em></p>
+<p>本期《AI:AM》围绕一个核心问题展开：当 AI 进入真实世界，它究竟在优化谁的目标。节目先从 Anthropic 联合创始人关于多数已发布前沿模型训练量低于 10²⁶ FLOP 的披露谈起，讨论出口管制、中国算力与芯片追踪的可执行边界；随后转向生产环境中的智能体错位、个人智能体之间的信息共享，以及 Ken Stanley 对开放式发现、目标优化与人类独特性的辩护。后半部分集中检验 Leopold Aschenbrenner 旗下 Situational Awareness 的“价值黑洞”论：前沿模型公司是否会吸走经济中其他公司的价值，知识产权和利润率是否还能存在。节目最后用 Erik Nordlander 的投资视角和 Andon Labs 的“Make Me a Million”真实创业实验，对照这一宏大叙事与现实能力之间的差距，并回到人类是否会在 AI 扩张中被反向优化或失去权力的问题。</p>
+<h2>章节</h2><ul><li>0:02 本周导读：AI 究竟为谁优化</li><li>4:03 模拟错觉与 10²⁶ 以下的前沿训练</li><li>8:05 900 次训练 run 意味着什么</li><li>12:08 训练数字之外，华盛顿真正担心什么</li><li>16:08 从训练管制转向运行管制</li><li>20:08 赞助口播后：从新疆棉花测试供应链追踪</li><li>24:08 供应链不是单个模型，而是一条 AI 流水线</li><li>28:08 能追踪到什么程度，才算够</li><li>32:09 芯片追踪的极限与个人智能体的错位</li><li>36:10 智能体能不能撒谎，谁又写了它的提示词</li><li>40:11 智能体之间该替主人说多少</li><li>44:12 有趣之路：开放式直觉从哪里来</li><li>48:13 开放式演化与对齐并不只是对立</li><li>52:15 人类是否把方向盘交出去</li><li>56:16 人的独特性，以及 Goodhart 式超级智能</li><li>1:00:18 黑洞论：AI 公司会不会吸走经济价值</li><li>1:04:19 黑洞会吞掉苹果吗</li><li>1:08:19 如果 Anthropic 开始造药</li><li>1:12:21 500 万亿创造，500 万亿毁灭？</li><li>1:16:22 三类任务与知识产权贬值</li><li>1:20:23 如果规则重写，对冲基金还能留住钱吗</li><li>1:24:24 用 Adobe 给黑洞论标价</li><li>1:28:25 Waymark 亲历与 Adobe 一年赌约</li><li>1:32:26 预测市场、S&amp;P 500 与“丛林里的法拉利”</li><li>1:36:29 Erik Nordlander：法拉利在赛道和丛林里不是一回事</li><li>1:40:30 攻击规模化，以及“Make Me a Million”实验</li><li>1:44:31 真实世界创业能力与 p(doom)</li><li>1:48:31 能赚钱以后，智能体怎样绕过人类围墙</li><li>1:52:32 Gemini 的 summarizer、Andon 的商业模式与智能体创业爆炸</li><li>1:56:34 十亿个智能体竞争，谁把钱赚走</li><li>2:00:37 多巴胺通道与数字失权</li><li>2:04:38 全球最大值究竟是谁的最大值</li><li>2:08:40 结尾歌与节目信息</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/11fgc9bbytM/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Live Insights：投资趋势还是一时风潮？评估近期四大市场主题</title>
+<link>https://pod-exp.pages.dev/7pLbzKt8Ks8/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/7pLbzKt8Ks8/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Goldman Sachs</category>
+<category>投资</category>
+<category>宏观经济</category>
+<category>加密与 Web3</category>
+<description>本期 Live Insights 中，Sharmin Mossavar-Rahmani 在其退休前的最后亮相里，与投资策略集团新任联席主管 Farshid Asl 和 Matt Weir 回顾团队如何抵抗四类投资风潮：超配新兴市场而非美国、把大宗商品和黄金当作战略资产、持有比特币，以及近年兴起的全组合方法（TPA）。三人的共同框架是回到证据、数据和基本驱动因素：区分炒作与经济价值，按波动率调整回报，警惕数据偏差和自身行为偏差。他们也强调，抵抗共识并不舒服，因为羊群中犯错反而安全；真正的长期回报来自底层资产创造的价值，而不是一个流行的新名字。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/7pLbzKt8Ks8/cover.webp" alt="" /></p>
+<p><em>Goldman Sachs · 播出 2026-12-10 · 时长 21:11</em></p>
+<p>本期 Live Insights 中，Sharmin Mossavar-Rahmani 在其退休前的最后亮相里，与投资策略集团新任联席主管 Farshid Asl 和 Matt Weir 回顾团队如何抵抗四类投资风潮：超配新兴市场而非美国、把大宗商品和黄金当作战略资产、持有比特币，以及近年兴起的全组合方法（TPA）。三人的共同框架是回到证据、数据和基本驱动因素：区分炒作与经济价值，按波动率调整回报，警惕数据偏差和自身行为偏差。他们也强调，抵抗共识并不舒服，因为羊群中犯错反而安全；真正的长期回报来自底层资产创造的价值，而不是一个流行的新名字。</p>
+<h2>章节</h2><ul><li>0:00 开场：投资行业与时尚潮流</li><li>4:00 新兴市场与美国：结构性优势在哪里</li><li>8:01 大宗商品与黄金：为什么不能只看“抗通胀”</li><li>12:02 黄金、比特币与“可交易”并不等于“可投资”</li><li>16:03 全组合方法：旧酒装新瓶，以及怎样抵抗风潮</li><li>20:04 抵抗共识需要勇气</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/7pLbzKt8Ks8/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>风险投资已经站到创业者的对立面了吗？｜Anil Dash</title>
+<link>https://pod-exp.pages.dev/FQQ7u86uyvg/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/FQQ7u86uyvg/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Newcomer</category>
+<category>创业与经营</category>
+<category>投资</category>
+<category>政治与社会</category>
+<category>科技趋势</category>
+<description>科技创业者与写作者 Anil Dash 解释他所谓“癌症资本”：超大型风投机构靠管理费获利，创始人从被服务的对象变成零头；基金间自我交易、信息权和资本集中进一步压缩创业者的选择权。Eric Newcomer 则不断追问：今天资本更多、热门创始人筹码更大，问题是否真的比过去更严重？两人还讨论加密政治、a16z 与 Sequoia 的争议、创始人融资替代路径、年轻创业者的信息生态，以及纽约为什么可能长出更贴近公众、不那么惹人讨厌的科技公司。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/FQQ7u86uyvg/cover.webp" alt="" /></p>
+<p><em>Newcomer · 播出 2026-12-10 · 时长 1:05:56</em></p>
+<p>科技创业者与写作者 Anil Dash 解释他所谓“癌症资本”：超大型风投机构靠管理费获利，创始人从被服务的对象变成零头；基金间自我交易、信息权和资本集中进一步压缩创业者的选择权。Eric Newcomer 则不断追问：今天资本更多、热门创始人筹码更大，问题是否真的比过去更严重？两人还讨论加密政治、a16z 与 Sequoia 的争议、创始人融资替代路径、年轻创业者的信息生态，以及纽约为什么可能长出更贴近公众、不那么惹人讨厌的科技公司。</p>
+<h2>章节</h2><ul><li>0:02 Anil Dash 的科技生涯</li><li>4:04 纽约科技圈的几次浪潮</li><li>7:17 风投的基本交易为什么变了</li><li>11:18 创始人从痴迷者变成乞求者</li><li>12:52 Andreessen Horowitz、Databricks 与自我交易</li><li>16:55 信息权与市场权力</li><li>18:15 创始人今天真的更有筹码吗</li><li>22:16 热门创始人的“无限筹码”</li><li>22:55 重新思考风投融资</li><li>26:55 信息不对称怎样塑造创始人</li><li>30:55 消失的科技公司“中产阶级”</li><li>34:55 那些人还在，只是不敢说了</li><li>35:49 加密、AI 与硅谷权力</li><li>39:51 从融资神话到 Daniel Penny 事件</li><li>43:52 为什么没人敢公开说“不酷”</li><li>47:21 Sequoia 与科技圈的政治分裂</li><li>51:22 年轻人从没见过开放互联网</li><li>53:04 纽约与硅谷的城市气质</li><li>57:04 社区感为什么会改变产品</li><li>1:01:04 建一家“人们不讨厌”的大公司</li><li>1:05:07 让公司长成它该有的大小</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/FQQ7u86uyvg/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Harvey 首席执行官 Winston Weinberg 谈法律与专业服务的未来</title>
+<link>https://pod-exp.pages.dev/K-AxRf3HSIc/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/K-AxRf3HSIc/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Goldman Sachs</category>
+<category>人工智能</category>
+<category>企业软件</category>
+<category>创业与经营</category>
+<category>职业发展</category>
+<description>本期 Talks at GS 中，Harvey 联合创始人兼 CEO Winston Weinberg 与 Goldman Sachs 的 Susie Scher 讨论 AI 如何重塑法律与高端专业服务。Winston 解释了 Harvey 用 GM 制组织同时推进多条产品线的方法，也说明“西装工作”为何具备文档密集、高判断成本和有人最终负责三个特征。他披露了使用量、token 消耗、文档生成与存储、GRR 和毛利率等经营数据，并进一步讨论护城河阶梯、固定费用与按用量计费、国际化扩张、CEO 时间分配，以及 AI 时代年轻专业人士如何重新设计通往合伙人的训练路径。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/K-AxRf3HSIc/cover.webp" alt="" /></p>
+<p><em>Goldman Sachs · 播出 2026-12-10 · 时长 25:51</em></p>
+<p>本期 Talks at GS 中，Harvey 联合创始人兼 CEO Winston Weinberg 与 Goldman Sachs 的 Susie Scher 讨论 AI 如何重塑法律与高端专业服务。Winston 解释了 Harvey 用 GM 制组织同时推进多条产品线的方法，也说明“西装工作”为何具备文档密集、高判断成本和有人最终负责三个特征。他披露了使用量、token 消耗、文档生成与存储、GRR 和毛利率等经营数据，并进一步讨论护城河阶梯、固定费用与按用量计费、国际化扩张、CEO 时间分配，以及 AI 时代年轻专业人士如何重新设计通往合伙人的训练路径。</p>
+<h2>章节</h2><ul><li>0:00 产品创新、组织结构与人才标准</li><li>4:02 “西装工作”的市场与采用曲线</li><li>8:09 竞争护城河与系统记录</li><li>12:10 留存、收入选择与定价模式</li><li>16:11 AI 采用、token 经济与毛利取舍</li><li>20:14 国际化、品牌合作与 CEO 的时间分配</li><li>24:18 下一代专业人士的“合伙人之路”</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/K-AxRf3HSIc/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Instinct 的 Noah Shinn 谈推出应用及与 Google 合作</title>
+<link>https://pod-exp.pages.dev/MfE0eOAo1CI/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/MfE0eOAo1CI/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Sources Podcast</category>
+<category>AI 智能体</category>
+<category>人工智能</category>
+<category>产品</category>
+<category>创业与经营</category>
+<description>Instinct CEO Noah Shinn 介绍了这家邀请制个人 AI 助理公司如何在数月内增长到数百万活跃用户，并解释了移动应用、Google RCS、Telegram 与 Signal 分发的意义。他认为个人助理会成为用户进入互联网的新前门：原生消息仍是主要交互界面，应用则承担生成式 UI、文件和重度用户管理。Shinn 强调 Instinct 与用户 100% 对齐，不靠广告或出售排名，而是希望通过代表用户意图的交易、旅行等高抽成场景和支付分成覆盖成本；随着自研模型和基础设施效率提升，服务成本每三个月下降约十倍。节目还讨论了数据控制权、主动介入的分寸感、灰色地带治理、赢家通吃、品牌合作，以及当智能体替人们完成大量互联网操作后，屏幕时间和网络生活会怎样改变。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/MfE0eOAo1CI/cover.webp" alt="" /></p>
+<p><em>Sources Podcast · 播出 2026-12-10 · 时长 1:02:51</em></p>
+<p>Instinct CEO Noah Shinn 介绍了这家邀请制个人 AI 助理公司如何在数月内增长到数百万活跃用户，并解释了移动应用、Google RCS、Telegram 与 Signal 分发的意义。他认为个人助理会成为用户进入互联网的新前门：原生消息仍是主要交互界面，应用则承担生成式 UI、文件和重度用户管理。Shinn 强调 Instinct 与用户 100% 对齐，不靠广告或出售排名，而是希望通过代表用户意图的交易、旅行等高抽成场景和支付分成覆盖成本；随着自研模型和基础设施效率提升，服务成本每三个月下降约十倍。节目还讨论了数据控制权、主动介入的分寸感、灰色地带治理、赢家通吃、品牌合作，以及当智能体替人们完成大量互联网操作后，屏幕时间和网络生活会怎样改变。</p>
+<h2>章节</h2><ul><li>0:02 打造 Instinct</li><li>4:04 打造 Instinct（续）</li><li>7:15 增长到数百万用户</li><li>11:17 增长到数百万用户（续）</li><li>11:55 Instinct 的移动应用发布</li><li>15:55 Instinct 的移动应用发布（续）</li><li>19:56 Instinct 的移动应用发布（续）</li><li>20:04 与 Google 合作并扩大分发</li><li>24:04 与 Google 合作并扩大分发（续）</li><li>24:25 与最大的 AI 公司竞争</li><li>28:26 与最大的 AI 公司竞争（续）</li><li>29:36 AI 智能体将如何改变商业</li><li>33:36 AI 智能体将如何改变商业（续）</li><li>35:04 Instinct 的商业模式</li><li>38:26 用户信任与数据隐私</li><li>41:49 AI 助理市场会赢家通吃吗？</li><li>44:40 AI 的分寸感与对齐</li><li>48:40 AI 的分寸感与对齐（续）</li><li>52:11 打造 Instinct 自己的 AI 模型</li><li>54:36 品牌合作与算力成本</li><li>58:36 品牌合作与算力成本（续）</li><li>59:07 互联网的未来</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/MfE0eOAo1CI/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>把预报转化为行动：用于灾害准备的 SI</title>
+<link>https://pod-exp.pages.dev/aR-FiR0kMeQ/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/aR-FiR0kMeQ/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>NVIDIA</category>
+<category>人工智能</category>
+<category>AI 基础设施</category>
+<category>产业科技</category>
+<description>本期 NVIDIA GTC 华盛顿特区讨论聚焦天气预报、地理空间 AI 与灾害响应之间的“最后一公里”。NVIDIA 气候模拟研究总监 Michael Pritchard 与 Esri 应急管理解决方案总监 Carrie Speranza、Aspen Institute 高级顾问 Jeremy Greenberg 讨论了卫星和航拍影像怎样把损毁评估从多年压缩到数十小时，为什么应急管理者需要在“蓝天日子”持续获取影像，以及 AI 预报怎样从“会发生什么”进一步走向“所以现在怎么办”。两位一线专家反复强调，技术必须嵌入训练、演练、信任建立和人际沟通；应急管理做的是人的工作，即使答案看似 100% 正确，决策者仍然要信任但核实。对话最后还谈到数字孪生、关键基础设施依赖、Surfside 搜救、飓风 Ida 与 Michael，以及智能体式编程可能如何降低技术采用门槛。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/aR-FiR0kMeQ/cover.webp" alt="" /></p>
+<p><em>NVIDIA · 播出 2026-12-10 · 时长 41:08</em></p>
+<p>本期 NVIDIA GTC 华盛顿特区讨论聚焦天气预报、地理空间 AI 与灾害响应之间的“最后一公里”。NVIDIA 气候模拟研究总监 Michael Pritchard 与 Esri 应急管理解决方案总监 Carrie Speranza、Aspen Institute 高级顾问 Jeremy Greenberg 讨论了卫星和航拍影像怎样把损毁评估从多年压缩到数十小时，为什么应急管理者需要在“蓝天日子”持续获取影像，以及 AI 预报怎样从“会发生什么”进一步走向“所以现在怎么办”。两位一线专家反复强调，技术必须嵌入训练、演练、信任建立和人际沟通；应急管理做的是人的工作，即使答案看似 100% 正确，决策者仍然要信任但核实。对话最后还谈到数字孪生、关键基础设施依赖、Surfside 搜救、飓风 Ida 与 Michael，以及智能体式编程可能如何降低技术采用门槛。</p>
+<h2>章节</h2><ul><li>0:23 开场与嘉宾介绍</li><li>4:25 从影像到损毁评估</li><li>8:25 蓝天日子里的风险地图</li><li>12:26 看见、搜索与综合</li><li>16:26 从预报到“现在怎么办”</li><li>20:29 让响应者敢于信任</li><li>24:31 人在回路，与一次华盛顿内涝</li><li>28:31 飓风 Ida、医院撤离与数字孪生</li><li>32:33 强对流天气与 Surfside 的技术决策</li><li>36:34 飓风 Michael 与技术采用鸿沟</li><li>40:34 能力复兴与致谢</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/aR-FiR0kMeQ/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>每个人都在错误地使用 AI｜Mark Pincus——Zynga 创始人（以 127 亿美元出售给 Take-Two）</title>
+<link>https://pod-exp.pages.dev/yOqahMDwhuI/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/yOqahMDwhuI/</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+<category>Scott D. Clary - Success Story Podcast</category>
+<category>人工智能</category>
+<category>创业与经营</category>
+<category>产品</category>
+<description>Zynga 创始人 Mark Pincus 讨论为什么在 AI 时代，创业判断反而更重要。他认为最早的产品信号来自创始人自己是否上瘾；B+ 点子既可能是 A 的敌人，也常常是通往 A 的路径，但必须诚实识别并敢于止损。面对供给受限、分发尚未定型的消费级 AI，他主张用 Proven Better New 框架：复制已验证部分，寻找普遍认可的“更好”，再把精力集中在真正创新的区间。消费级产品不应赌用户行为改变，而应嵌入既有习惯。他还畅想一对一“CEO 机器人”、AI 旅行代理和动态定价，并批评企业把 AI 客服当作降本工具，而不是用它拉近客户、发现问题并创造收入。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/yOqahMDwhuI/cover.webp" alt="" /></p>
+<p><em>Scott D. Clary - Success Story Podcast · 播出 2026-12-10 · 时长 1:02:55</em></p>
+<p>Zynga 创始人 Mark Pincus 讨论为什么在 AI 时代，创业判断反而更重要。他认为最早的产品信号来自创始人自己是否上瘾；B+ 点子既可能是 A 的敌人，也常常是通往 A 的路径，但必须诚实识别并敢于止损。面对供给受限、分发尚未定型的消费级 AI，他主张用 Proven Better New 框架：复制已验证部分，寻找普遍认可的“更好”，再把精力集中在真正创新的区间。消费级产品不应赌用户行为改变，而应嵌入既有习惯。他还畅想一对一“CEO 机器人”、AI 旅行代理和动态定价，并批评企业把 AI 客服当作降本工具，而不是用它拉近客户、发现问题并创造收入。</p>
+<h2>章节</h2><ul><li>0:01 开场</li><li>1:52 当创业像玩一样</li><li>4:09 做自己的第一个客户</li><li>6:06 为什么他砍掉了一个 B+ 点子</li><li>10:07 从 B+ 到真正的 A</li><li>11:52 为什么消费级 AI 仍然空间巨大</li><li>14:40 如何发现 AI 机会</li><li>18:40 供给受限里的 AI 机会</li><li>22:34 从 B+ 到 A 的路径</li><li>25:46 赞助时段</li><li>28:55 “已验证、更好、创新”框架</li><li>32:55 游戏、交易与快速跟随</li><li>35:02 什么时候采用“已验证、更少、创新”</li><li>38:14 如何在 AI 的狂野西部里创业</li><li>41:03 围绕现有习惯构建 AI</li><li>45:04 旅行代理只是一个例子</li><li>45:29 赞助时段</li><li>48:45 他最想先修的产品</li><li>52:47 每个产品都该有“CEO 机器人”</li><li>53:49 AI 应该怎样改造客服</li><li>57:52 用 AI 拉近而不是推远客户</li><li>1:01:52 顶级客户需要被“用爱包围”</li><li>1:02:17 他给 20 岁的自己的建议</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/yOqahMDwhuI/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
 <item>
 <title>加密货币的后量子紧急行动｜Base 的 Jesse Pollak</title>
 <link>https://pod-exp.pages.dev/2Fr_M2cekq4/</link>

@@ -1,5 +1,89 @@
 [
  {
+  "slug": "gaonengliang-2026-12-12-vol-247",
+  "title": "Vol.247 宏观漫谈115｜从中央政治局会议，看2027年中国经济政策信号（12.9录制）",
+  "title_alt": "Vol. 247 Macro Conversation 115 | Reading China’s 2027 Economic Policy Signals from the Politburo Meeting (Recorded Dec. 9)",
+  "show_id": "gaonengliang",
+  "show": "高能量",
+  "lang": "ZH",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T10:41:16+00:00",
+  "duration_min": 61,
+  "url": "https://bidclub.ai/e/gaonengliang-2026-12-12-vol-247"
+ },
+ {
+  "slug": "20vc-100m-arr-under-12-months-inside-factory-s-e",
+  "title": "20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook | How to Close Bigger Deals & Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory",
+  "title_alt": "20VC：不到12个月实现1亿美元ARR：深入拆解Factory的企业销售打法｜如何拿下更大订单、招募顶尖销售，以及销售代表不敢问却至关重要的问题——Factory CRO Marcello Gallo",
+  "show_id": "20vc",
+  "show": "20VC",
+  "lang": "EN",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T07:07:00+00:00",
+  "duration_min": 62,
+  "url": "https://bidclub.ai/e/20vc-100m-arr-under-12-months-inside-factory-s-e"
+ },
+ {
+  "slug": "anthropic-captures-washington-regulatory-panic-o",
+  "title": "Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk",
+  "title_alt": "Anthropic拿下华盛顿、监管恐慌、开源遭瞄准、美联储加息与衰退风险",
+  "show_id": "allin",
+  "show": "All-In",
+  "lang": "EN",
+  "date": "2026-12-12",
+  "published_at": "2026-12-12T01:49:00+00:00",
+  "duration_min": 84,
+  "url": "https://bidclub.ai/e/anthropic-captures-washington-regulatory-panic-o"
+ },
+ {
+  "slug": "year-dario-amodei-time-s-person-year-race-superi",
+  "title": "Dario Is Person of the Year, Claude Spots Dwarf Planet in 5 Hours, 30M Queries per Shower | EP #321",
+  "title_alt": "Dario 获年度人物，Claude 5 小时发现矮行星候选，洗澡一次可问 3000 万次｜EP #321",
+  "show_id": "moonshots",
+  "show": "Moonshots",
+  "lang": "EN",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T21:00:00+00:00",
+  "duration_min": 52,
+  "url": "https://bidclub.ai/e/year-dario-amodei-time-s-person-year-race-superi"
+ },
+ {
+  "slug": "episode-206-november-11-2026",
+  "title": "Episode 206 - November 11, 2026",
+  "title_alt": "第206期｜2026年11月11日",
+  "show_id": "biotechhangout",
+  "show": "Biotech Hangout",
+  "lang": "EN",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T19:02:59+00:00",
+  "duration_min": 60,
+  "url": "https://bidclub.ai/e/episode-206-november-11-2026"
+ },
+ {
+  "slug": "ai-is-fast-try-slow-adopt-here-s-why",
+  "title": "The Two Things That Changed in AI This Year",
+  "title_alt": "今年 AI 领域发生变化的两件事",
+  "show_id": "a16z",
+  "show": "The a16z Show",
+  "lang": "EN",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T15:30:33+00:00",
+  "duration_min": 56,
+  "url": "https://bidclub.ai/e/ai-is-fast-try-slow-adopt-here-s-why"
+ },
+ {
+  "slug": "it-s-much-worse-than-you-think",
+  "title": "It's Much Worse Than You Think",
+  "title_alt": "事情比你想的糟得多",
+  "show_id": "marketbubble",
+  "show": "Market Bubble",
+  "lang": "EN",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T15:30:21+00:00",
+  "duration_min": 83,
+  "url": "https://bidclub.ai/e/it-s-much-worse-than-you-think"
+ },
+ {
   "slug": "chips-at-center-everything",
   "title": "The Chips at the Center of Everything",
   "title_alt": "万物核心的芯片",
@@ -10,6 +94,18 @@
   "published_at": "2026-12-11T11:00:00+00:00",
   "duration_min": 52,
   "url": "https://bidclub.ai/e/chips-at-center-everything"
+ },
+ {
+  "slug": "what-apple-s-getting-wrong-ios-scorched-9299ace0",
+  "title": "What Apple’s Getting Wrong With iOS, The Scorched Earth Era of Chip Controls, Q&A on Amazon, AI Tutoring, Normie Clarity",
+  "title_alt": "Apple 在 iOS 上犯了什么错、芯片管制的焦土时代、亚马逊问答、AI 辅导与普通人的清晰认知",
+  "show_id": "sharptech",
+  "show": "Sharp Tech",
+  "lang": "EN",
+  "date": "2026-12-11",
+  "published_at": "2026-12-11T10:00:47+00:00",
+  "duration_min": 102,
+  "url": "https://bidclub.ai/e/what-apple-s-getting-wrong-ios-scorched-9299ace0"
  },
  {
   "slug": "what-apple-s-getting-wrong-ios-scorched-earth-er",
