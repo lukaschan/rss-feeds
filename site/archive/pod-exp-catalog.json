@@ -1,5 +1,242 @@
 [
  {
+  "id": "6wnC6cTiHW0",
+  "title": "Anthropic 攻占华盛顿、监管恐慌、开源遭针对、联储加息与衰退风险",
+  "channel": "All-In Podcast",
+  "guests": "",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 5068,
+  "topics": [
+   "人工智能",
+   "AI 安全",
+   "开源软件",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/6wnC6cTiHW0/"
+ },
+ {
+  "id": "K-7ml6dpVJo",
+  "title": "Devin 如何在两年内做到 13 亿美元收入：Cognition CEO Scott Wu 谈智能体式 AI",
+  "channel": "No Priors: AI, Machine Learning, Tech, & Startups",
+  "guests": "Scott Wu",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 2912,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "AI 安全",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/K-7ml6dpVJo/"
+ },
+ {
+  "id": "UkoMPlKMUqA",
+  "title": "埃隆 VS Neoclouds、Karp 对 Dario 的态度反转、做空 Cloudflare、Midjourney 回来了｜12 月 11 日",
+  "channel": "threadguy",
+  "guests": "",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 2761,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "金融基础设施",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/UkoMPlKMUqA/"
+ },
+ {
+  "id": "YpNnUfXKhHI",
+  "title": "Factory CRO：如何在几个月内完成 1000 万美元以上的交易，以及为什么 AI 销售薪酬高得离谱",
+  "channel": "20VC with Harry Stebbings",
+  "guests": "Marcello Gallo",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 3942,
+  "topics": [
+   "企业软件",
+   "创业与经营",
+   "AI 编程",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/YpNnUfXKhHI/"
+ },
+ {
+  "id": "cgodUSz-Bm8",
+  "title": "AI 建设潮遇到麻烦了吗？Sam Altman 的未来，Dario 火力全开",
+  "channel": "Alex Kantrowitz",
+  "guests": "Ranjan Roy",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 3161,
+  "topics": [
+   "AI 基础设施",
+   "AI 安全",
+   "半导体",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/cgodUSz-Bm8/"
+ },
+ {
+  "id": "iaSptOuzp5Y",
+  "title": "为什么比特币会因 AI 爆发而涨得更高",
+  "channel": "Anthony Pompliano",
+  "guests": "Jordi Visser",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 4101,
+  "topics": [
+   "AI 智能体",
+   "AI 安全",
+   "加密与 Web3",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/iaSptOuzp5Y/"
+ },
+ {
+  "id": "p82X_fJmH3M",
+  "title": "直播：加密市场陷入动荡！量子恐慌消退……底部已经到了吗？！Sam Kazemian 与 Don Wilson",
+  "channel": "The Rollup",
+  "guests": "Sam Kazemian、Don Wilson",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 6079,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "宏观经济",
+   "信用市场"
+  ],
+  "url": "https://pod-exp.pages.dev/p82X_fJmH3M/"
+ },
+ {
+  "id": "wijmo3qwCvY",
+  "title": "Illia Polosukhin：NEAR 已做好量子准备，并能随威胁演进而适配（Design Edge）",
+  "channel": "The Rollup",
+  "guests": "Illia Polosukhin",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 2420,
+  "topics": [
+   "加密与 Web3",
+   "人工智能",
+   "数学与科学",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/wijmo3qwCvY/"
+ },
+ {
+  "id": "ydDjxlpoPuM",
+  "title": "美联储正在加息，博通财报大爆发，没有 SPCX TSLA 合并，Jensen 作证｜Basis Points",
+  "channel": "Basis Points ",
+  "guests": "",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 2634,
+  "topics": [
+   "投资",
+   "AI 基础设施",
+   "半导体",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/ydDjxlpoPuM/"
+ },
+ {
+  "id": "-ZQHi-OiED0",
+  "title": "忘掉 AGI 吧，你身边全是低垂的果实｜Lucas Meijer",
+  "channel": "AI Engineer",
+  "guests": "Lucas Meijer",
+  "published": "2026-12-11",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 3152,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "人工智能",
+   "产品"
+  ],
+  "url": "https://pod-exp.pages.dev/-ZQHi-OiED0/"
+ },
+ {
+  "id": "UbFxwXOqi9Y",
+  "title": "为 SI 工厂供能：释放电网容量、创新与能源独立",
+  "channel": "NVIDIA",
+  "guests": "Vladimir Troy、Warren Barkley",
+  "published": "2026-12-11",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 2383,
+  "topics": [
+   "AI 基础设施",
+   "能源与电网",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/UbFxwXOqi9Y/"
+ },
+ {
+  "id": "X3plW4cXsXk",
+  "title": "336 ｜ Breaking Analysis ｜ 从 MIPs 到量子比特：量子计算能成为 IBM 的 300 亿美元业务吗？",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Prith Banerjee",
+  "published": "2026-12-11",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 2071,
+  "topics": [
+   "科技趋势",
+   "商业分析",
+   "产业科技",
+   "数学与科学"
+  ],
+  "url": "https://pod-exp.pages.dev/X3plW4cXsXk/"
+ },
+ {
+  "id": "bSk6jkbLUzU",
+  "title": "一桩涉嫌走私 25 亿美元英伟达芯片的团伙内幕｜WSJ 科技新闻简报",
+  "channel": "WSJ Podcasts",
+  "guests": "Anissa Gardizy、Nicole Nguyen",
+  "published": "2026-12-11",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 1478,
+  "topics": [
+   "半导体",
+   "AI 基础设施",
+   "地缘政治",
+   "产品"
+  ],
+  "url": "https://pod-exp.pages.dev/bSk6jkbLUzU/"
+ },
+ {
+  "id": "iA5gw87h7Dg",
+  "title": "前 SEC 主席警告 AI 泡沫：Gary Gensler 做客 Masters in Business｜Masters in Business",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Gary Gensler",
+  "published": "2026-12-11",
+  "addedAt": "2026-12-13",
+  "updatedAt": "2026-12-13",
+  "duration": 3252,
+  "topics": [
+   "人工智能",
+   "信用市场",
+   "金融基础设施",
+   "加密与 Web3"
+  ],
+  "url": "https://pod-exp.pages.dev/iA5gw87h7Dg/"
+ },
+ {
   "id": "2JLUd6GUXyc",
   "title": "Mamdani 市长在“向富人征税”计划中点名 Elon Musk 与 Jeff Bezos",
   "channel": "Pivot with Kara Swisher and Scott Galloway",
