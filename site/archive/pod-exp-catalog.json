@@ -1,5 +1,206 @@
 [
  {
+  "id": "0agww3n9EsE",
+  "title": "Anthropic 正在接管华盛顿（这对市场意味着什么）",
+  "channel": "threadguy",
+  "guests": "GoodAlexander",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 3331,
+  "topics": [
+   "人工智能",
+   "AI 安全",
+   "AI 基础设施",
+   "加密与 Web3"
+  ],
+  "url": "https://pod-exp.pages.dev/0agww3n9EsE/"
+ },
+ {
+  "id": "2WFjJLka6QQ",
+  "title": "Don Wilson：到 2030 年，数万亿美元的代币化资产即将到来（Trillion Thesis）",
+  "channel": "The Rollup",
+  "guests": "Don Wilson",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 2229,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "交易",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/2WFjJLka6QQ/"
+ },
+ {
+  "id": "8qaJcrhTraA",
+  "title": "保留 Harness，掌控自己的推理——Francisco Javier Arceo，Baseten",
+  "channel": "AI Engineer",
+  "guests": "Francisco Javier Arceo",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 2383,
+  "topics": [
+   "AI 基础设施",
+   "AI 智能体",
+   "AI 编程",
+   "开源软件"
+  ],
+  "url": "https://pod-exp.pages.dev/8qaJcrhTraA/"
+ },
+ {
+  "id": "A08lp20THL0",
+  "title": "紧急上传：政府正在故意让股市崩盘！｜Andrei Jikh",
+  "channel": "The Iced Coffee Hour",
+  "guests": "Andrei Jikh",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 7494,
+  "topics": [
+   "加密与 Web3",
+   "宏观经济",
+   "投资",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/A08lp20THL0/"
+ },
+ {
+  "id": "AabK-NTWK5s",
+  "title": "AI 乐观主义的理由｜DHH 与 Tobi Lütke",
+  "channel": "David Senra",
+  "guests": "DHH、Tobi Lütke",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 5375,
+  "topics": [
+   "人工智能",
+   "AI 编程",
+   "创业与经营",
+   "开源软件"
+  ],
+  "url": "https://pod-exp.pages.dev/AabK-NTWK5s/"
+ },
+ {
+  "id": "ZECclJiSLgI",
+  "title": "沃伦·巴菲特、迈克尔·莫里茨等人带来的无价启示｜威廉·格林",
+  "channel": "The Investor’s Podcast",
+  "guests": "克里斯·戴维斯、迈克尔·莫里茨、罗布·维纳尔、维克托·哈加尼、艾米莉·黑斯利",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 7467,
+  "topics": [
+   "投资",
+   "领导力",
+   "人生方法",
+   "心理与关系"
+  ],
+  "url": "https://pod-exp.pages.dev/ZECclJiSLgI/"
+ },
+ {
+  "id": "asPA1ke_c8c",
+  "title": "为什么 AI 让我们把蠢事做得更快｜Jeff Patton",
+  "channel": "Lenny's Podcast",
+  "guests": "Jeff Patton",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 4648,
+  "topics": [
+   "产品",
+   "人工智能",
+   "AI 智能体"
+  ],
+  "url": "https://pod-exp.pages.dev/asPA1ke_c8c/"
+ },
+ {
+  "id": "c6005rsvdAg",
+  "title": "⚡ 硅谷正在钻奖励机制的空子 —— Jessy Huang",
+  "channel": "Latent Space",
+  "guests": "Jessy Huang",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 1974,
+  "topics": [
+   "创业与经营",
+   "投资",
+   "职业发展",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/c6005rsvdAg/"
+ },
+ {
+  "id": "r4z8YgEbnFI",
+  "title": "他靠打扑克赚了数百万美元，如今是顶级加密交易员",
+  "channel": "threadguy",
+  "guests": "Evans",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 4863,
+  "topics": [
+   "交易",
+   "加密与 Web3",
+   "宏观经济",
+   "Degen"
+  ],
+  "url": "https://pod-exp.pages.dev/r4z8YgEbnFI/"
+ },
+ {
+  "id": "F5y_UnQxHaM",
+  "title": "Brian Shannon 简单到离谱的 Anchored VWAP 交易结构",
+  "channel": "TraderLion",
+  "guests": "Brian Shannon",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 3794,
+  "topics": [
+   "交易",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/F5y_UnQxHaM/"
+ },
+ {
+  "id": "UexsaUJzmjg",
+  "title": "用智能体蜂群运营一家公司需要什么｜Karan Vaidya，Composio",
+  "channel": "AI Engineer",
+  "guests": "Karan Vaidya",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 1331,
+  "topics": [
+   "AI 智能体",
+   "AI 安全",
+   "AI 基础设施",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/UexsaUJzmjg/"
+ },
+ {
+  "id": "dC0M1aeEjgI",
+  "title": "拆解 Rewired Mind 一 投研秘籍大公开 / INDIGO 周末氛围直播",
+  "channel": "INDIGO 数字镜像",
+  "guests": "",
+  "published": "2026-12-12",
+  "addedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "duration": 6450,
+  "topics": [
+   "AI 智能体",
+   "人工智能",
+   "投资",
+   "创作者经济"
+  ],
+  "url": "https://pod-exp.pages.dev/dC0M1aeEjgI/"
+ },
+ {
   "id": "6wnC6cTiHW0",
   "title": "Anthropic 攻占华盛顿、监管恐慌、开源遭针对、联储加息与衰退风险",
   "channel": "All-In Podcast",

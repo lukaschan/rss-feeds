@@ -5,9 +5,210 @@
 <link>https://pod-exp.pages.dev/</link>
 <description>Field Notes 每日新增文章（自建 RSS）：存档冻结后新发表的篇目，只放摘要 + 原文链接（全文太长，不进 feed）；冻结前的全部篇目见 pod-exp.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 13 Dec 2026 09:41:44 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 10:00:34 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://rss-feeds-8x2.pages.dev/pod-exp-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Anthropic 正在接管华盛顿（这对市场意味着什么）</title>
+<link>https://pod-exp.pages.dev/0agww3n9EsE/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/0agww3n9EsE/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>threadguy</category>
+<category>人工智能</category>
+<category>AI 安全</category>
+<category>AI 基础设施</category>
+<category>加密与 Web3</category>
+<description>本期围绕 AI 实验室如何把“密码学被攻破”的叙事转化为监管俘获展开。GoodAlexander 认为，Anthropic 正借助密码学、网络安全和反华叙事推动前沿模型封闭化；Matthew Prince 关于 RSA 的推文、Jensen Huang 的听证会、DeepSeek 与开源模型的崛起，都在同一套政治和市场框架中发挥作用。两人还讨论了 AI 资本开支压力、定制芯片、中美架构分叉、比特币与 Solana 的相对交易、开源模型“消融对齐”带来的网络攻击风险，以及前沿智能被少数公司控制后的治理危机。GoodAlexander 的最后判断是：真正的抵抗不会主要来自外部，而会来自实验室和政府系统内部不愿让少数人借 AI 统治他人的技术人员。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/0agww3n9EsE/cover.webp" alt="" /></p>
+<p><em>threadguy · 播出 2026-12-13 · 时长 55:31</em></p>
+<p>本期围绕 AI 实验室如何把“密码学被攻破”的叙事转化为监管俘获展开。GoodAlexander 认为，Anthropic 正借助密码学、网络安全和反华叙事推动前沿模型封闭化；Matthew Prince 关于 RSA 的推文、Jensen Huang 的听证会、DeepSeek 与开源模型的崛起，都在同一套政治和市场框架中发挥作用。两人还讨论了 AI 资本开支压力、定制芯片、中美架构分叉、比特币与 Solana 的相对交易、开源模型“消融对齐”带来的网络攻击风险，以及前沿智能被少数公司控制后的治理危机。GoodAlexander 的最后判断是：真正的抵抗不会主要来自外部，而会来自实验室和政府系统内部不愿让少数人借 AI 统治他人的技术人员。</p>
+<h2>章节</h2><ul><li>0:01 开场</li><li>0:19 他不再说话的那一年</li><li>4:20 换个说法</li><li>4:22 密码学才是那面“旗”</li><li>8:24 真旗还是假旗</li><li>8:52 Matthew Prince 为什么动不得</li><li>12:53 瑞典为什么敢放开</li><li>14:17 Anthropic 的宣传机器</li><li>16:37 Jensen 怎么搞砸了</li><li>20:39 定制芯片与失控的前沿</li><li>24:07 Anthropic 的起源与后人类主义</li><li>28:08 肉身代理人</li><li>29:42 你会遵守 Claude 宪法</li><li>32:58 比特币是最慢的那匹马</li><li>36:59 量子“疫苗”</li><li>40:59 山寨币与比特币的多头环境</li><li>42:39 AI 实验室为什么转向黑客叙事</li><li>46:41 消费级硬件上的开源模型</li><li>47:45 Anthropic 会杀死 DeepSeek</li><li>51:47 从系统内部夺回来</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/0agww3n9EsE/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Don Wilson：到 2030 年，数万亿美元的代币化资产即将到来（Trillion Thesis）</title>
+<link>https://pod-exp.pages.dev/2WFjJLka6QQ/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/2WFjJLka6QQ/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Rollup</category>
+<category>加密与 Web3</category>
+<category>金融基础设施</category>
+<category>交易</category>
+<category>宏观经济</category>
+<description>Don Wilson 从 DRW 的交易池背景出发，解释为什么区块链最大的价值未必是链上撮合，而是抵押品转移和结算效率。他认为，Canton Network 的隐私、抗 MEV、可扩展性和后量子路线，正是传统金融机构上链所需要的条件；Hyperliquid 等高速增长的交易所进入受监管市场后，则必须重新面对 AML/KYC、透明仓位和在位机构反击。节目还讨论 AI 智能体支付、密码学敏捷性、数据中心投资回报、信用利差、美联储政策，以及比特币相对黄金的价值储藏属性。Wilson 最终认为，到 2030 年出现 3 到 10 万亿美元代币化资产并不离谱，但这并不意味着所有资产都会在链上交易。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/2WFjJLka6QQ/cover.webp" alt="" /></p>
+<p><em>The Rollup · 播出 2026-12-13 · 时长 37:09</em></p>
+<p>Don Wilson 从 DRW 的交易池背景出发，解释为什么区块链最大的价值未必是链上撮合，而是抵押品转移和结算效率。他认为，Canton Network 的隐私、抗 MEV、可扩展性和后量子路线，正是传统金融机构上链所需要的条件；Hyperliquid 等高速增长的交易所进入受监管市场后，则必须重新面对 AML/KYC、透明仓位和在位机构反击。节目还讨论 AI 智能体支付、密码学敏捷性、数据中心投资回报、信用利差、美联储政策，以及比特币相对黄金的价值储藏属性。Wilson 最终认为，到 2030 年出现 3 到 10 万亿美元代币化资产并不离谱，但这并不意味着所有资产都会在链上交易。</p>
+<h2>章节</h2><ul><li>0:04 开场</li><li>2:14 从交易池到数字资产</li><li>4:25 DRW 早期为何看好比特币</li><li>6:52 链上交易与链上结算</li><li>9:48 为什么资产没有全部搬去以太坊</li><li>12:00 透明度和 MEV 作为市场风险</li><li>14:17 Hyperliquid 的创纪录增长</li><li>16:25 灵活交易所与数字原生清算所</li><li>18:34 受监管市场改变权衡</li><li>21:02 网络效应围绕关键参与者形成</li><li>23:07 区块链必须跑在 AI 风险前面</li><li>25:22 数字资产与传统金融谁更敏捷</li><li>27:55 肥尾时代必须保持警觉</li><li>29:55 比特币是更稳健的价值储藏手段</li><li>32:26 信用紧缩信号与美联储转向</li><li>35:14 2030 年代币化资产预测</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/2WFjJLka6QQ/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>保留 Harness，掌控自己的推理——Francisco Javier Arceo，Baseten</title>
+<link>https://pod-exp.pages.dev/8qaJcrhTraA/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/8qaJcrhTraA/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>AI Engineer</category>
+<category>AI 基础设施</category>
+<category>AI 智能体</category>
+<category>AI 编程</category>
+<category>开源软件</category>
+<description>Francisco Javier Arceo 介绍了 vLLM Agentic API 如何让开发者继续沿用 Codex、Claude Code 等熟悉的编程 harness，同时把推理、状态、工具执行和检索迁回开放模型与自己控制的基础设施。他拆解 Responses API 背后的服务器侧智能体循环，演示联网搜索、文件检索、修 bug、自动 compaction 和 SQLite/PostgreSQL 状态持久化，并进一步讨论 llm-d、Kubernetes 与分离式推理部署。演讲最后把视角扩大到云端智能体集群：未来的关键不只是单个 harness，而是可观察、可复现、可由开放社区共同建设的 agent swarm。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/8qaJcrhTraA/cover.webp" alt="" /></p>
+<p><em>AI Engineer · 播出 2026-12-13 · 时长 39:43</em></p>
+<p>Francisco Javier Arceo 介绍了 vLLM Agentic API 如何让开发者继续沿用 Codex、Claude Code 等熟悉的编程 harness，同时把推理、状态、工具执行和检索迁回开放模型与自己控制的基础设施。他拆解 Responses API 背后的服务器侧智能体循环，演示联网搜索、文件检索、修 bug、自动 compaction 和 SQLite/PostgreSQL 状态持久化，并进一步讨论 llm-d、Kubernetes 与分离式推理部署。演讲最后把视角扩大到云端智能体集群：未来的关键不只是单个 harness，而是可观察、可复现、可由开放社区共同建设的 agent swarm。</p>
+<h2>章节</h2><ul><li>0:14 开场：掌握自己的推理</li><li>1:56 客户端与服务器的智能体循环</li><li>5:57 Agentic API 与开源推理</li><li>7:08 演示：开放模型的服务器工具</li><li>9:10 两个 runtime 与云端智能体</li><li>10:27 有状态的响应与会话</li><li>12:23 文件、检索与服务器工具</li><li>14:11 Skills、容器与上下文管理</li><li>16:47 追踪响应与工具调用</li><li>20:31 API 契约与持久状态</li><li>22:26 File search 与检索演示</li><li>25:24 用 Codex 和 vLLM 修代码</li><li>28:12 Compaction 之后还剩什么</li><li>30:02 Kubernetes 与分离式推理服务</li><li>32:27 向智能体集群扩展</li><li>36:28 社区链接与开源呼吁</li><li>36:54 现场 Codex 远程推理演示</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/8qaJcrhTraA/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>紧急上传：政府正在故意让股市崩盘！｜Andrei Jikh</title>
+<link>https://pod-exp.pages.dev/A08lp20THL0/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/A08lp20THL0/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Iced Coffee Hour</category>
+<category>加密与 Web3</category>
+<category>宏观经济</category>
+<category>投资</category>
+<category>人工智能</category>
+<description>Andrei Jikh 与 Graham Stephan、Jack Selby 从比特币暴跌谈起，讨论量子计算、AI 破解 ECDSA 的恐慌叙事、Michael Saylor 与比特币金融化，以及 ETF、自托管和价格发现之间的冲突。随后话题转向 Andrei 15 万美元购入、如今获高三百多万美元报价的宝可梦套卡：稀缺性、机会成本、家庭责任和“多少钱才够”反复交锋。三人进一步谈到储备货币史、美联储加息是否在主动压垮经济、AI 泡沫与就业替代、资本主义向裙带化和租赁经济的退化。后半程更私人：Andrei 为什么囤三到六个月食物，Graham 为何总在顺境里警觉，Jack 怎样理解独处、陪伴和朴素生活。最后他们把财富积累归结为 access、圈子和真诚兴趣，并围绕 Cybertruck、Ford GT、国债被动收入以及一块 2 万美元的《圣诞夜惊魂》故事板，展开一场关于欲望、满足和金钱用途的争执。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/A08lp20THL0/cover.webp" alt="" /></p>
+<p><em>The Iced Coffee Hour · 播出 2026-12-13 · 时长 2:04:54</em></p>
+<p>Andrei Jikh 与 Graham Stephan、Jack Selby 从比特币暴跌谈起，讨论量子计算、AI 破解 ECDSA 的恐慌叙事、Michael Saylor 与比特币金融化，以及 ETF、自托管和价格发现之间的冲突。随后话题转向 Andrei 15 万美元购入、如今获高三百多万美元报价的宝可梦套卡：稀缺性、机会成本、家庭责任和“多少钱才够”反复交锋。三人进一步谈到储备货币史、美联储加息是否在主动压垮经济、AI 泡沫与就业替代、资本主义向裙带化和租赁经济的退化。后半程更私人：Andrei 为什么囤三到六个月食物，Graham 为何总在顺境里警觉，Jack 怎样理解独处、陪伴和朴素生活。最后他们把财富积累归结为 access、圈子和真诚兴趣，并围绕 Cybertruck、Ford GT、国债被动收入以及一块 2 万美元的《圣诞夜惊魂》故事板，展开一场关于欲望、满足和金钱用途的争执。</p>
+<h2>章节</h2><ul><li>0:01 开场</li><li>0:58 比特币为什么跌了 60%</li><li>4:58 比特币仓位与最差投资</li><li>7:30 AI 能攻破比特币吗</li><li>11:31 金融化会“驯服”比特币吗</li><li>15:26 赞助：NetSuite</li><li>16:34 比特币 ETF 与自托管</li><li>20:34 为什么 Graham 选择 ETF</li><li>22:19 15 万美元宝可梦卡，380 万美元卖不卖</li><li>26:21 稀缺资产与生活选择</li><li>30:10 赞助：Upwork</li><li>31:10 赞助：Aura Frames</li><li>32:29 怎样才算“足够”</li><li>36:30 满足感和金钱的距离</li><li>40:32 “足够”是一种练习</li><li>44:32 工作、满足与建议</li><li>45:37 历史上的储备货币都发生了什么</li><li>49:38 防御性配置还是自我安慰</li><li>51:37 美联储是想让经济崩盘吗</li><li>55:37 财富效应与“故意崩盘”</li><li>59:38 崩盘之后会怎样</li><li>1:02:04 赞助：Shopify</li><li>1:03:06 我们现在处在 AI 泡沫里吗</li><li>1:07:06 AI 估值与股票增发</li><li>1:09:12 AI 会抢走你的工作吗</li><li>1:13:13 转型痛苦与财富重分配</li><li>1:15:47 资本主义坏了吗</li><li>1:19:49 泡沫的细针</li><li>1:20:09 为什么 Andrei 囤了六个月的食物</li><li>1:24:10 准备感与焦虑</li><li>1:26:09 什么事会让人夜里睡不着</li><li>1:30:10 顺境里的高度警觉</li><li>1:32:34 富人变富的第一方式</li><li>1:36:35 进入圈子的门票</li><li>1:40:36 不是你知道什么，而是你能进入哪里</li><li>1:42:52 Graham 会为 75 万美元卖掉 Ford GT 吗</li><li>1:46:53 Cybertruck 与 Ford GT 的双重标准</li><li>1:49:59 多少钱才够不再工作</li><li>1:54:00 Jack 的“够了”数字</li><li>1:55:43 Graham 该不该买 2 万美元的故事板</li><li>1:59:44 钱不是只为了继续变多</li><li>2:03:43 下期预告</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/A08lp20THL0/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>AI 乐观主义的理由｜DHH 与 Tobi Lütke</title>
+<link>https://pod-exp.pages.dev/AabK-NTWK5s/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/AabK-NTWK5s/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>David Senra</category>
+<category>人工智能</category>
+<category>AI 编程</category>
+<category>创业与经营</category>
+<category>开源软件</category>
+<description>DHH 与 Tobi Lütke 从 Web 2.0 的废墟谈起，解释为什么 AI 更像一次范式重置：它让个人、点子拥有者和领域专家重新获得创造能力，也让软件摆脱工程师守门人的带宽限制。两人回顾 Rails、Shopify、37signals 与开源文化，讨论 PDI 式提示词、公司规模、从零开始的韧性、为什么软件仍然糟糕、AI 末日论与开放权重之争。他们的共同结论是：未来不可预测，但人类历来靠创造、贸易和修复问题前进；面对 AI，更难的、也更有价值的位置，是真诚地乐观并亲手把它变成现实。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/AabK-NTWK5s/cover.webp" alt="" /></p>
+<p><em>David Senra · 播出 2026-12-13 · 时长 1:29:35</em></p>
+<p>DHH 与 Tobi Lütke 从 Web 2.0 的废墟谈起，解释为什么 AI 更像一次范式重置：它让个人、点子拥有者和领域专家重新获得创造能力，也让软件摆脱工程师守门人的带宽限制。两人回顾 Rails、Shopify、37signals 与开源文化，讨论 PDI 式提示词、公司规模、从零开始的韧性、为什么软件仍然糟糕、AI 末日论与开放权重之争。他们的共同结论是：未来不可预测，但人类历来靠创造、贸易和修复问题前进；面对 AI，更难的、也更有价值的位置，是真诚地乐观并亲手把它变成现实。</p>
+<h2>章节</h2><ul><li>0:03 Web 2.0 从废墟里长出来</li><li>4:03 只有最热爱的人留了下来</li><li>8:04 战争迷雾与“点子”的价值</li><li>12:05 AppLovin 与一个假设</li><li>12:58 DHH 一天工作二十小时？</li><li>16:32 DHH 怎样成了最早的“提示词工程师”</li><li>20:32 把问题交出去，而不是把答案管住</li><li>23:26 Shopify 三百个人能不能跑起来？</li><li>27:27 职业、公司化与海盗式独立</li><li>30:46 为什么他们都想从零再来一遍</li><li>33:20 蛋糕不是缩小，而是在爆炸</li><li>37:22 IRC 聊天室里的未来创始人</li><li>41:23 自由的人天然有创业性</li><li>41:58 “点子男”翻身史</li><li>45:59 守门人被去中介化</li><li>50:02 意图和行动之间隔着什么</li><li>54:03 不再为预算求人</li><li>54:44 为什么中国能造好车，软件却很糟</li><li>58:45 比较优势与人才密度</li><li>1:00:36 AI 末日论怎样把对话搅浑</li><li>1:04:37 成吉思汗、黑死病与比例感</li><li>1:08:37 浸信会教徒、私酒贩子和 AI 末日</li><li>1:12:38 如果不相信前方，科技人还在做什么</li><li>1:13:12 开源活下来了，开放权重呢？</li><li>1:17:13 开放权重、真正的自信与大规模参与</li><li>1:21:15 叙事还没有尘埃落定</li><li>1:25:15 它不会结束</li><li>1:26:24 你并不比一万年的历史更聪明</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/AabK-NTWK5s/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>沃伦·巴菲特、迈克尔·莫里茨等人带来的无价启示｜威廉·格林</title>
+<link>https://pod-exp.pages.dev/ZECclJiSLgI/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/ZECclJiSLgI/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Investor’s Podcast</category>
+<category>投资</category>
+<category>领导力</category>
+<category>人生方法</category>
+<category>心理与关系</category>
+<description>威廉·格林在年终特别节目中，先悼念沃伦·巴菲特，回顾巴菲特与芒格如何把伯克希尔建成兼具复利能力、韧性、正直与股东合伙精神的资本主义范本；随后重访四组重要访谈：迈克尔·莫里茨谈伟大创始人的偏执专注、记者式识人和拿住赢家；罗布·维纳尔谈押注全情投入的管理者，以及为什么想识别好品质就要先修炼自己；维克托·哈加尼复盘长期资本崩溃后的十年重建，解释低成本指数化与动态资产配置；艾米莉·黑斯利则分享如何用觉察、呼吸和倾听驯服内在批评者。节目最后回到同一个张力：卓越需要强度，但生活、健康与关系同样需要守护。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/ZECclJiSLgI/cover.webp" alt="" /></p>
+<p><em>The Investor’s Podcast · 播出 2026-12-13 · 时长 2:04:27</em></p>
+<p>威廉·格林在年终特别节目中，先悼念沃伦·巴菲特，回顾巴菲特与芒格如何把伯克希尔建成兼具复利能力、韧性、正直与股东合伙精神的资本主义范本；随后重访四组重要访谈：迈克尔·莫里茨谈伟大创始人的偏执专注、记者式识人和拿住赢家；罗布·维纳尔谈押注全情投入的管理者，以及为什么想识别好品质就要先修炼自己；维克托·哈加尼复盘长期资本崩溃后的十年重建，解释低成本指数化与动态资产配置；艾米莉·黑斯利则分享如何用觉察、呼吸和倾听驯服内在批评者。节目最后回到同一个张力：卓越需要强度，但生活、健康与关系同样需要守护。</p>
+<h2>章节</h2><ul><li>0:00 开场</li><li>0:26 巴菲特教给我们的市场与人生课</li><li>4:18 伯克希尔如何成为“正确资本主义”的象征</li><li>5:31 克里斯·戴维斯在巴菲特董事会里看到了什么</li><li>9:37 伯克希尔文化为什么值得守护</li><li>13:39 董事会内部的坦率、风险与韧性</li><li>17:41 韧性、股东合伙文化与广告插播</li><li>21:43 从标准石油看伯克希尔的文化传承</li><li>25:43 高标准语言背后的文化</li><li>26:52 巴菲特对极端风险的执念</li><li>30:52 善意的复利与迈克尔·莫里茨</li><li>34:50 莫里茨在盖茨和马斯克身上看到了什么</li><li>38:57 拆掉收音机的比尔·盖茨</li><li>43:03 伟大创始人的共同特质</li><li>45:22 偏执专注为何既是礼物也是代价</li><li>49:24 记者训练、马赛克证据与生活张力</li><li>53:26 芒格眼中的莫里茨</li><li>54:41 拿住赢家为什么这么难</li><li>58:43 不卖出的力量</li><li>1:02:47 长期持有的纪律</li><li>1:06:54 超长时间尺度与莫里茨家族故事</li><li>1:11:04 人的教训最重要</li><li>1:12:12 罗布·维纳尔如何押注“全情投入”的 CEO</li><li>1:15:05 巴菲特为什么聘用阿吉特·贾恩</li><li>1:19:08 直觉、相似性与自我修炼</li><li>1:23:10 不能输的人</li><li>1:23:51 先修炼自己，再吸引对的人</li><li>1:26:41 维克托·哈加尼在灾难之后重建自己</li><li>1:30:43 从耶鲁模式回到指数化</li><li>1:34:45 为什么资产配置不能真正被动</li><li>1:38:47 用动态资产配置改良指数化</li><li>1:42:49 从复杂交易到简单韧性</li><li>1:46:53 足够好的解法</li><li>1:48:36 艾米莉·黑斯利如何重塑自己的习惯</li><li>1:52:38 呼吸、倾听与停止自我攻击</li><li>1:56:42 把自我从等式里拿掉</li><li>2:00:50 收官：不要把专注变成失去生活</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/ZECclJiSLgI/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>为什么 AI 让我们把蠢事做得更快｜Jeff Patton</title>
+<link>https://pod-exp.pages.dev/asPA1ke_c8c/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/asPA1ke_c8c/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>Lenny's Podcast</category>
+<category>产品</category>
+<category>人工智能</category>
+<category>AI 智能体</category>
+<description>Jeff Patton 认为，AI 并没有改变产品工作的根本：产品依然要为真实的人解决真实问题，企业收益只是帮助用户成功后的滞后结果。遗憾的是，很多组织仍停留在“功能工厂”和“第三世界产品文化”里，把产品经理当作接单服务员，而不是关注成效的医生。AI 让构建变得便宜，也让错误方向上的构建更快，于是“会跳舞的熊软件”泛滥。真正重要的是共享理解、贴近用户、验证改变，以及对输出、成效和影响的区分。无论是敏捷、瀑布、用户故事地图还是智能体协作，工具都不是答案；价值观、判断力和持续学习才是。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/asPA1ke_c8c/cover.webp" alt="" /></p>
+<p><em>Lenny's Podcast · 播出 2026-12-13 · 时长 1:17:28</em></p>
+<p>Jeff Patton 认为，AI 并没有改变产品工作的根本：产品依然要为真实的人解决真实问题，企业收益只是帮助用户成功后的滞后结果。遗憾的是，很多组织仍停留在“功能工厂”和“第三世界产品文化”里，把产品经理当作接单服务员，而不是关注成效的医生。AI 让构建变得便宜，也让错误方向上的构建更快，于是“会跳舞的熊软件”泛滥。真正重要的是共享理解、贴近用户、验证改变，以及对输出、成效和影响的区分。无论是敏捷、瀑布、用户故事地图还是智能体协作，工具都不是答案；价值观、判断力和持续学习才是。</p>
+<h2>章节</h2><ul><li>0:03 预告</li><li>1:37 开场介绍</li><li>2:30 产品开发中什么没有变</li><li>5:41 “第三世界产品文化”与功能工厂</li><li>9:43 改变产品文化为什么这么难</li><li>11:57 真正的产品思维：产出、成效与影响</li><li>14:41 Jeff 看好的产品团队会做哪两件事</li><li>18:41 连 Jeff 自己也会犯同样的错</li><li>20:07 合成客户数据的 AI 工具：有用还是危险？</li><li>23:05 用 AI 做产品时最常见的错误</li><li>27:07 “AI 狂热”</li><li>27:08 Jeff 眼中的优秀产品人</li><li>30:44 《制造者宣言》与使命和收入之间的张力</li><li>33:58 敏捷与瀑布：大家到底误解了什么</li><li>37:59 敏捷真正说的不是 Scrum 仪式</li><li>42:01 瀑布论文真正写了什么</li><li>45:46 什么是用户故事地图</li><li>49:47 AI 时代为什么还需要故事地图</li><li>53:50 用一个早晨学会故事地图</li><li>55:18 社区问答：故事是写给谁看的？</li><li>59:18 不要再写“作为用户，我想要……”</li><li>1:03:21 智能体也是产品的用户</li><li>1:07:21 如何联系 Jeff</li><li>1:07:29 闪电问答：书、电影和剧集</li><li>1:11:29 AI 摄像头、人生格言和最喜欢的城市</li><li>1:15:30 Astoria 与尾声</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/asPA1ke_c8c/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>⚡ 硅谷正在钻奖励机制的空子 —— Jessy Huang</title>
+<link>https://pod-exp.pages.dev/c6005rsvdAg/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/c6005rsvdAg/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latent Space</category>
+<category>创业与经营</category>
+<category>投资</category>
+<category>职业发展</category>
+<category>人工智能</category>
+<description>swyx 与 Jessy Huang 从一条关于创业公司包装数据的帖子聊起，拆解硅谷如何把创始人、VC 和 ARR 变成一套强化学习式的奖励系统：订单年化、最佳月份乘以十二、意向书、GitHub 星星，以及投资人为什么有时不愿问尖锐问题。后半段转向个人职业策略：什么是公司里的“权力空位”，为什么招聘会改变权力结构，如何用非对称下注和“人生十二次出手”选择下一步。Jessy 最后提出 AI 的 God、prod、plot 三条曲线，并介绍自己用形式化验证提升 AI 表现的方向。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/c6005rsvdAg/cover.webp" alt="" /></p>
+<p><em>Latent Space · 播出 2026-12-13 · 时长 32:54</em></p>
+<p>swyx 与 Jessy Huang 从一条关于创业公司包装数据的帖子聊起，拆解硅谷如何把创始人、VC 和 ARR 变成一套强化学习式的奖励系统：订单年化、最佳月份乘以十二、意向书、GitHub 星星，以及投资人为什么有时不愿问尖锐问题。后半段转向个人职业策略：什么是公司里的“权力空位”，为什么招聘会改变权力结构，如何用非对称下注和“人生十二次出手”选择下一步。Jessy 最后提出 AI 的 God、prod、plot 三条曲线，并介绍自己用形式化验证提升 AI 表现的方向。</p>
+<h2>章节</h2><ul><li>0:05 创业公司都在玩什么游戏</li><li>1:39 硅谷的古德哈特定律</li><li>3:51 加入创业公司前该问什么</li><li>6:25 AI 的利润率与多一个用户的成本</li><li>7:31 300 万美元订单与“最佳月份”把戏</li><li>9:06 为什么投资人可能跳过尖锐问题</li><li>11:18 意向书与 GitHub 星星</li><li>12:10 Jessy 所说的“权力空位”</li><li>16:10 创业公司里的权力游戏</li><li>16:56 招聘如何改变权力归属</li><li>20:58 没有传教士型创始人时会怎样</li><li>21:41 人生只有十二次出手</li><li>25:43 运气、扑克与长期胜率</li><li>26:41 Jessy 的 AI 三条曲线</li><li>30:42 技术杠杆与资本杠杆</li><li>31:48 一鱼两吃的“双重融资”</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/c6005rsvdAg/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>他靠打扑克赚了数百万美元，如今是顶级加密交易员</title>
+<link>https://pod-exp.pages.dev/r4z8YgEbnFI/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/r4z8YgEbnFI/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>threadguy</category>
+<category>交易</category>
+<category>加密与 Web3</category>
+<category>宏观经济</category>
+<category>Degen</category>
+<description>Evans 从职业扑克高额现金局玩家转为加密交易员，再扩展到股票和宏观交易。他回忆自己在 20 多美元时错过比特币、在 DeFi 夏天第一次理解“只做容易的交易”，也解释扑克求解器如何训练他理解优势、选局和竞争水位。访谈重点讨论快钱与慢钱、社交叙事是否真的 priced in、链上机会是否消失，以及如何在 FOMC、美联储主席人选、交易所黑客和 Ritual 这类薄流通盘事件中找到不对称交易。他同时反复强调：少交易、控制心态、放下自尊、从小账户开始，比寻找神奇指标更重要。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/r4z8YgEbnFI/cover.webp" alt="" /></p>
+<p><em>threadguy · 播出 2026-12-13 · 时长 1:21:03</em></p>
+<p>Evans 从职业扑克高额现金局玩家转为加密交易员，再扩展到股票和宏观交易。他回忆自己在 20 多美元时错过比特币、在 DeFi 夏天第一次理解“只做容易的交易”，也解释扑克求解器如何训练他理解优势、选局和竞争水位。访谈重点讨论快钱与慢钱、社交叙事是否真的 priced in、链上机会是否消失，以及如何在 FOMC、美联储主席人选、交易所黑客和 Ritual 这类薄流通盘事件中找到不对称交易。他同时反复强调：少交易、控制心态、放下自尊、从小账户开始，比寻找神奇指标更重要。</p>
+<h2>章节</h2><ul><li>0:01 开场</li><li>0:49 股票还是加密？</li><li>4:50 股票还是加密？</li><li>5:04 错过 20 美元的比特币</li><li>9:04 错过 20 美元的比特币</li><li>10:29 百万富翁扑克玩家之路</li><li>13:02 求解器怎样杀死扑克</li><li>17:03 求解器怎样杀死扑克</li><li>21:04 求解器怎样杀死扑克</li><li>25:06 趁还能走的时候赶紧走</li><li>29:10 趁还能走的时候赶紧走</li><li>33:10 趁还能走的时候赶紧走</li><li>34:26 他最严重的一次上头连败</li><li>38:27 他最严重的一次上头连败</li><li>38:51 只做容易的交易</li><li>42:53 只做容易的交易</li><li>45:22 暴怒做空美联储主席人选</li><li>49:24 暴怒做空美联储主席人选</li><li>52:18 快钱和慢钱</li><li>56:20 快钱和慢钱</li><li>1:00:20 快钱和慢钱</li><li>1:04:22 快钱和慢钱</li><li>1:08:24 快钱和慢钱</li><li>1:09:36 RITUAL 交易</li><li>1:13:39 RITUAL 交易</li><li>1:17:42 RITUAL 交易</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/r4z8YgEbnFI/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Brian Shannon 简单到离谱的 Anchored VWAP 交易结构</title>
+<link>https://pod-exp.pages.dev/F5y_UnQxHaM/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/F5y_UnQxHaM/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>TraderLion</category>
+<category>交易</category>
+<category>投资</category>
+<description>Brian Shannon 以实盘图例拆解他最著名的“不要追跳空，等 VWAP”原则：先问股价从哪里来、还能涨到哪里，再判断潜在供给、风险回报和止损位置。他解释了如何用 Anchored VWAP、5 日均线、多时间框架趋势对齐和阶段分析识别低风险更高低点，如何用两分钟 K 线分批止盈并把止损移到盈亏平衡附近。节目还覆盖股票池与主题扫描、IPO 锚定、ATR 所代表的股票性格、追突破的常见错误，以及为什么在强趋势里回收 VWAP 往往比翻红或开盘区间突破提供更好的入场。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/F5y_UnQxHaM/cover.webp" alt="" /></p>
+<p><em>TraderLion · 播出 2026-12-12 · 时长 1:03:14</em></p>
+<p>Brian Shannon 以实盘图例拆解他最著名的“不要追跳空，等 VWAP”原则：先问股价从哪里来、还能涨到哪里，再判断潜在供给、风险回报和止损位置。他解释了如何用 Anchored VWAP、5 日均线、多时间框架趋势对齐和阶段分析识别低风险更高低点，如何用两分钟 K 线分批止盈并把止损移到盈亏平衡附近。节目还覆盖股票池与主题扫描、IPO 锚定、ATR 所代表的股票性格、追突破的常见错误，以及为什么在强趋势里回收 VWAP 往往比翻红或开盘区间突破提供更好的入场。</p>
+<h2>章节</h2><ul><li>0:02 交易参与的黄金法则</li><li>3:38 不要追跳空，等 VWAP</li><li>5:42 它从哪里来，以及潜在供给位在哪里</li><li>9:44 跳空低开时别恐慌丢票</li><li>12:15 管理风险与计算 R 倍数</li><li>16:15 更高低点与低风险更高低点</li><li>18:30 时间框架对齐与多周期分析</li><li>22:32 5 日均线在日内图上的用法</li><li>24:47 交易拆解与保护性止损摆放</li><li>28:48 用小亏替代完整 R 亏损</li><li>29:38 扫描流程与股票池选择</li><li>31:45 阶段分析与 Anchored VWAP 共振</li><li>35:46 旧主题衰竭与主题股票池</li><li>38:20 理解股票的个性与脾气</li><li>42:21 IPO 锚点、供给区与退出纪律</li><li>44:10 新股、流动性门槛与股票性格</li><li>48:12 用 ATR 匹配股票难度和自己的性格</li><li>51:00 波动率、分批退出与供给判断</li><li>55:02 阻力只有被市场验证才算数</li><li>56:25 动能交易与突破现实</li><li>1:00:25 VWAP 回收与当日情绪拐点</li><li>1:01:45 无风险交易与最后要点</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/F5y_UnQxHaM/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>用智能体蜂群运营一家公司需要什么｜Karan Vaidya，Composio</title>
+<link>https://pod-exp.pages.dev/UexsaUJzmjg/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/UexsaUJzmjg/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>AI Engineer</category>
+<category>AI 智能体</category>
+<category>AI 安全</category>
+<category>AI 基础设施</category>
+<category>企业软件</category>
+<description>Karan Vaidya 以 Composio 自身为案例，介绍公司如何把安全、SRE、go-to-market 和招聘等运营交给智能体蜂群。核心模式是由触发器启动、按表面或攻击模式分工的子智能体读取上下文，再把发现交给人类复核。他解释了为什么跨应用运行比编程智能体更难：上下文分散、缺少验证和撤销机制，而且智能体会读取不可信文本。分享重点包括每三小时扫描安全情报、每三十分钟巡检内部日志、部署后监控与回滚、106 个应用的细粒度权限、Composio Firewall 对提示注入和越权行动的防护，以及用人类反馈更新记忆和技能。问答还讨论了跨系统关联检测、成本占人力支出的比例、蜂群扩张与去重优化。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/UexsaUJzmjg/cover.webp" alt="" /></p>
+<p><em>AI Engineer · 播出 2026-12-12 · 时长 22:11</em></p>
+<p>Karan Vaidya 以 Composio 自身为案例，介绍公司如何把安全、SRE、go-to-market 和招聘等运营交给智能体蜂群。核心模式是由触发器启动、按表面或攻击模式分工的子智能体读取上下文，再把发现交给人类复核。他解释了为什么跨应用运行比编程智能体更难：上下文分散、缺少验证和撤销机制，而且智能体会读取不可信文本。分享重点包括每三小时扫描安全情报、每三十分钟巡检内部日志、部署后监控与回滚、106 个应用的细粒度权限、Composio Firewall 对提示注入和越权行动的防护，以及用人类反馈更新记忆和技能。问答还讨论了跨系统关联检测、成本占人力支出的比例、蜂群扩张与去重优化。</p>
+<h2>章节</h2><ul><li>0:15 开场：一家由智能体蜂群运营的公司</li><li>2:03 超越编程智能体</li><li>3:38 触发器、专注智能体和人工复核</li><li>5:47 智能体驱动的攻击与防御</li><li>6:40 安全监控蜂群</li><li>8:33 站点可靠性与部署监控</li><li>10:42 跨公司应用的限定访问权限</li><li>12:06 提示注入防御与 Composio Firewall</li><li>15:21 问答：智能体协同与模式检测</li><li>17:27 问答：人类反馈、记忆与技能</li><li>18:48 问答：成本与智能体蜂群扩展</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/UexsaUJzmjg/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>拆解 Rewired Mind 一 投研秘籍大公开 / INDIGO 周末氛围直播</title>
+<link>https://pod-exp.pages.dev/dC0M1aeEjgI/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/dC0M1aeEjgI/</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+<category>INDIGO 数字镜像</category>
+<category>AI 智能体</category>
+<category>人工智能</category>
+<category>投资</category>
+<category>创作者经济</category>
+<description>本期直播围绕 Indigo 的个人外脑 Indigo-Mind 展开：他把本地 Markdown 知识库、新闻源、X/YouTube 行为数据、日报周报和投研信念系统串成一个持续运转的 Agent Loop。Indigo 演示了 Rewired 网站的首页、市场看板、Conviction、In / Out、直播与课程模块，解释为什么要让模型学习自己的判断，而不是只做普通摘要。两人还讨论了输出对校准知识沉淀的重要性、本地化和模型无关架构、模型升级后重写 harness 的经验，以及 AI Production 如何把口播、B-roll 和音乐生产流程自动化。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/dC0M1aeEjgI/cover.webp" alt="" /></p>
+<p><em>INDIGO 数字镜像 · 播出 2026-12-12 · 时长 1:47:30</em></p>
+<p>本期直播围绕 Indigo 的个人外脑 Indigo-Mind 展开：他把本地 Markdown 知识库、新闻源、X/YouTube 行为数据、日报周报和投研信念系统串成一个持续运转的 Agent Loop。Indigo 演示了 Rewired 网站的首页、市场看板、Conviction、In / Out、直播与课程模块，解释为什么要让模型学习自己的判断，而不是只做普通摘要。两人还讨论了输出对校准知识沉淀的重要性、本地化和模型无关架构、模型升级后重写 harness 的经验，以及 AI Production 如何把口播、B-roll 和音乐生产流程自动化。</p>
+<h2>章节</h2><ul><li>1:26 开播、本期主题与 Indigo-Mind</li><li>5:28 工作效率、知识库演示与本地架构</li><li>9:29 Personal Agent 与本周 AI 新闻</li><li>13:29 ChatGPT 6.3 的 3D 能力</li><li>17:29 3D 生成、游戏产业与交付习惯</li><li>21:31 Rewired Mind 的起源与外脑雏形</li><li>25:32 Agent Loop、判断强化与反均值回归</li><li>29:33 信息输入、权重排序与随手记录</li><li>33:37 手表输入、投资系统与 Rewired Index</li><li>37:38 群友提问、个人化投研与知识权重</li><li>41:40 如何初始化自己的 Personal Mind</li><li>45:41 阅读量、Markdown 库与笔记关联</li><li>49:42 X 与笔记互证、知识结构的沉淀</li><li>53:42 输出校准、反馈笔记与人在回路</li><li>57:43 Rewired 宣传片与视觉生成测试</li><li>1:01:49 Rewired 首页、日报与知识库结构</li><li>1:05:50 市场看板、新闻分层与 Premium 价值</li><li>1:09:52 投资主线、周报与深度阅读</li><li>1:13:52 十三条信念、社群与会员价格</li><li>1:17:54 In / Out、直播回放与工作坊课程</li><li>1:21:57 课程框架、香港 Meetup 与活动页</li><li>1:26:01 从 Foundation 开始搭建知识库</li><li>1:30:02 输出才能校准、本地模型与隐私边界</li><li>1:34:05 知识库迭代、模型约束与 Point Chat</li><li>1:38:08 移动代理、Chef Editor 与香港活动</li><li>1:42:09 AI 视频生产、原创洞察与系统价值</li><li>1:46:11 收尾、信息筛选与 Personal Agent 建议</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/dC0M1aeEjgI/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Anthropic 攻占华盛顿、监管恐慌、开源遭针对、联储加息与衰退风险</title>
 <link>https://pod-exp.pages.dev/6wnC6cTiHW0/</link>
