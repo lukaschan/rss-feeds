@@ -1,5 +1,289 @@
 [
  {
+  "id": "-UcrbIE1Mu0",
+  "title": "Reid Hoffman 谈 AI 将如何扩展到经济的其他领域",
+  "channel": "a16z",
+  "guests": "Reid Hoffman",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 3589,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "创业与经营",
+   "消费与文化"
+  ],
+  "url": "https://pod-exp.pages.dev/-UcrbIE1Mu0/"
+ },
+ {
+  "id": "5R5I5eMCI1Y",
+  "title": "Sam Altman 是不是快要丢掉工作了？",
+  "channel": "Prof G Markets",
+  "guests": "",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 4175,
+  "topics": [
+   "人工智能",
+   "商业分析",
+   "投资",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/5R5I5eMCI1Y/"
+ },
+ {
+  "id": "6795TyOkJfw",
+  "title": "30 亿美元捐赠基金 CIO 谈耶鲁模式为何失灵",
+  "channel": "How I Invest Podcast",
+  "guests": "Bruce MacDonald",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 2888,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "心理与关系"
+  ],
+  "url": "https://pod-exp.pages.dev/6795TyOkJfw/"
+ },
+ {
+  "id": "6j05Rs-XxrA",
+  "title": "收入翻三倍已经不够了｜分期注资轮就是庞氏骗局｜Creandum 普通合伙人 Peter Specht",
+  "channel": "20VC with Harry Stebbings",
+  "guests": "Peter Specht",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 3759,
+  "topics": [
+   "投资",
+   "创业与经营",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/6j05Rs-XxrA/"
+ },
+ {
+  "id": "70lwz2BBhyM",
+  "title": "与 Adam Mastroianni 谈欲望、人工智能与工作的未来",
+  "channel": "Hoover Institution",
+  "guests": "Adam Mastroianni",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 3853,
+  "topics": [
+   "人工智能",
+   "未来社会",
+   "心理与关系",
+   "人文与思想"
+  ],
+  "url": "https://pod-exp.pages.dev/70lwz2BBhyM/"
+ },
+ {
+  "id": "DDNt5vKpK9Y",
+  "title": "Bill Ackman：投资者面临的最大风险已经改变",
+  "channel": "The Master Investor Podcast with Wilfred Frost",
+  "guests": "Bill Ackman",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 3698,
+  "topics": [
+   "投资",
+   "人工智能",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/DDNt5vKpK9Y/"
+ },
+ {
+  "id": "Dh1M1ropkjg",
+  "title": "2027 年值得关注的 25 家公司｜Brex CEO",
+  "channel": "Sourcery with Molly O'Shea",
+  "guests": "Pedro Franceschi",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 2940,
+  "topics": [
+   "AI 智能体",
+   "金融基础设施",
+   "创业与经营",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/Dh1M1ropkjg/"
+ },
+ {
+  "id": "G5HSZdJKzCQ",
+  "title": "用 Devin 完成一切——Cognition 的 Charlie Meyer 与 Giovanni D'Antonio",
+  "channel": "AI Engineer",
+  "guests": "Charlie Meyer、Giovanni D'Antonio",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 2745,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "AI 基础设施",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/G5HSZdJKzCQ/"
+ },
+ {
+  "id": "LfN03CR5pOc",
+  "title": "CenterWell 总裁谈规模化老年照护｜Venture Doctors",
+  "channel": "Lightspeed",
+  "guests": "Sanjay Shetty",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 1640,
+  "topics": [
+   "生命科学",
+   "产业科技",
+   "商业分析",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/LfN03CR5pOc/"
+ },
+ {
+  "id": "cEljz5QCeZI",
+  "title": "布莱恩·康奈尔如何以 80 亿美元门店押注扭转 Target｜WSJ Leadership Institute",
+  "channel": "WSJ Podcasts",
+  "guests": "布莱恩·康奈尔",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 1712,
+  "topics": [
+   "领导力",
+   "商业分析",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/cEljz5QCeZI/"
+ },
+ {
+  "id": "dL4GstJ-s-Y",
+  "title": "AI 训练数据的下一步：合成数据、RL 与拥有你自己的模型",
+  "channel": "Unsupervised Learning: With Jacob Effron",
+  "guests": "Ari Morcos",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 3569,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "AI 研究"
+  ],
+  "url": "https://pod-exp.pages.dev/dL4GstJ-s-Y/"
+ },
+ {
+  "id": "hefxQIDy_w0",
+  "title": "“SaaS 末日”再审视：Adobe、Oracle 和 ServiceNow 如今处境如何｜The Real Eisman Playbook 第 88 集",
+  "channel": "Steve Eisman",
+  "guests": "Rob Oliver",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 2629,
+  "topics": [
+   "企业软件",
+   "投资",
+   "人工智能",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/hefxQIDy_w0/"
+ },
+ {
+  "id": "mCcIy-deIQA",
+  "title": "直播：AI 交易重新开启，xQc 大战全世界，Crypto 进入战时模式",
+  "channel": "threadguy",
+  "guests": "Roy",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 9259,
+  "topics": [
+   "人工智能",
+   "AI 编程",
+   "加密与 Web3",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/mCcIy-deIQA/"
+ },
+ {
+  "id": "nCB_ANxynBo",
+  "title": "为什么 DeFi 金库可能终于要奏效了",
+  "channel": "Bankless",
+  "guests": "Nick Forster",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 2959,
+  "topics": [
+   "加密与 Web3",
+   "期权",
+   "金融基础设施",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/nCB_ANxynBo/"
+ },
+ {
+  "id": "p1fFXlVzXOs",
+  "title": "美元接下来怎么走？Andreas Steno 主讲｜Macro Mondays",
+  "channel": "Real Vision",
+  "guests": "",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 1778,
+  "topics": [
+   "宏观经济",
+   "信用市场",
+   "能源与电网",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/p1fFXlVzXOs/"
+ },
+ {
+  "id": "qHrXR1KYVjg",
+  "title": "如何在 AI 时代成为优秀工程师｜Mitchell Hashimoto",
+  "channel": "Ryan Peterman",
+  "guests": "Mitchell Hashimoto",
+  "published": "2026-12-14",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 4396,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "职业发展",
+   "开源软件"
+  ],
+  "url": "https://pod-exp.pages.dev/qHrXR1KYVjg/"
+ },
+ {
+  "id": "TqWEJhxcWzk",
+  "title": "用 Omnigent 做智能体代码评审——Databricks 的 Elise Gonzales 与 Bradford Chang",
+  "channel": "AI Engineer",
+  "guests": "Bradford Chang",
+  "published": "2026-12-13",
+  "addedAt": "2026-12-15",
+  "updatedAt": "2026-12-15",
+  "duration": 3721,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "AI 基础设施",
+   "开源软件"
+  ],
+  "url": "https://pod-exp.pages.dev/TqWEJhxcWzk/"
+ },
+ {
   "id": "0agww3n9EsE",
   "title": "Anthropic 正在接管华盛顿（这对市场意味着什么）",
   "channel": "threadguy",
