@@ -980,6 +980,7 @@ def parse_lex_html_fallback(html_text, slug):
         "date": date_m.group(1) if date_m else "",
         "guest": "", "page": f"{LEX_BASE}/ep/{slug}/",
         "official": official, "body_md": "", "body_html": body_html,
+        "fallback": True,
     }
 
 
@@ -1022,7 +1023,13 @@ def build_lex(out_dir):
     if not slugs:
         slugs = sorted(cache.keys())
     print(f"[lex] sitemap 共 {len(slugs)} 篇")
-    missing = [s for s in slugs if s not in cache]
+    # 兜底记录（英文文稿、body_md 为空）不算数：站方常在节目上线几天后
+    # 才补中文精读 index.md（如 #503/#505，2026-12-16 Chang 发现），
+    # 每次运行都重试它们的 Markdown 版，补上后自动换成中文精读；
+    # 抓取失败时 grab 返回 None、旧兜底记录原样保留。
+    missing = [s for s in slugs
+               if s not in cache or cache[s].get("fallback")
+               or not cache[s].get("body_md")]
     print(f"[lex] 已缓存 {len(cache)} 篇，本次需新抓 {len(missing)} 篇")
 
     def grab(slug):
