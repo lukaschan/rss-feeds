@@ -5,7 +5,7 @@
 <link>https://pod-exp.pages.dev/</link>
 <description>Field Notes 每日新增文章（自建 RSS）：存档冻结后新发表的篇目，只放摘要 + 原文链接（全文太长，不进 feed）；冻结前的全部篇目见 pod-exp.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 16 Dec 2026 00:46:04 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 09:52:39 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://rss-feeds-8x2.pages.dev/pod-exp-new.xml" rel="self" type="application/rss+xml" />
 <item>
@@ -141,6 +141,23 @@
 <p>George Noble 认为，AI 交易是历史上最大规模的资本错配，资本密集度远高于互联网泡沫。广义科技板块已占标普约 40%，加上 AI 相关公司，美国股市半数以上都像巨型科技股一样交易；一旦 AI 融资收缩，财富效应和资本开支逆转可能把经济拖入衰退。他批评 Nvidia 的会计、外部融资和中国收入风险，并把其 7600 亿美元外部融资与 Cisco 当年的 35 亿美元应收账款相比较。他建议投资者避开高估值科技股，关注现金、黄金白银、能源和等权指数，同时警惕年底流动性收缩、2027 年美元走弱以及消费环境恶化。</p>
 <h2>章节</h2><ul><li>0:01 开场</li><li>0:54 经济与市场概览</li><li>4:55 AI 交易开始反噬</li><li>5:51 AI 债务</li><li>9:43 AI 是否构成系统性风险</li><li>12:11 Jensen Huang</li><li>16:12 新云、指数基金与 2027 年风险</li><li>17:43 会比互联网泡沫更糟吗</li><li>21:44 经验换来的教育</li><li>22:01 美联储的行动</li><li>24:52 债券与利率信号</li><li>25:42 防御性消费股与贵金属仓位</li><li>27:14 美联储流动性与市场脆弱期</li><li>29:37 贵金属</li><li>32:26 加密货币</li><li>34:41 2027 年展望</li><li>37:44 最值得带走的一句话</li></ul>
 <p>全文：<a href="https://pod-exp.pages.dev/NmRcYL420rI/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>Harbor 如何成为 AI 智能体评测的标准——Alex Shaw，Manifest</title>
+<link>https://pod-exp.pages.dev/RCHv_id4yJU/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/RCHv_id4yJU/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>Latent Space</category>
+<category>模型评测</category>
+<category>AI 智能体</category>
+<category>AI 基础设施</category>
+<category>人工智能</category>
+<description>Terminal-Bench 团队为什么能把 Harbor 做成 AI 智能体评测的事实标准？Alex Shaw 回到 Latent Space，宣布新公司 Manifest 和首个产品 Harbor Hub：把任务、环境、rollout、验证和结果管理变成一套可协作、可审计、API-first 的 eval-driven development 基础设施。他拆解了 Harbor 任务格式、云端 sandbox、多步验证和模拟用户，也解释高质量评测为何越来越难：公共 benchmark 的价值正在从营销比较转向公司内部决策，而好的 RL 环境必须同时满足长 horizon、可验证、抗 reward hacking。节目还覆盖 Terminal-Bench 的版本演进、TB-Science、任务评审流程、用“作弊智能体”测试评分器、从人工品味提炼 rubric、合成任务创建、Pareto/GEPA 式实验选择、Manifest 的……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/RCHv_id4yJU/cover.webp" alt="" /></p>
+<p><em>Latent Space · 播出 2026-12-15 · 时长 56:35</em></p>
+<p>Terminal-Bench 团队为什么能把 Harbor 做成 AI 智能体评测的事实标准？Alex Shaw 回到 Latent Space，宣布新公司 Manifest 和首个产品 Harbor Hub：把任务、环境、rollout、验证和结果管理变成一套可协作、可审计、API-first 的 eval-driven development 基础设施。他拆解了 Harbor 任务格式、云端 sandbox、多步验证和模拟用户，也解释高质量评测为何越来越难：公共 benchmark 的价值正在从营销比较转向公司内部决策，而好的 RL 环境必须同时满足长 horizon、可验证、抗 reward hacking。节目还覆盖 Terminal-Bench 的版本演进、TB-Science、任务评审流程、用“作弊智能体”测试评分器、从人工品味提炼 rubric、合成任务创建、Pareto/GEPA 式实验选择、Manifest 的……</p>
+<h2>章节</h2><ul><li>0:02 Harbor 如何成为智能体评测的事实标准</li><li>0:37 Manifest</li><li>1:20 Evals 301</li><li>1:40 Atlassian 的 Jira</li><li>2:36 Alex Shaw 介绍 Manifest</li><li>3:44 Harbor 起飞</li><li>4:26 从 SWE-bench 补丁到终端智能体</li><li>6:46 走进一个 Harbor 任务</li><li>10:47 模拟用户模型</li><li>11:12 为什么 Terminal-Bench 越来越难做</li><li>15:12 垂直 benchmark 会不会扩张</li><li>16:31 Harbor Hub 里的一个数学任务</li><li>20:31 让智能体作弊来测试评分器</li><li>24:33 贡献者与高级评审</li><li>26:01 把品味写成写作 rubric</li><li>30:01 从 A/B 偏好里提炼 rubric</li><li>31:02 团队如何用评测构建软件</li><li>34:36 在 Harbor Hub 分享任务、比较运行</li><li>38:36 Terminal-Bench leaderboard 与真实使用难点</li><li>39:40 什么才算好的 eval 任务</li><li>43:01 不必跑遍所有组合，如何选模型</li><li>45:30 Manifest 在招什么人</li><li>49:00 创始人们是怎么认识的</li><li>53:01 收尾</li><li>53:22 披露：swyx 投资了 Manifest</li><li>54:14 录制时每周 500 万亿 token，发布时超过 600 万亿</li><li>55:14 什么时候该后训练</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/RCHv_id4yJU/">在原站阅读本篇全文</a></p>]]></content:encoded>
 </item>
 <item>
 <title>释放私人市场的增长潜力</title>
@@ -1031,7 +1048,7 @@
 <p>全文：<a href="https://pod-exp.pages.dev/6wnC6cTiHW0/">在原站阅读本篇全文</a></p>]]></content:encoded>
 </item>
 <item>
-<title>Devin 如何在两年内做到 13 亿美元收入：Cognition CEO Scott Wu 谈智能体式 AI</title>
+<title>Cognition 的年化收入如何突破 13 亿美元｜CEO Scott Wu 谈 Devin 与智能体式 AI</title>
 <link>https://pod-exp.pages.dev/K-7ml6dpVJo/</link>
 <guid isPermaLink="true">https://pod-exp.pages.dev/K-7ml6dpVJo/</guid>
 <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
