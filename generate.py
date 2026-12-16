@@ -292,6 +292,26 @@ def _count_items(path):
         return 0
 
 
+def _finish_rolling(label, path_new, rss_new, new_count, problems):
+    """写滚动 feed 并把非致命问题变成报警（main 据此写 failures.txt 标红）。
+
+    滚动 feed 只装基线后新篇，条数只增不减：新版条数变少说明有篇目
+    没抓回来（2026-12-16 lex 两篇缓存被删后 CI 连不上 qiaomu.ai，
+    静默发了只剩 2 条的 lex-new.xml 且运行标绿），此时保留旧版不覆盖。
+    条数正常但抓取有问题（sitemap 失败等）则照常写、写完抛错报警。
+    """
+    existing = _count_items(path_new)
+    if new_count < existing:
+        raise RuntimeError(
+            f"滚动 feed 条数将从 {existing} 降到 {new_count}，保留旧版不覆盖"
+            + ("；" + "；".join(problems) if problems else ""))
+    with open(path_new, "w", encoding="utf-8") as f:
+        f.write(rss_new)
+    print(f"[{label}] 写入 {path_new}（{len(rss_new.encode('utf-8')) / 1024:.0f} KB，{new_count} 条）")
+    if problems:
+        raise RuntimeError("；".join(problems) + f"（feed 已按缓存生成 {new_count} 条）")
+
+
 # ------------------------------------------------------- pod-exp 提取 ----
 VOID_TAGS = {"area", "base", "br", "col", "embed", "hr", "img", "input",
              "link", "meta", "param", "source", "track", "wbr"}
@@ -1011,6 +1031,7 @@ def build_lex(out_dir):
         except Exception:  # noqa: BLE001 - 缓存损坏则当作空缓存重抓
             cache = {}
 
+    problems = []  # 非致命但须报警的问题（feed 照出、运行标红）
     slugs = []
     try:
         sitemap = fetch_text(f"{LEX_BASE}/sitemap.xml", retries=4, timeout=90)
@@ -1020,6 +1041,7 @@ def build_lex(out_dir):
                 slugs.append(m.group(1))
     except Exception as exc:  # noqa: BLE001 - 站点偶发超时：有缓存就先用缓存出 feed，下次再补新篇
         print(f"[lex] sitemap 抓取失败（{exc}），回退到缓存目录 {len(cache)} 篇")
+        problems.append(f"sitemap 抓取失败（{exc}），按缓存目录出 feed")
     if not slugs:
         slugs = sorted(cache.keys())
     print(f"[lex] sitemap 共 {len(slugs)} 篇")
@@ -1134,10 +1156,11 @@ def build_lex(out_dir):
         "language": "zh-CN",
         "self_url": (SITE_URL + "/lex-new.xml") if SITE_URL else "",
     }, new_items)
+    absent = [s for s in slugs if s not in cache]
+    if absent:
+        problems.append(f"{len(absent)} 篇不在缓存、未进 feed（如 {absent[:3]}）")
     path_new = os.path.join(out_dir, "lex-new.xml")
-    with open(path_new, "w", encoding="utf-8") as f:
-        f.write(rss_new)
-    print(f"[lex] 写入 {path_new}（{len(rss_new.encode('utf-8')) / 1024:.0f} KB，{len(new_items)} 条）")
+    _finish_rolling("lex", path_new, rss_new, len(new_items), problems)
     return archive_total, len(new_items)
 
 
@@ -1264,6 +1287,7 @@ def build_allin(out_dir):
         except Exception:  # noqa: BLE001
             cache = {}
 
+    problems = []  # 非致命但须报警的问题（feed 照出、运行标红）
     slugs = []
     try:
         sitemap = fetch_text(f"{ALLIN_BASE}/sitemap.xml", retries=4, timeout=90)
@@ -1273,6 +1297,7 @@ def build_allin(out_dir):
                 slugs.append(m.group(1))
     except Exception as exc:  # noqa: BLE001 - 有缓存就先用缓存，下次再补
         print(f"[allin] sitemap 抓取失败（{exc}），回退到缓存目录 {len(cache)} 篇")
+        problems.append(f"sitemap 抓取失败（{exc}），按缓存目录出 feed")
     if not slugs:
         slugs = sorted(cache.keys())
     print(f"[allin] sitemap 共 {len(slugs)} 篇")
@@ -1381,10 +1406,11 @@ def build_allin(out_dir):
         "language": "zh-CN",
         "self_url": (SITE_URL + "/allin-new.xml") if SITE_URL else "",
     }, new_items)
+    absent = [s for s in slugs if s not in cache]
+    if absent:
+        problems.append(f"{len(absent)} 篇不在缓存、未进 feed（如 {absent[:3]}）")
     path_new = os.path.join(out_dir, "allin-new.xml")
-    with open(path_new, "w", encoding="utf-8") as f:
-        f.write(rss_new)
-    print(f"[allin] 写入 {path_new}（{len(rss_new.encode('utf-8')) / 1024:.0f} KB，{len(new_items)} 条）")
+    _finish_rolling("allin", path_new, rss_new, len(new_items), problems)
     return archive_total, len(new_items)
 
 
