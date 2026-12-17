@@ -1,5 +1,443 @@
 [
  {
+  "id": "2zjsNsweoH4",
+  "title": "为开源 AI 辩护｜与 Clem Delangue 对谈",
+  "channel": "Alex Kantrowitz",
+  "guests": "Clem Delangue",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 2523,
+  "topics": [
+   "开源软件",
+   "人工智能",
+   "AI 安全",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/2zjsNsweoH4/"
+ },
+ {
+  "id": "5jxA7FRxFso",
+  "title": "构建你的第一个 Kiro Crew 应用｜Arundeep Nagaraj 与 Dan Kiuna，AWS",
+  "channel": "AI Engineer",
+  "guests": "Dan Kiuna",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 2238,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/5jxA7FRxFso/"
+ },
+ {
+  "id": "ASQOSHacnS8",
+  "title": "与 Angie Jones 一起构建 AI 智能体",
+  "channel": "The Pragmatic Engineer",
+  "guests": "Angie Jones",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 5019,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "职业发展",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/ASQOSHacnS8/"
+ },
+ {
+  "id": "GJPP6OCKa4U",
+  "title": "Arthur Mensch：谁将控制欧洲的 AI？｜播客｜In Good Company",
+  "channel": "Norges Bank Investment Management",
+  "guests": "Arthur Mensch",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3879,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "开源软件",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/GJPP6OCKa4U/"
+ },
+ {
+  "id": "GYrXuzZLoP4",
+  "title": "11 位 a16z 投资人眼中 AI 最大的机会在哪里",
+  "channel": "a16z",
+  "guests": "Christian Keil、Shangda Xu、Jessica Leão、Lisha Li、Seema Amble、Fabrizio Serafini、Guy Wuollet、Eva Steinman、Joel de la Garza、Owen Colby、Stephenie Zhang",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 1450,
+  "topics": [
+   "人工智能",
+   "机器人与物理 AI",
+   "AI 安全",
+   "生命科学"
+  ],
+  "url": "https://pod-exp.pages.dev/GYrXuzZLoP4/"
+ },
+ {
+  "id": "HP8kG89cHNg",
+  "title": "直播：PQAI 超级直播！Zama、Eigen、Grayscale，以及 ZODL、Arcium 等更多项目",
+  "channel": "The Rollup",
+  "guests": "Arik、Chris、Zach Pandl、Josh Swihart、Sreeram Kannan、Yannik Schrade、Eli Ben-Sasson",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 9186,
+  "topics": [
+   "加密与 Web3",
+   "AI 安全",
+   "金融基础设施",
+   "数学与科学"
+  ],
+  "url": "https://pod-exp.pages.dev/HP8kG89cHNg/"
+ },
+ {
+  "id": "KvA9QByIuf8",
+  "title": "聪明的创始人并不总是赢家——真正重要的是这些",
+  "channel": "How I Invest Podcast",
+  "guests": "Jason Freedman",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3814,
+  "topics": [
+   "创业与经营",
+   "投资",
+   "人生方法"
+  ],
+  "url": "https://pod-exp.pages.dev/KvA9QByIuf8/"
+ },
+ {
+  "id": "LJUTdMoCBTo",
+  "title": "为什么好创意会在公司内部死掉 ｜ Karim Atiyeh，Ramp",
+  "channel": "David Senra",
+  "guests": "Karim Atiyeh",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 4457,
+  "topics": [
+   "创业与经营",
+   "人工智能",
+   "企业软件",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/LJUTdMoCBTo/"
+ },
+ {
+  "id": "N5QsRRvSYSE",
+  "title": "Dan Held：整个行业正在团结起来加固网络（建设者动能）",
+  "channel": "The Rollup",
+  "guests": "Dan Held",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 1506,
+  "topics": [
+   "加密与 Web3",
+   "人工智能",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/N5QsRRvSYSE/"
+ },
+ {
+  "id": "PVT5a9PuYXg",
+  "title": "一门每天赚 270 万美元的生意的营销策略",
+  "channel": "My First Million",
+  "guests": "",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3047,
+  "topics": [
+   "创业与经营",
+   "商业分析",
+   "投资",
+   "人生方法"
+  ],
+  "url": "https://pod-exp.pages.dev/PVT5a9PuYXg/"
+ },
+ {
+  "id": "R6HORd41-78",
+  "title": "前英特尔 CEO：在 AI 竞赛中对中国“保持偏执”｜Future Proof",
+  "channel": "Semafor",
+  "guests": "Pat Gelsinger",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3476,
+  "topics": [
+   "半导体",
+   "人工智能",
+   "地缘政治",
+   "AI 基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/R6HORd41-78/"
+ },
+ {
+  "id": "WE0GM5iKiKU",
+  "title": "80 亿美元风投 Josh Wolfe：“我 25 年没看过电子表格”｜Invested",
+  "channel": "Aleph",
+  "guests": "Josh Wolfe",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3891,
+  "topics": [
+   "投资",
+   "创业与经营",
+   "地缘政治",
+   "人生方法"
+  ],
+  "url": "https://pod-exp.pages.dev/WE0GM5iKiKU/"
+ },
+ {
+  "id": "WbdsbwTC70o",
+  "title": "Patrick 和 John Collison 谈 OpenRouter 与 Stripe 的未来",
+  "channel": "Sources Podcast",
+  "guests": "Patrick Collison、John Collison",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3892,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "AI 基础设施",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/WbdsbwTC70o/"
+ },
+ {
+  "id": "Yk6K9hBuvbE",
+  "title": "为什么主权 AI 不只是一个欧洲想法｜Arthur Mensch（Mistral）",
+  "channel": "Lightspeed",
+  "guests": "Arthur Mensch",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 2753,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "产业科技",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/Yk6K9hBuvbE/"
+ },
+ {
+  "id": "_NJhyxz8joA",
+  "title": "Jim Cramer：撤出英伟达，以及为什么美联储救不了你",
+  "channel": "The Master Investor Podcast with Wilfred Frost",
+  "guests": "Jim Cramer",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3639,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "半导体",
+   "人生方法"
+  ],
+  "url": "https://pod-exp.pages.dev/_NJhyxz8joA/"
+ },
+ {
+  "id": "cvQpGNXe4kw",
+  "title": "Andy Jassy｜亚马逊的 AI 建设、1 万亿美元 AWS、开源、纽约市对阵亚马逊与数据中心之争",
+  "channel": "All-In Podcast",
+  "guests": "Andy Jassy",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3991,
+  "topics": [
+   "AI 基础设施",
+   "人工智能",
+   "云基础设施",
+   "开源软件"
+  ],
+  "url": "https://pod-exp.pages.dev/cvQpGNXe4kw/"
+ },
+ {
+  "id": "eWmMNjZKBiI",
+  "title": "Sequoia 的 Doug Leone 谈他的下一家“怪兽公司”：估值 200 亿美元的 Cyera",
+  "channel": "Sourcery with Molly O'Shea",
+  "guests": "Yotam Segev、Doug Leone",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3690,
+  "topics": [
+   "企业软件",
+   "人工智能",
+   "创业与经营",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/eWmMNjZKBiI/"
+ },
+ {
+  "id": "f_QrAbqCEKQ",
+  "title": "A16Z 的 Martin Casado 从不检查代码",
+  "channel": "Dialectic Podcast with Jackson Dahl",
+  "guests": "Martín Casado",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 7403,
+  "topics": [
+   "AI 基础设施",
+   "投资",
+   "人工智能",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/f_QrAbqCEKQ/"
+ },
+ {
+  "id": "hb_RiVuUIog",
+  "title": "2027 年股市会上涨吗？",
+  "channel": "The Compound",
+  "guests": "",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 1973,
+  "topics": [
+   "投资",
+   "人工智能",
+   "人生方法"
+  ],
+  "url": "https://pod-exp.pages.dev/hb_RiVuUIog/"
+ },
+ {
+  "id": "l0wttfTUcOA",
+  "title": "美联储真有可能让股市崩盘｜Animal Spirits 495",
+  "channel": "The Compound",
+  "guests": "",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 4919,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "人工智能",
+   "消费与文化"
+  ],
+  "url": "https://pod-exp.pages.dev/l0wttfTUcOA/"
+ },
+ {
+  "id": "pB7nTIZsOzk",
+  "title": "Paul Kedrosky：再也没有人相信英伟达的数字了",
+  "channel": "Prof G Markets",
+  "guests": "Paul Kedrosky、Daryl Fairweather",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 2010,
+  "topics": [
+   "投资",
+   "AI 基础设施",
+   "半导体",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/pB7nTIZsOzk/"
+ },
+ {
+  "id": "UooDNcbBXhw",
+  "title": "卡尔·伊坎的衰落必须被研究｜WAYT？",
+  "channel": "The Compound",
+  "guests": "Willie Delwiche",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3917,
+  "topics": [
+   "投资",
+   "AI 基础设施",
+   "宏观经济",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/UooDNcbBXhw/"
+ },
+ {
+  "id": "bQp756z71R0",
+  "title": "我们的 Agents 交付了 6,000 个 PR。现在它们开始构建功能｜Alex Lebedev，PostHog",
+  "channel": "AI Engineer",
+  "guests": "Alex Lebedev",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3505,
+  "topics": [
+   "AI 智能体",
+   "AI 编程",
+   "AI 基础设施",
+   "模型评测"
+  ],
+  "url": "https://pod-exp.pages.dev/bQp756z71R0/"
+ },
+ {
+  "id": "i8eKA2al4zI",
+  "title": "软件工厂与 AI 分子模拟｜Zach Lloyd 与 Tim Duignan｜AM:AM",
+  "channel": "Cognitive Revolution \"How AI Changes Everything\"",
+  "guests": "Zach Lloyd、Tim Duignan",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 10668,
+  "topics": [
+   "人工智能",
+   "AI 编程",
+   "AI 研究",
+   "生命科学"
+  ],
+  "url": "https://pod-exp.pages.dev/i8eKA2al4zI/"
+ },
+ {
+  "id": "jXilOU8l1fE",
+  "title": "ChatGPT 能读懂你的手写笔迹，沃伦·巴菲特的 1,600 亿美元遗嘱，游戏工作室禁用 AI",
+  "channel": "threadguy",
+  "guests": "",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 1832,
+  "topics": [
+   "人工智能",
+   "交易",
+   "创作者经济",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/jXilOU8l1fE/"
+ },
+ {
+  "id": "zPQ_tOXu-bw",
+  "title": "OpenAI 凭借 GPT-6.3 Astra 发起反击、AI 的软国有化，以及 Vance 拒绝 UBI｜EP #322",
+  "channel": "Peter H. Diamandis",
+  "guests": "Emad Mostaque",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 7980,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "未来社会",
+   "机器人与物理 AI"
+  ],
+  "url": "https://pod-exp.pages.dev/zPQ_tOXu-bw/"
+ },
+ {
   "id": "1VSE7szTivg",
   "title": "Alan Waxman 谈电力、芯片，以及 AI 繁荣背后的资本",
   "channel": "a16z",

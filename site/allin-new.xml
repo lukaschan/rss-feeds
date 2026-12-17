@@ -5,9 +5,24 @@
 <link>https://allin.qiaomu.ai/</link>
 <description>All-In 播客每日新增中文精读（自建 RSS）：存档冻结后新发表的文章，每篇带封面图与中文精读全文，文末附原节目视频链接；冻结前的全部文章见 allin.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 16 Dec 2026 09:53:13 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 02:31:24 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://rss-feeds-8x2.pages.dev/allin-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon &amp; the Data Center Fight</title>
+<link>https://allin.qiaomu.ai/ep/andy-jassy-amazons-ai-buildout-1t-aws/</link>
+<guid isPermaLink="true">https://allin.qiaomu.ai/ep/andy-jassy-amazons-ai-buildout-1t-aws/</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+<category>All-In</category>
+<description>Why does Andy Jassy think nearly every application must be rebuilt for AI agents? Amazon’s CEO lays out how smaller teams are changing software develo 含官方音频、视频与英文文稿。</description>
+<enclosure url="https://allin.qiaomu.ai/og/andy-jassy-amazons-ai-buildout-1t-aws.jpg" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://allin.qiaomu.ai/og/andy-jassy-amazons-ai-buildout-1t-aws.jpg" alt="" /></p>
+<p><em>2026-12-16</em></p>
+<p>Why does Andy Jassy think nearly every application must be rebuilt for AI agents? Amazon’s CEO lays out how smaller teams are changing software develo 含官方音频、视频与英文文稿。</p>
+<p>本期站方暂未提供中文精读（无 Markdown 版），以下为本期简介；可通过文末链接观看原节目视频，或打开中文精读网页版查看。</p>
+<hr />
+<p>原节目视频（YouTube）：<a href="https://www.youtube.com/watch?v=cvQpGNXe4kw">https://www.youtube.com/watch?v=cvQpGNXe4kw</a><br />中文精读网页版：<a href="https://allin.qiaomu.ai/ep/andy-jassy-amazons-ai-buildout-1t-aws/">https://allin.qiaomu.ai/ep/andy-jassy-amazons-ai-buildout-1t-aws/</a></p>]]></content:encoded>
+</item>
 <item>
 <title>E300 Anthropic Captures Washington, Regulatory Panic, Open Source Targeted, Fed Hikes, Recession Risk</title>
 <link>https://allin.qiaomu.ai/ep/e300/</link>
