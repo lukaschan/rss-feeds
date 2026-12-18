@@ -1,5 +1,341 @@
 [
  {
+  "id": "1MBBvIXVrUQ",
+  "title": "算力现状：Neocloud、GPU 交易与推理｜对话 Sail CEO Neil Movva",
+  "channel": "Unsupervised Learning: With Jacob Effron",
+  "guests": "Neil Movva",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 4103,
+  "topics": [
+   "AI 基础设施",
+   "半导体",
+   "云基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/1MBBvIXVrUQ/"
+ },
+ {
+  "id": "1pQB1MgcNt8",
+  "title": "AI 泡沫正在破裂（而这也许是个好消息）",
+  "channel": "Prof G Markets",
+  "guests": "John Foley、Jonathan Kanter",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 2289,
+  "topics": [
+   "人工智能",
+   "AI 基础设施",
+   "AI 安全",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/1pQB1MgcNt8/"
+ },
+ {
+  "id": "2AP6Cdi0Csk",
+  "title": "🔬 面向生物学的 GPU——Dyno Therapeutics 的 Adrian Veres 与 Sam Sinai",
+  "channel": "Latent Space",
+  "guests": "Adrian Veres、Sam Sinai",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 6944,
+  "topics": [
+   "生命科学",
+   "人工智能",
+   "AI 研究",
+   "AI 智能体"
+  ],
+  "url": "https://pod-exp.pages.dev/2AP6Cdi0Csk/"
+ },
+ {
+  "id": "3lLpaKWWtYQ",
+  "title": "为什么风险投资可能仍然规模太小",
+  "channel": "a16z",
+  "guests": "Brian Borton",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 3141,
+  "topics": [
+   "投资",
+   "人工智能",
+   "创业与经营",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/3lLpaKWWtYQ/"
+ },
+ {
+  "id": "3lwHdrqYU1E",
+  "title": "前 HRT 量化从业者：你做的每个决定都是一场押注",
+  "channel": "Odds on Open",
+  "guests": "Ian Chen",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 4032,
+  "topics": [
+   "量化投资",
+   "交易",
+   "创业与经营",
+   "加密与 Web3"
+  ],
+  "url": "https://pod-exp.pages.dev/3lwHdrqYU1E/"
+ },
+ {
+  "id": "9Yf9PYc6fx4",
+  "title": "AI 行业正在迎来一个 Muse 时刻｜The Vergecast",
+  "channel": "The Verge",
+  "guests": "Hayden Field",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 2602,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "产品",
+   "AI 编程"
+  ],
+  "url": "https://pod-exp.pages.dev/9Yf9PYc6fx4/"
+ },
+ {
+  "id": "AF6tK8dZGUM",
+  "title": "比特币拟议中的后量子升级",
+  "channel": "ARK Invest",
+  "guests": "Cathie Wood、Brett Winton、David Puell、Adam Back、Neha Narula、Mike Schmidt、Ryan Gentry",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 4069,
+  "topics": [
+   "加密与 Web3",
+   "AI 安全",
+   "开源软件",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/AF6tK8dZGUM/"
+ },
+ {
+  "id": "Iwz8DRbwtR8",
+  "title": "加密货币亿万富翁 Justin Sun：“我除了加密货币，什么都不持有！”为什么其他东西都不值得买｜E199",
+  "channel": "When Shift Happens",
+  "guests": "Justin Sun",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 4548,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "人工智能",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/Iwz8DRbwtR8/"
+ },
+ {
+  "id": "LRourRu_HmI",
+  "title": "Onramp Bitcoin 的 Jackson Mikalic 与 Brian Cubellis ｜ theCUBE + NYSE Wired：加密拓荒者",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Brian Cubellis、Jackson Mikalic",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 1375,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/LRourRu_HmI/"
+ },
+ {
+  "id": "OVu4n60uXUY",
+  "title": "Sal Khan 谈人工智能时代学习的演进",
+  "channel": "Goldman Sachs",
+  "guests": "Sal Khan",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 1562,
+  "topics": [
+   "人工智能",
+   "未来社会",
+   "职业发展"
+  ],
+  "url": "https://pod-exp.pages.dev/OVu4n60uXUY/"
+ },
+ {
+  "id": "SX1e13JPYvA",
+  "title": "智能体工程的现状——Harrison Chase 与 Julia Schottenstein，LangChain",
+  "channel": "Latent Space",
+  "guests": "Harrison Chase、Julia Schottenstein",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 4791,
+  "topics": [
+   "AI 智能体",
+   "AI 基础设施",
+   "企业软件",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/SX1e13JPYvA/"
+ },
+ {
+  "id": "_iGEKQe2-Pw",
+  "title": "Nate Smolenski，Qualys｜CyberSHIFT 播客",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Nate Smolenski",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 1814,
+  "topics": [
+   "AI 智能体",
+   "AI 安全",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/_iGEKQe2-Pw/"
+ },
+ {
+  "id": "iCjXAZuK9Zk",
+  "title": "AI 破解了黎曼猜想。但它真的能发明吗？｜Kenneth Stanley（前 OpenAI）",
+  "channel": "The MAD Podcast with Matt Turck",
+  "guests": "Kenneth Stanley",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 3876,
+  "topics": [
+   "AI 研究",
+   "人工智能",
+   "数学与科学",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/iCjXAZuK9Zk/"
+ },
+ {
+  "id": "kH-BzY0UL50",
+  "title": "从 Xbox 到利物浦：下一场数字革命｜Peter Moore 在伦敦 Breakpoint 2026",
+  "channel": "Real Vision",
+  "guests": "Peter Moore",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 1865,
+  "topics": [
+   "产业科技",
+   "消费与文化",
+   "加密与 Web3",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/kH-BzY0UL50/"
+ },
+ {
+  "id": "knQjQi1Lalk",
+  "title": "能动性、AI 与问责：Black Hat Europe 2026 现场特别节目",
+  "channel": "Black Hat",
+  "guests": "Jeff Moss、Joe Fitzpatrick、James Forshaw、Leigh Anne Galloway",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 6676,
+  "topics": [
+   "AI 智能体",
+   "AI 安全",
+   "AI 编程",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/knQjQi1Lalk/"
+ },
+ {
+  "id": "l3FJZzTTXl0",
+  "title": "与 Hannah Fry 一起回顾 2026 年的 AI",
+  "channel": "Google DeepMind",
+  "guests": "Koray Kavukcuoglu、Nenad Tomašev、Neel Nanda、Zoubin Ghahramani、Kim Stachenfeld、Maria Eckstein、Alex Imas、Jeremy Ratcliff、Pushmeet Kohli、Peter Battaglia、Žiga Avsec、Adam Gayoso",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 1784,
+  "topics": [
+   "人工智能",
+   "AI 研究",
+   "AI 安全",
+   "生命科学"
+  ],
+  "url": "https://pod-exp.pages.dev/l3FJZzTTXl0/"
+ },
+ {
+  "id": "mWmSEsssR9Y",
+  "title": "2027 年 AI 的下一步是什么？递归自我改进（RSI）、生物学、机器人与网络安全",
+  "channel": "No Priors: AI, Machine Learning, Tech, & Startups",
+  "guests": "",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 1687,
+  "topics": [
+   "人工智能",
+   "生命科学",
+   "机器人与物理 AI",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/mWmSEsssR9Y/"
+ },
+ {
+  "id": "twwbpWMRvv8",
+  "title": "Meta 封杀 Instinct：谁能赢得智能体之战｜比特币暴跌与网络安全股飙升",
+  "channel": "20VC with Harry Stebbings",
+  "guests": "Jason Lemkin、Rory O'Driscoll",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 4982,
+  "topics": [
+   "AI 智能体",
+   "投资",
+   "AI 安全",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/twwbpWMRvv8/"
+ },
+ {
+  "id": "xm8Z-S9QX1c",
+  "title": "2027 年预测：AI 破解物理学、量子计算完了，比特币冲上 20 万美元｜EP #323",
+  "channel": "Peter H. Diamandis",
+  "guests": "Dave Blundin、Salim Ismail、Alexander Wissner-Gross、Emad Mostaque",
+  "published": "2026-12-17",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 6297,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "机器人与物理 AI",
+   "数学与科学"
+  ],
+  "url": "https://pod-exp.pages.dev/xm8Z-S9QX1c/"
+ },
+ {
+  "id": "_VHhIA2KYcg",
+  "title": "Anthropic 困境、AI 炒作 vs 加密货币，以及为什么乐趣不再负担得起",
+  "channel": "threadguy",
+  "guests": "",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-18",
+  "updatedAt": "2026-12-18",
+  "duration": 1513,
+  "topics": [
+   "人工智能",
+   "消费与文化",
+   "加密与 Web3",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/_VHhIA2KYcg/"
+ },
+ {
   "id": "2zjsNsweoH4",
   "title": "为开源 AI 辩护｜与 Clem Delangue 对谈",
   "channel": "Alex Kantrowitz",
@@ -31,6 +367,22 @@
    "AI 基础设施"
   ],
   "url": "https://pod-exp.pages.dev/5jxA7FRxFso/"
+ },
+ {
+  "id": "6PahuiibTkk",
+  "title": "Artificial Lawyer 访谈：OpenAI + Jason Boehmig 谈 Astra for Law",
+  "channel": "Artificial Lawyer",
+  "guests": "Jason Boehmig",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3382,
+  "topics": [
+   "人工智能",
+   "企业软件",
+   "AI 智能体"
+  ],
+  "url": "https://pod-exp.pages.dev/6PahuiibTkk/"
  },
  {
   "id": "ASQOSHacnS8",
@@ -184,6 +536,23 @@
   "url": "https://pod-exp.pages.dev/R6HORd41-78/"
  },
  {
+  "id": "TPcwtzkutMI",
+  "title": "第 029 集：《星球大战》还是《星际迷航》？Pippa Malmgren 博士谈全球经济的未来",
+  "channel": "Thematic Markets",
+  "guests": "Pippa Malmgren",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 4409,
+  "topics": [
+   "地缘政治",
+   "宏观经济",
+   "金融基础设施",
+   "加密与 Web3"
+  ],
+  "url": "https://pod-exp.pages.dev/TPcwtzkutMI/"
+ },
+ {
   "id": "WE0GM5iKiKU",
   "title": "80 亿美元风投 Josh Wolfe：“我 25 年没看过电子表格”｜Invested",
   "channel": "Aleph",
@@ -252,6 +621,23 @@
   "url": "https://pod-exp.pages.dev/_NJhyxz8joA/"
  },
  {
+  "id": "b05bPKOUarc",
+  "title": "vFunction 谈缩小遗留应用与 AI 就绪度之间的差距｜AppDevANGLE",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Amir Rapson",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 1233,
+  "topics": [
+   "企业软件",
+   "AI 编程",
+   "AI 安全",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/b05bPKOUarc/"
+ },
+ {
   "id": "cvQpGNXe4kw",
   "title": "Andy Jassy｜亚马逊的 AI 建设、1 万亿美元 AWS、开源、纽约市对阵亚马逊与数据中心之争",
   "channel": "All-In Podcast",
@@ -267,6 +653,23 @@
    "开源软件"
   ],
   "url": "https://pod-exp.pages.dev/cvQpGNXe4kw/"
+ },
+ {
+  "id": "dsQRCjBrAbI",
+  "title": "你真的想跟你的电脑说话吗？｜The Vergecast",
+  "channel": "The Verge",
+  "guests": "Travis Larchuk",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 2179,
+  "topics": [
+   "AI 智能体",
+   "产品",
+   "AI 安全",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/dsQRCjBrAbI/"
  },
  {
   "id": "eWmMNjZKBiI",
@@ -301,6 +704,22 @@
    "创业与经营"
   ],
   "url": "https://pod-exp.pages.dev/f_QrAbqCEKQ/"
+ },
+ {
+  "id": "fkp3E0nfYWc",
+  "title": "540 多位 YC 校友，一只基金：48 小时内给出是或否｜Pioneer Fund 的 Jason Gray",
+  "channel": "Deeptech Decoded with Nihal Kurth",
+  "guests": "Jason Gray",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 5584,
+  "topics": [
+   "创业与经营",
+   "投资",
+   "产业科技"
+  ],
+  "url": "https://pod-exp.pages.dev/fkp3E0nfYWc/"
  },
  {
   "id": "hb_RiVuUIog",
@@ -353,6 +772,89 @@
   "url": "https://pod-exp.pages.dev/pB7nTIZsOzk/"
  },
  {
+  "id": "q1nro25M6wI",
+  "title": "卖芯片、开放模型、再战Office：亚马逊云科技的AI新生意｜探展re:Invent 2026",
+  "channel": "硅谷101",
+  "guests": "苏煜、Carolin Zhou、Cameron Curtis、Lane Peng",
+  "published": "2026-12-16",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 2560,
+  "topics": [
+   "AI 基础设施",
+   "人工智能",
+   "半导体",
+   "AI 智能体"
+  ],
+  "url": "https://pod-exp.pages.dev/q1nro25M6wI/"
+ },
+ {
+  "id": "59evSWWrDdM",
+  "title": "Xebia 的 Preetpal Singh 与 Joris Conijn ｜ AWS re:Invent 2026 回顾",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Preetpal Singh、Joris Conijn",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 1718,
+  "topics": [
+   "AI 智能体",
+   "企业软件",
+   "云基础设施",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/59evSWWrDdM/"
+ },
+ {
+  "id": "KDB5QoP3V3Q",
+  "title": "跳伞进入海湖庄园、Warren Buffett 的遗嘱、Chipotle 翻车、偷牛风波",
+  "channel": "TBPN",
+  "guests": "Blake Scholl、Ronnie Chatterji、Dan Lahav、Kris Beevers、Tuhin Srivastava、Eric Ho、Philip Zhu",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 8359,
+  "topics": [
+   "人工智能",
+   "AI 安全",
+   "AI 基础设施",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/KDB5QoP3V3Q/"
+ },
+ {
+  "id": "KId6zAjriE8",
+  "title": "2027 年 AI 电力展望",
+  "channel": "Latitude Media",
+  "guests": "Maeve Allsup、Nick Zenkin",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3859,
+  "topics": [
+   "AI 基础设施",
+   "能源与电网",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/KId6zAjriE8/"
+ },
+ {
+  "id": "KarM3PougCk",
+  "title": "Rick Hegberg 与 Dan Berg（Liqid）｜theCUBE + NYSE Wired：AI 工厂",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Rick Hegberg、Dan Berg",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 1518,
+  "topics": [
+   "AI 基础设施",
+   "人工智能",
+   "云基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/KarM3PougCk/"
+ },
+ {
   "id": "UooDNcbBXhw",
   "title": "卡尔·伊坎的衰落必须被研究｜WAYT？",
   "channel": "The Compound",
@@ -385,6 +887,23 @@
    "模型评测"
   ],
   "url": "https://pod-exp.pages.dev/bQp756z71R0/"
+ },
+ {
+  "id": "c5spLyF5wXg",
+  "title": "Walter Isaacson 炉边对谈：驾驭 AI 革命",
+  "channel": "Connolly Alexander Institute for Data Science",
+  "guests": "Walter Isaacson、学生",
+  "published": "2026-12-15",
+  "addedAt": "2026-12-17",
+  "updatedAt": "2026-12-17",
+  "duration": 3341,
+  "topics": [
+   "人工智能",
+   "AI 安全",
+   "AI 智能体",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/c5spLyF5wXg/"
  },
  {
   "id": "i8eKA2al4zI",
