@@ -5,9 +5,23 @@
 <link>https://allin.qiaomu.ai/</link>
 <description>All-In 播客每日新增中文精读（自建 RSS）：存档冻结后新发表的文章，每篇带封面图与中文精读全文，文末附原节目视频链接；冻结前的全部文章见 allin.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 01:30:36 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 05:49:52 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
-<atom:link href="https://rss-feeds-8x2.pages.dev/allin-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>E301 Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will</title>
+<link>https://allin.qiaomu.ai/ep/e301/</link>
+<guid isPermaLink="true">https://allin.qiaomu.ai/ep/e301/</guid>
+<pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+<category>All-In</category>
+<description>Howard Lutnick’s Senate hearing puts the presumption of guilt under the microscope, as the besties examine his detailed rebuttal to export-control and 含官方音频、视频与英文文稿。</description>
+<enclosure url="https://allin.qiaomu.ai/og/e301.jpg" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://allin.qiaomu.ai/og/e301.jpg" alt="" /></p>
+<p><em>2026-12-19</em></p>
+<p>Howard Lutnick’s Senate hearing puts the presumption of guilt under the microscope, as the besties examine his detailed rebuttal to export-control and 含官方音频、视频与英文文稿。</p>
+<p>本期站方暂未提供中文精读（无 Markdown 版），以下为本期简介；可通过文末链接观看原节目视频，或打开中文精读网页版查看。</p>
+<hr />
+<p>原节目视频（YouTube）：<a href="https://www.youtube.com/watch?v=5MY_uE3aTmk">https://www.youtube.com/watch?v=5MY_uE3aTmk</a><br />中文精读网页版：<a href="https://allin.qiaomu.ai/ep/e301/">https://allin.qiaomu.ai/ep/e301/</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Andy Jassy: Amazon's AI Buildout, $1T AWS, Open Source, NYC vs Amazon &amp; the Data Center Fight</title>
 <link>https://allin.qiaomu.ai/ep/andy-jassy-amazons-ai-buildout-1t-aws/</link>
