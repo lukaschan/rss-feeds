@@ -1,5 +1,65 @@
 [
  {
+  "slug": "valley101-2026-12-20-e265-ai",
+  "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+  "title_alt": "E265 | A Week at 10x AI Speed: SkyDive, Astra 6.3, and the Vertical Models Getting Swallowed",
+  "show_id": "valley101",
+  "show": "硅谷101",
+  "lang": "ZH",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T23:00:00+00:00",
+  "duration_min": 91,
+  "url": "https://bidclub.ai/e/valley101-2026-12-20-e265-ai"
+ },
+ {
+  "slug": "507-anthropic-claude-claude-code-ai-agents-futur",
+  "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+  "title_alt": "Anthropic、Claude、Claude Code、AI 智能体与编程的未来 | Lex Fridman Podcast #507",
+  "show_id": "lex",
+  "show": "Lex Fridman Podcast",
+  "lang": "EN",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T22:41:25+00:00",
+  "duration_min": 160,
+  "url": "https://bidclub.ai/e/507-anthropic-claude-claude-code-ai-agents-futur"
+ },
+ {
+  "slug": "shizilukou-2026-12-20-ai-10",
+  "title": "【年终复盘⑤】AI带给我的10个Aha Moments｜许华哲的2026：破壳创业第一年，物理 AI 与人的底层 DNA",
+  "title_alt": "[Year-End Review ⑤] 10 Aha Moments AI Has Given Me | Xu Huazhe’s 2026: Year One of Building Poke, Physical AI and the Fundamental DNA of Humans",
+  "show_id": "shizilukou",
+  "show": "十字路口Crossing",
+  "lang": "ZH",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T16:59:21+00:00",
+  "duration_min": 69,
+  "url": "https://bidclub.ai/e/shizilukou-2026-12-20-ai-10"
+ },
+ {
+  "slug": "inside-mind-mrbeast",
+  "title": "Inside the Mind of MrBeast",
+  "title_alt": "走进 MrBeast 的内心世界",
+  "show_id": "davidsenra",
+  "show": "David Senra",
+  "lang": "EN",
+  "date": "2026-12-20",
+  "published_at": "2026-12-20T13:00:04+00:00",
+  "duration_min": 72,
+  "url": "https://bidclub.ai/e/inside-mind-mrbeast"
+ },
+ {
+  "slug": "why-pre-seed-funds-don-t-make-sense-are-bs-missi",
+  "title": "Why Pre-Seed Funds Don't Make Sense and Are BS | Missing Etched and Hugging Face | Ed Lando",
+  "title_alt": "为什么 Pre-Seed 基金说不通、纯属扯淡｜错过 Etched 和 Hugging Face｜Ed Lando",
+  "show_id": "20vc",
+  "show": "20VC",
+  "lang": "EN",
+  "date": "2026-12-19",
+  "published_at": "2026-12-19T15:00:04+00:00",
+  "duration_min": 78,
+  "url": "https://bidclub.ai/e/why-pre-seed-funds-don-t-make-sense-are-bs-missi"
+ },
+ {
   "slug": "20vc-10-investing-lessons-from-1-000-angel-inves",
   "title": "20VC: 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense and Are BS | Missing Etched and Hugging Face and How it Changed Me as an Investor with Ed Lando",
   "title_alt": "20VC：从1,000笔天使投资中总结的10条投资经验｜为什么种子前基金不成立、纯属胡扯｜错过 Etched 和 Hugging Face，以及这如何改变了我作为投资人——Ed Lando",

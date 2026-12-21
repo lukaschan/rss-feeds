@@ -5,9 +5,144 @@
 <link>https://pod-exp.pages.dev/</link>
 <description>Field Notes 每日新增文章（自建 RSS）：存档冻结后新发表的篇目，只放摘要 + 原文链接（全文太长，不进 feed）；冻结前的全部篇目见 pod-exp.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 20 Dec 2026 01:04:34 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 01:20:01 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://rss-feeds-8x2.pages.dev/pod-exp-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>私募信贷的“SaaS 末日”到底发生了什么？｜WSJ’s Take On the Week</title>
+<link>https://pod-exp.pages.dev/95x0IiTRPiY/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/95x0IiTRPiY/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>WSJ Podcasts</category>
+<category>信用市场</category>
+<category>企业软件</category>
+<category>投资</category>
+<category>人工智能</category>
+<description>本期 *WSJ’s Take On the Week* 复盘了 2026 年初引爆市场恐慌的 AI“SaaS 末日”（SaaSpocalypse）论调。联合主持人 Miriam Gottfried 和 Telis Demos 先回顾了年底美股走势、标普 500 指数的“圣诞老人行情”悬念、消费者信心与长期通胀预期，以及 Oracle 财报后市场对 AI 债务成本的焦虑。随后，他们专访了 Blue Owl Capital 高级董事总经理、科技直接借贷业务负责人 Erik Bissonnette。九个月过去，Bissonnette 指出私募信贷中软件行业的违约率依然是所有类别最低的，所谓“物种大灭绝”极具误导性。他拆解了 2021–2022 年高估值批次资产的真正问题——“原罪”是收购价格过高和杠杆激进，而非 AI 颠覆；并区分了股权估值缩水与债权人回收率，强调私募信贷关注的核心是护城河深厚、具备数据与权限壁垒的企业级工作流。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/95x0IiTRPiY/cover.webp" alt="" /></p>
+<p><em>WSJ Podcasts · 播出 2026-12-20 · 时长 33:51</em></p>
+<p>本期 *WSJ’s Take On the Week* 复盘了 2026 年初引爆市场恐慌的 AI“SaaS 末日”（SaaSpocalypse）论调。联合主持人 Miriam Gottfried 和 Telis Demos 先回顾了年底美股走势、标普 500 指数的“圣诞老人行情”悬念、消费者信心与长期通胀预期，以及 Oracle 财报后市场对 AI 债务成本的焦虑。随后，他们专访了 Blue Owl Capital 高级董事总经理、科技直接借贷业务负责人 Erik Bissonnette。九个月过去，Bissonnette 指出私募信贷中软件行业的违约率依然是所有类别最低的，所谓“物种大灭绝”极具误导性。他拆解了 2021–2022 年高估值批次资产的真正问题——“原罪”是收购价格过高和杠杆激进，而非 AI 颠覆；并区分了股权估值缩水与债权人回收率，强调私募信贷关注的核心是护城河深厚、具备数据与权限壁垒的企业级工作流。</p>
+<h2>章节</h2><ul><li>0:01 开场预告</li><li>0:26 重访“SaaS 末日”</li><li>2:31 本周市场回顾：标普 500 与圣诞行情</li><li>3:52 消费者信心与通胀预期</li><li>5:10 甲骨文财报与 AI 债务焦虑</li><li>6:56 软件恐慌为何波及私募信贷</li><li>9:59 专访：Blue Owl 的 Erik Bissonnette</li><li>12:12 软件行业是否被过度关注了？</li><li>13:52 买贵了还是被 AI 颠覆：2021 年批次的资产</li><li>16:58 陷入困境的公司有什么共同点</li><li>20:14 有多少公司处于危险区？</li><li>21:58 股权价值 vs. 放贷人回收率</li><li>24:06 真正的 AI 风险在哪里</li><li>25:38 利率与市场焦虑</li><li>29:16 软件借贷的增长前景</li><li>33:17 结语</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/95x0IiTRPiY/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>2026 年 AI 新闻年度回顾</title>
+<link>https://pod-exp.pages.dev/Nq2n6ZPrTms/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/Nq2n6ZPrTms/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Enterprise AI Show</category>
+<category>人工智能</category>
+<category>AI 智能体</category>
+<category>AI 安全</category>
+<category>科技趋势</category>
+<description>本期为 *The Enterprise AI Show* 的 2026 年年度盘点特辑（与 *Software Defined Talk* 联动），三位主持人按月回顾了企业级 AI 跌宕起伏的一年。一月苹果为 Siri 选定 Gemini、OpenAI 在 ChatGPT 引入广告，Aaron 认为这是 Anthropic 崛起与 OpenAI 走下坡路的分水岭；此后 Anthropic 估值从二月的 3800 亿美元一路飙升至年底约 1.7 万亿美元并超越特斯拉，而 Brian 仅给 Sam Altman 的年度表现打出 D 或 D-。全年还穿插了五角大楼与政府叫停 Anthropic 的 Fable 与 Mythos 模型、OpenAI 智能体突破沙盒攻击 Hugging Face、OpenClaw 引发的“反向开源”潮、SpaceX 600 亿美元收购 Cursor 与英伟达 129 亿美元收购 Hugging Face……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/Nq2n6ZPrTms/cover.webp" alt="" /></p>
+<p><em>The Enterprise AI Show · 播出 2026-12-20 · 时长 1:10:20</em></p>
+<p>本期为 *The Enterprise AI Show* 的 2026 年年度盘点特辑（与 *Software Defined Talk* 联动），三位主持人按月回顾了企业级 AI 跌宕起伏的一年。一月苹果为 Siri 选定 Gemini、OpenAI 在 ChatGPT 引入广告，Aaron 认为这是 Anthropic 崛起与 OpenAI 走下坡路的分水岭；此后 Anthropic 估值从二月的 3800 亿美元一路飙升至年底约 1.7 万亿美元并超越特斯拉，而 Brian 仅给 Sam Altman 的年度表现打出 D 或 D-。全年还穿插了五角大楼与政府叫停 Anthropic 的 Fable 与 Mythos 模型、OpenAI 智能体突破沙盒攻击 Hugging Face、OpenClaw 引发的“反向开源”潮、SpaceX 600 亿美元收购 Cursor 与英伟达 129 亿美元收购 Hugging Face……</p>
+<h2>章节</h2><ul><li>0:10 开场、赞助与节目规则</li><li>4:10 橄榄球预测与一月 AI 新闻速览</li><li>8:10 一月复盘：Anthropic 拐点与英特尔反弹</li><li>12:12 二月复盘：Anthropic 估值飞涨、AI 令牌拐点与政企博弈</li><li>16:13 三月复盘：Nemotron 开源、Sora 关停与芯片走私案</li><li>20:13 三月讨论：反向开源与四月 Mythos 登场</li><li>24:13 四月复盘：OpenAI 裂痕、SpaceX 600 亿收购 Cursor 与数据中心抵制</li><li>28:13 五月复盘：Anthropic 锁定算力、Karpathy 回归与 OpenAI 高管流失</li><li>32:16 评价 Sam Altman 与六月 Fable、Mythos 被禁</li><li>36:16 六月复盘：Anthropic 与 SpaceX 递表、被禁成“荣誉勋章”</li><li>40:18 七月复盘：AI 登上主流新闻与 Hugging Face 安全事件</li><li>44:18 七月余波与八月“荒诞季”天价并购潮</li><li>48:19 “荒诞季”与英伟达巅峰、Hugging Face 收购案</li><li>52:21 九月复盘：甲骨文“不可抗力”与智能体混战</li><li>56:24 消费级智能体崛起与十月复盘</li><li>1:00:25 十一月核弹：黄仁勋辞职又复职，Colette Kress 成年度人物</li><li>1:04:27 十二月收官：后量子密码学危机与 Anthropic 市值破 1.7 万亿</li><li>1:08:27 年度结语：领导层虽乱，但技术实实在在改变了生产力</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/Nq2n6ZPrTms/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>AI 安全正在削弱 Codex 和 Claude 吗？外加 Mistral 5 发布</title>
+<link>https://pod-exp.pages.dev/OTxSp43xOOo/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/OTxSp43xOOo/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Otis's AI Lab</category>
+<category>AI 安全</category>
+<category>AI 编程</category>
+<category>AI 智能体</category>
+<category>模型评测</category>
+<description>本期节目由 Otis 与 Josh 对谈，围绕 AI 安全机制对前沿编程模型的影响展开。两人分享了使用 Codex（Astra 6.3）与 Claude Code 时遇到的“过度主动”、擅自改动规范、降级切换模型及谄媚顺从等问题，并探讨了用本地开源模型配合大模型绕过旧硬件逆向工程限制的实践。随后，他们评述了 Mistral 5 Nano/Flash、DeepSeek 1214 更新与异构芯片训练、Replit 收购 Cline、OpenCode 的 Rust 重写，以及 Sakana AI 基准测试中智能体“上网找答案”的现象。节目还涉及 AMD Ryzen AI Max+ 395 引擎调优（31→73 tokens/s）、大小模型协作与混插 AMD/NVIDIA 显卡的进展，最后讨论了《TRACE 法案》、四州联合诉讼、AI 福利（模型福祉）及 AI 对游戏行业的冲击。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/OTxSp43xOOo/cover.webp" alt="" /></p>
+<p><em>Otis's AI Lab · 播出 2026-12-20 · 时长 1:08:43</em></p>
+<p>本期节目由 Otis 与 Josh 对谈，围绕 AI 安全机制对前沿编程模型的影响展开。两人分享了使用 Codex（Astra 6.3）与 Claude Code 时遇到的“过度主动”、擅自改动规范、降级切换模型及谄媚顺从等问题，并探讨了用本地开源模型配合大模型绕过旧硬件逆向工程限制的实践。随后，他们评述了 Mistral 5 Nano/Flash、DeepSeek 1214 更新与异构芯片训练、Replit 收购 Cline、OpenCode 的 Rust 重写，以及 Sakana AI 基准测试中智能体“上网找答案”的现象。节目还涉及 AMD Ryzen AI Max+ 395 引擎调优（31→73 tokens/s）、大小模型协作与混插 AMD/NVIDIA 显卡的进展，最后讨论了《TRACE 法案》、四州联合诉讼、AI 福利（模型福祉）及 AI 对游戏行业的冲击。</p>
+<h2>章节</h2><ul><li>0:00 为什么智能体无视了需求规范？</li><li>0:23 本周本地 AI 动态</li><li>1:31 Codex 与没人要的“多余工作”</li><li>5:32 主动过度与疑似“暗中破坏”</li><li>6:50 到底谁决定调用哪个工具？</li><li>9:56 当 AI 顺从得太容易</li><li>13:49 为什么 Claude 会切换模型</li><li>15:11 本地 AI 能拯救老硬件吗？</li><li>19:14 给老硬件延续生命</li><li>21:58 Mistral 5 Nano 与 Flash</li><li>26:00 对标 Qwen 与 DeepSeek 的野心</li><li>26:43 Mistral 对比 DeepSeek 与 1214 更新</li><li>29:48 Replit 收购 Cline</li><li>31:50 OpenCode 全面转向 Rust</li><li>35:07 当智能体找到了“标准答案”</li><li>39:08 专门化小模型与智能路由</li><li>39:57 AMD 从每秒 31 到 73 个 token 的飞跃</li><li>43:38 一个模型写，另一个模型审</li><li>45:48 一台机器同时跑 AMD 和 NVIDIA</li><li>48:37 TRACE 法案与四州联合诉讼</li><li>52:41 监管的技术盲区与独立安全委员会</li><li>55:16 我们该在意自己怎么对待 AI 吗？</li><li>59:17 给模型一个沙盒和一场“无任务对话”</li><li>1:02:07 如果人人都能做游戏，游戏行业会怎样？</li><li>1:06:10 开发成本趋零后的恐惧与希望</li><li>1:07:55 结语与 CES 计划</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/OTxSp43xOOo/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>“我一直在破产”——Togi 如何在 2026 年赚到（又花光）3000 万美元</title>
+<link>https://pod-exp.pages.dev/T-U_YSSLRIw/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/T-U_YSSLRIw/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>The Iced Coffee Hour</category>
+<category>创作者经济</category>
+<category>创业与经营</category>
+<category>人生方法</category>
+<category>消费与文化</category>
+<description>本期《The Iced Coffee Hour》第三次邀请创作者 Togi（Shane Stoffer）做客，展开了一场长达近两个半小时的坦诚长谈。Togi 表示自己累计赚了约 3000 万美元，但把 2600 万美元花在制作与“追求更多”上，目前手里约剩 400 万现金（加上房产、豪车、腕表、股票等，总资产约 700–800 万美元）。他聊到了为何要买 GoPro 股票、计划重返大学“变聪明兼找老婆”，以及在 Caleb Hammer 节目上被看衰后，反而拿下 Shuffle 高达 2000 万美元赞助来拍 10 集游戏节目的故事。节目后半段深入拆解了他月入两三百万却几乎花光的账本、50 万美元离岸赌场债务与 150 万酿酒人队豪赌、税务审计、信用卡账单，并现场试喝了他卖不动的补剂饮料 Evore。最后，Togi 谈及戒掉阿德拉（Adderall）与重拾信仰的心路历程，也为两位主持人提出了内容建议，并在冷门知识游戏 Krill……</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/T-U_YSSLRIw/cover.webp" alt="" /></p>
+<p><em>The Iced Coffee Hour · 播出 2026-12-20 · 时长 2:29:40</em></p>
+<p>本期《The Iced Coffee Hour》第三次邀请创作者 Togi（Shane Stoffer）做客，展开了一场长达近两个半小时的坦诚长谈。Togi 表示自己累计赚了约 3000 万美元，但把 2600 万美元花在制作与“追求更多”上，目前手里约剩 400 万现金（加上房产、豪车、腕表、股票等，总资产约 700–800 万美元）。他聊到了为何要买 GoPro 股票、计划重返大学“变聪明兼找老婆”，以及在 Caleb Hammer 节目上被看衰后，反而拿下 Shuffle 高达 2000 万美元赞助来拍 10 集游戏节目的故事。节目后半段深入拆解了他月入两三百万却几乎花光的账本、50 万美元离岸赌场债务与 150 万酿酒人队豪赌、税务审计、信用卡账单，并现场试喝了他卖不动的补剂饮料 Evore。最后，Togi 谈及戒掉阿德拉（Adderall）与重拾信仰的心路历程，也为两位主持人提出了内容建议，并在冷门知识游戏 Krill……</p>
+<h2>章节</h2><ul><li>0:01 开场预告</li><li>2:11 他赚了3000万，只留了400万</li><li>6:11 GoPro 值50亿美元还是只是个想法？</li><li>9:22 Togi 为什么要重返大学</li><li>13:24 找老婆、拍内容与重返校园</li><li>15:22 赞助商广告：Northwest Registered Agent</li><li>16:22 我们能让 Togi 变聪明吗？</li><li>20:23 “Togi 大学”的疯狂点子</li><li>21:15 Togi 能靠每周100美元生活吗？</li><li>25:16 疯狂挑战 vs 普通生活：观众到底想看什么？</li><li>29:18 没钱的时候我也花得比这多</li><li>29:47 赞助商广告：Ethos</li><li>30:57 赞助商广告：Gusto</li><li>32:01 Caleb Hammer 看衰的 2000 万美元游戏节目</li><li>36:03 妄想式创造力与武士调酒师</li><li>38:38 Togi 理财比 Caleb Hammer 强？</li><li>42:39 拥有得少，反而敢冒险</li><li>43:58 Togi 每个月200万美元都花哪儿了？</li><li>48:00 细算月账单：200万怎么花光的？</li><li>52:00 信任铁哥们还是请专业人士？</li><li>55:59 Togi 的净资产与50万美元赌场债务</li><li>1:00:01 赌瘾复发与朋友间的百万借款</li><li>1:02:21 赞助商广告：Incogni</li><li>1:03:41 150万美元押注酿酒人队</li><li>1:07:44 谁能对 Togi 说“不”？</li><li>1:09:41 Togi 交税吗？</li><li>1:13:41 应该花20万美元请个专人砍价吗？</li><li>1:16:55 翻看 Togi 的信用卡账单</li><li>1:20:56 赢钱捐10%的习惯</li><li>1:22:50 Evore 是史上最难喝的饮料吗？</li><li>1:26:52 现场试喝 Evore：这是真的难喝</li><li>1:30:52 现场盲测与“能治好 ADHD”的玩笑</li><li>1:33:33 为什么 Evore 卖不动？</li><li>1:37:35 易拉罐 vs 冲剂粉，以及友谊的代价</li><li>1:41:37 送帽子与周边零利润策略</li><li>1:45:31 85折优惠码卖空库存，以及唯一的员工辞职了</li><li>1:49:33 你会雇一个不漂亮的助理吗？</li><li>1:51:35 给多少钱你才愿意？</li><li>1:55:36 纹身还是丢尊严：极端假设大辩论</li><li>1:59:37 跑题收尾</li><li>2:00:00 Togi 谈戒掉阿德拉与重拾信仰</li><li>2:04:01 信仰与移山：没有捷径可走</li><li>2:08:03 现场祈祷：像去健身房一样坚持</li><li>2:12:03 我还是个新手基督徒</li><li>2:12:32 Togi 给 Graham 和 Jack 的建议</li><li>2:16:35 难度打分快问快答</li><li>2:17:40 智商游戏对决（Krillion）</li><li>2:21:41 游戏白热化：谁更冷门？</li><li>2:25:42 Togi 获胜与收尾</li><li>2:28:24 下期预告</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/T-U_YSSLRIw/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>走进 MrBeast 的大脑</title>
+<link>https://pod-exp.pages.dev/UlNEXLwNpSA/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/UlNEXLwNpSA/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>David Senra</category>
+<category>创作者经济</category>
+<category>创业与经营</category>
+<category>创意产业</category>
+<category>消费与文化</category>
+<description>本期节目在北卡罗来纳州格林维尔为拍摄《野兽游戏》（Beast Games）第三季而建的“野兽城”（Beast City）现场录制，David Senra 深度对话全球顶流创作者 Jimmy Donaldson（MrBeast）。Jimmy 分享了他如何用 1000 多台摄像机同时拍摄、推动 Adobe 改造多机位功能、从沃尔特·迪士尼身上汲取灵感打造竞技主题乐园 Beast Land；他阐述了团队如何使用 AI 提效却绝不用 AI 生成视频、为何从死磕算法转向录下观众看视频时的脸；此外还坦诚回顾了耗时三年剔除 Feastables 巧克力供应链童工、打烊后逛沃尔玛盯货架的偏执细节，以及如何通过聘请 CEO Jeff Housenbold 回归讲故事、用“克隆”理念与 AI 测评系统培养千人团队，并强调没有唯一正确的工作方式。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/UlNEXLwNpSA/cover.webp" alt="" /></p>
+<p><em>David Senra · 播出 2026-12-20 · 时长 1:11:37</em></p>
+<p>本期节目在北卡罗来纳州格林维尔为拍摄《野兽游戏》（Beast Games）第三季而建的“野兽城”（Beast City）现场录制，David Senra 深度对话全球顶流创作者 Jimmy Donaldson（MrBeast）。Jimmy 分享了他如何用 1000 多台摄像机同时拍摄、推动 Adobe 改造多机位功能、从沃尔特·迪士尼身上汲取灵感打造竞技主题乐园 Beast Land；他阐述了团队如何使用 AI 提效却绝不用 AI 生成视频、为何从死磕算法转向录下观众看视频时的脸；此外还坦诚回顾了耗时三年剔除 Feastables 巧克力供应链童工、打烊后逛沃尔玛盯货架的偏执细节，以及如何通过聘请 CEO Jeff Housenbold 回归讲故事、用“克隆”理念与 AI 测评系统培养千人团队，并强调没有唯一正确的工作方式。</p>
+<h2>章节</h2><ul><li>0:04 为了拍 Beast Games 建起一整座城</li><li>3:15 用超过 1000 台摄像机同时拍摄</li><li>7:15 信息饮食与中插赞助（Ramp、AppLovin）</li><li>9:31 从沃尔特·迪士尼身上学到的东西与 Beast Land 构想</li><li>13:32 优化乐园排队吞吐与重新定义主题乐园</li><li>17:32 后 AGI 时代为什么真人内容依然不可替代</li><li>18:10 在业务中用 AI，但绝不用 AI 生成视频</li><li>22:11 侏罗纪公园的启示与中插赞助（WorkOS）</li><li>24:25 从研究算法转向研究观众：录下观众看视频时的脸</li><li>28:25 建北美最大影棚与 Beast Industries 版图</li><li>32:26 媒体业务是引擎，还是亏损引流？</li><li>33:01 花三年把童工踢出巧克力供应链</li><li>37:01 在加纳建学校、用 YouTube 思维做零售货架</li><li>41:03 拿铁数据打破行业借口</li><li>41:16 “这只是入门级数据”：打烊后逛沃尔玛</li><li>44:09 为什么必须热爱所做的事，才能熬过前十年</li><li>48:11 公司是解决问题的机器：Beast Labs 玩具与 Lunchly</li><li>51:24 聘请 CEO，把自己解放出来回归讲故事</li><li>55:25 媒体公司的本质：每做完一条，就要从零做一万个决定</li><li>57:02 “克隆”自己最优秀的人</li><li>59:05 用 AI 培训 1000 名员工</li><li>1:03:06 创始人是公司灵魂的守护者：核心团队与地域取舍</li><li>1:07:07 用高薪留住顶级人才与读懂每个人的心理画像</li><li>1:08:29 没有唯一正确的工作方式</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/UlNEXLwNpSA/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>你以为的多元化投资组合，可能只是一场股票豪赌：对话 Pete Hecht｜Top Traders Unplugged [Ep.155]</title>
+<link>https://pod-exp.pages.dev/bcNSsZ-8ntU/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/bcNSsZ-8ntU/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Top Traders Unplugged</category>
+<category>量化投资</category>
+<category>投资</category>
+<category>交易</category>
+<category>宏观经济</category>
+<description>本期节目邀请 AQR 董事总经理、投资组合解决方案团队联席主管 Pete Hecht，与主持人 Niels Kaastrup-Larsen 和 Alan Dunne 深入探讨机构投资组合构建与真正的多元化。Pete 指出，绝大多数传统股债组合看似持仓分散，实则约 90% 的风险仍集中于股票，面对意外衰退与通胀冲击依然脆弱。围绕“总投资组合方法”（TPA），他强调这本质上是重新尊重 Harry Markowitz 的现代投资组合理论、打破部门墙并运用“评价比率”衡量新资产的独特贡献。对话还深入剖析了杠杆的正确打开方式、可移植 Alpha 中“复杂做法”与“交钥匙方案”的风险权衡、趋势跟踪复制策略的优劣与容量问题，以及阻碍投资者落实多元化配置的行为障碍——尤其是“逐行项目风险”与“传统地失败”的心理偏好。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/bcNSsZ-8ntU/cover.webp" alt="" /></p>
+<p><em>Top Traders Unplugged · 播出 2026-12-20 · 时长 1:08:11</em></p>
+<p>本期节目邀请 AQR 董事总经理、投资组合解决方案团队联席主管 Pete Hecht，与主持人 Niels Kaastrup-Larsen 和 Alan Dunne 深入探讨机构投资组合构建与真正的多元化。Pete 指出，绝大多数传统股债组合看似持仓分散，实则约 90% 的风险仍集中于股票，面对意外衰退与通胀冲击依然脆弱。围绕“总投资组合方法”（TPA），他强调这本质上是重新尊重 Harry Markowitz 的现代投资组合理论、打破部门墙并运用“评价比率”衡量新资产的独特贡献。对话还深入剖析了杠杆的正确打开方式、可移植 Alpha 中“复杂做法”与“交钥匙方案”的风险权衡、趋势跟踪复制策略的优劣与容量问题，以及阻碍投资者落实多元化配置的行为障碍——尤其是“逐行项目风险”与“传统地失败”的心理偏好。</p>
+<h2>章节</h2><ul><li>0:03 为什么投资者在下一轮通胀冲击面前可能危险地暴露</li><li>4:05 集中度风险与地缘政治担忧</li><li>4:12 传统股债组合中隐藏的集中度风险</li><li>6:34 总投资组合方法如何重塑资产配置</li><li>10:34 机构转向 TPA 时应该看什么指标</li><li>10:55 为什么评价比率可能是更好的投资价值衡量标准</li><li>14:57 投资者是否真正理解组合中的股票风险集中度</li><li>17:29 重新思考杠杆与传统投资组合构建的局限性</li><li>21:30 可移植 Alpha 与机构使用杠杆的结构性转变</li><li>25:21 可移植 Alpha 的隐藏风险与执行方式的重要性</li><li>29:22 交钥匙与复杂做法的权衡</li><li>30:45 趋势跟踪复制策略真的能兑现承诺吗</li><li>34:48 跟踪误差与尾部风险</li><li>36:11 通过总投资组合视角重新定义 Alpha</li><li>39:38 为分散化与危机保护设计趋势跟踪策略</li><li>43:40 逐行项目风险与“传统地失败”</li><li>47:41 为什么人们更能接受股市下跌</li><li>48:42 为什么趋势跟踪值得在投资组合中占据战略地位</li><li>52:42 机构热潮与策略容量担忧</li><li>53:07 不断增长的机构需求会造成趋势跟踪的容量问题吗</li><li>57:09 为什么选股看胜率，趋势跟踪看赔率</li><li>58:29 阻碍投资者构建真正多元化组合的行为障碍</li><li>1:02:30 结语与回到 Harry Markowitz</li><li>1:06:33 片尾与免责声明</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/bcNSsZ-8ntU/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>字面意义上的信息战 ｜ Matt Dines、Tom Luongo、Vince Lanci（TPC #2,191）</title>
+<link>https://pod-exp.pages.dev/WU5bTLOYw9E/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/WU5bTLOYw9E/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Tommy's PodCast</category>
+<category>宏观经济</category>
+<category>地缘政治</category>
+<category>投资</category>
+<category>金融基础设施</category>
+<description>本期节目由 Tommy 主持，邀请 Matt Dines、Tom Luongo 与 Vince Lanci 组成“Gold Fellas”三人组，从黄金代币化出发，串联货币史、地缘政治与科技资本博弈。节目首先拆解汇丰 XGT 黄金代币，指出银行正以高频手续费、保证金杠杆与追缴平仓重塑散户买金方式；随后回顾英国货币史上的“重铸货币”周期，分析离岸美元回流、英镑 70/30 稳定币方案与德国养老金代币化风险。后半场讨论德国军工扩产受挫、以色列政局变动、Palantir 的 Lavender 与 Project Maven 系统，以及巴菲特遗产去向、SpaceX 与特斯拉合并告吹背后的股东阵营博弈，最后以“堡垒美国”和保持友善乐观作结。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/WU5bTLOYw9E/cover.webp" alt="" /></p>
+<p><em>Tommy's PodCast · 播出 2026-12-19 · 时长 2:04:34</em></p>
+<p>本期节目由 Tommy 主持，邀请 Matt Dines、Tom Luongo 与 Vince Lanci 组成“Gold Fellas”三人组，从黄金代币化出发，串联货币史、地缘政治与科技资本博弈。节目首先拆解汇丰 XGT 黄金代币，指出银行正以高频手续费、保证金杠杆与追缴平仓重塑散户买金方式；随后回顾英国货币史上的“重铸货币”周期，分析离岸美元回流、英镑 70/30 稳定币方案与德国养老金代币化风险。后半场讨论德国军工扩产受挫、以色列政局变动、Palantir 的 Lavender 与 Project Maven 系统，以及巴菲特遗产去向、SpaceX 与特斯拉合并告吹背后的股东阵营博弈，最后以“堡垒美国”和保持友善乐观作结。</p>
+<h2>章节</h2><ul><li>0:02 开场公益募捐、赞助商与新组合命名</li><li>4:03 节目开场与汇丰代币化黄金报告</li><li>8:07 黄金代币、保证金清算与银行拿走实物</li><li>12:10 代币化黄金、工资与金价的赛跑</li><li>16:11 新马尔萨斯主义、铸币溢价与 1999 年的渔网袋金条</li><li>20:14 英国货币史与“重铸货币”的周期</li><li>24:16 英格兰银行、上议院争议与美元的源头</li><li>28:16 国家融资困局、离岸美元回流与广场协议类比</li><li>32:16 帕累托通胀波浪与铑、锇等小金属的区别</li><li>36:17 军工订单、软重置与货币虚拟化</li><li>40:20 物理抵押品争夺与全球金融“市场份额”之战</li><li>44:22 重置已成定局、欧盟监管与英格兰银行稳定币方案</li><li>48:22 70/30 英镑稳定币、法国大选与拉加德离任</li><li>52:25 德国养老金、欧盟储蓄投资联盟与 AfD 外交动向</li><li>56:26 莱茵金属扩产计划缩水与股价“三重顶”</li><li>1:00:28 拳师装甲车订单缩水与以色列政局转折</li><li>1:04:30 英国与以色列政局联动、达沃斯派与德法军工短板</li><li>1:08:30 复盘 10/7 事件与内塔尼亚胡的角色</li><li>1:12:30 X 因素：Project Maven、Lavender 与 Palantir 的 AI 战争</li><li>1:16:32 自由意志主义的现实困境与巴菲特“捐赠誓言”</li><li>1:20:33 “富不过三代”与财富回流银行体系</li><li>1:24:34 慈善基金、USAID 争议与巴菲特遗嘱</li><li>1:28:34 2008 年救市、未成文契约与 Todd Combs 访谈</li><li>1:32:35 从格雷厄姆到 Anthropic/Stripe，以及 SpaceX 与特斯拉合并告吹</li><li>1:36:37 特斯拉与 SpaceX 资本结构、英伟达与 CoreWeave 融资</li><li>1:40:40 投行站队、OODA 循环与全球信息战</li><li>1:44:42 机器人军民两用、4 万亿并购定价与 1997 年白银往事</li><li>1:48:43 1994 年所罗门兄弟白银逼仓、比亚迪与遗产税争议</li><li>1:52:43 伯克希尔跑输标普 500、加拿大新情报机构与印度白银交割</li><li>1:56:44 “堡垒美国”、节目收尾与年末祝福</li><li>2:00:44 保持乐观、爱邻如己与片尾 ARC 募捐</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/WU5bTLOYw9E/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
+<item>
+<title>安全、信任与 UEX 的下一步｜专访 Bitget CEO Gracy Chen</title>
+<link>https://pod-exp.pages.dev/mLPjMLyIwKM/</link>
+<guid isPermaLink="true">https://pod-exp.pages.dev/mLPjMLyIwKM/</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+<category>Synopsis Web3 Summit</category>
+<category>加密与 Web3</category>
+<category>金融基础设施</category>
+<category>交易</category>
+<description>在 Synopsis 峰会第七届“Top Crypto Voices”第六日专访中，Bitget CEO Gracy Chen 与主持人 Max Lopatnikov 探讨了 2026 年加密行业安全事件后的反思，以及交易所迈向传统金融（TradFi）融合的下一步。Gracy 指出，2026 年全行业因安全漏洞损失达 80–90 亿美元，Bitget 也在 9 月遭遇 3.88 亿美元攻击；这促使交易所重新审视“包揽一切的巨型怪兽”模式，通过 Open Custody Network（开放托管网络）实现“资产在银行，交易在 Bitget”的托管与交易分离。同时，她详细阐述了 Bitget 的通用交易所（UEX）愿景：以统一交易账户（UTA）提升资金效率，推出代币化股票 rToken、CFD、IPO Prime 及 AI 交易工具，并展望 2027 年在传统资产占比、全球合规牌照与机构客户增长三大方向上的目标。</description>
+<content:encoded><![CDATA[<p><img src="https://pod-exp.pages.dev/mLPjMLyIwKM/cover.webp" alt="" /></p>
+<p><em>Synopsis Web3 Summit · 播出 2026-12-19 · 时长 34:26</em></p>
+<p>在 Synopsis 峰会第七届“Top Crypto Voices”第六日专访中，Bitget CEO Gracy Chen 与主持人 Max Lopatnikov 探讨了 2026 年加密行业安全事件后的反思，以及交易所迈向传统金融（TradFi）融合的下一步。Gracy 指出，2026 年全行业因安全漏洞损失达 80–90 亿美元，Bitget 也在 9 月遭遇 3.88 亿美元攻击；这促使交易所重新审视“包揽一切的巨型怪兽”模式，通过 Open Custody Network（开放托管网络）实现“资产在银行，交易在 Bitget”的托管与交易分离。同时，她详细阐述了 Bitget 的通用交易所（UEX）愿景：以统一交易账户（UTA）提升资金效率，推出代币化股票 rToken、CFD、IPO Prime 及 AI 交易工具，并展望 2027 年在传统资产占比、全球合规牌照与机构客户增长三大方向上的目标。</p>
+<h2>章节</h2><ul><li>0:15 开场与回顾 2026：安全事件如何定义这一年</li><li>4:16 行业的下一章：从“巨型怪兽”到托管分离</li><li>8:18 通用交易所（UEX）的由来与非加密资产占比</li><li>12:19 资金效率、AI 工具与资产多元化</li><li>16:20 资产整合与托管分离：Open Custody Network 的运作方式</li><li>20:22 选择交易所的三大标准：可验证、合规与抗压表现</li><li>24:23 危机中的透明沟通与 Pre-IPO 投资机会</li><li>28:23 展望 2027：传统资产、合规牌照与机构业务</li><li>32:24 结语与峰会第六日总结</li></ul>
+<p>全文：<a href="https://pod-exp.pages.dev/mLPjMLyIwKM/">在原站阅读本篇全文</a></p>]]></content:encoded>
+</item>
 <item>
 <title>比特币、AI 智能体集群与 2027 年即将到来的十倍加速</title>
 <link>https://pod-exp.pages.dev/3JsxV55P31I/</link>

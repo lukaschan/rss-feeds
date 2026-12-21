@@ -1,5 +1,140 @@
 [
  {
+  "id": "95x0IiTRPiY",
+  "title": "私募信贷的“SaaS 末日”到底发生了什么？｜WSJ’s Take On the Week",
+  "channel": "WSJ Podcasts",
+  "guests": "Erik Bissonnette",
+  "published": "2026-12-20",
+  "addedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "duration": 2031,
+  "topics": [
+   "信用市场",
+   "企业软件",
+   "投资",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/95x0IiTRPiY/"
+ },
+ {
+  "id": "Nq2n6ZPrTms",
+  "title": "2026 年 AI 新闻年度回顾",
+  "channel": "The Enterprise AI Show",
+  "guests": "",
+  "published": "2026-12-20",
+  "addedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "duration": 4220,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "AI 安全",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/Nq2n6ZPrTms/"
+ },
+ {
+  "id": "OTxSp43xOOo",
+  "title": "AI 安全正在削弱 Codex 和 Claude 吗？外加 Mistral 5 发布",
+  "channel": "Otis's AI Lab",
+  "guests": "Josh",
+  "published": "2026-12-20",
+  "addedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "duration": 4123,
+  "topics": [
+   "AI 安全",
+   "AI 编程",
+   "AI 智能体",
+   "模型评测"
+  ],
+  "url": "https://pod-exp.pages.dev/OTxSp43xOOo/"
+ },
+ {
+  "id": "T-U_YSSLRIw",
+  "title": "“我一直在破产”——Togi 如何在 2026 年赚到（又花光）3000 万美元",
+  "channel": "The Iced Coffee Hour",
+  "guests": "Togi",
+  "published": "2026-12-20",
+  "addedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "duration": 8980,
+  "topics": [
+   "创作者经济",
+   "创业与经营",
+   "人生方法",
+   "消费与文化"
+  ],
+  "url": "https://pod-exp.pages.dev/T-U_YSSLRIw/"
+ },
+ {
+  "id": "UlNEXLwNpSA",
+  "title": "走进 MrBeast 的大脑",
+  "channel": "David Senra",
+  "guests": "Jimmy Donaldson",
+  "published": "2026-12-20",
+  "addedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "duration": 4297,
+  "topics": [
+   "创作者经济",
+   "创业与经营",
+   "创意产业",
+   "消费与文化"
+  ],
+  "url": "https://pod-exp.pages.dev/UlNEXLwNpSA/"
+ },
+ {
+  "id": "bcNSsZ-8ntU",
+  "title": "你以为的多元化投资组合，可能只是一场股票豪赌：对话 Pete Hecht｜Top Traders Unplugged [Ep.155]",
+  "channel": "Top Traders Unplugged",
+  "guests": "Pete Hecht",
+  "published": "2026-12-20",
+  "addedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "duration": 4091,
+  "topics": [
+   "量化投资",
+   "投资",
+   "交易",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/bcNSsZ-8ntU/"
+ },
+ {
+  "id": "WU5bTLOYw9E",
+  "title": "字面意义上的信息战 ｜ Matt Dines、Tom Luongo、Vince Lanci（TPC #2,191）",
+  "channel": "Tommy's PodCast",
+  "guests": "Matt Dines、Tom Luongo、Vince Lanci",
+  "published": "2026-12-19",
+  "addedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "duration": 7474,
+  "topics": [
+   "宏观经济",
+   "地缘政治",
+   "投资",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/WU5bTLOYw9E/"
+ },
+ {
+  "id": "mLPjMLyIwKM",
+  "title": "安全、信任与 UEX 的下一步｜专访 Bitget CEO Gracy Chen",
+  "channel": "Synopsis Web3 Summit",
+  "guests": "Gracy Chen",
+  "published": "2026-12-19",
+  "addedAt": "2026-12-21",
+  "updatedAt": "2026-12-21",
+  "duration": 2066,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/mLPjMLyIwKM/"
+ },
+ {
   "id": "3JsxV55P31I",
   "title": "比特币、AI 智能体集群与 2027 年即将到来的十倍加速",
   "channel": "Anthony Pompliano",
