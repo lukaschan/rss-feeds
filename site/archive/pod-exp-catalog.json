@@ -1,5 +1,441 @@
 [
  {
+  "id": "-b3RHD7RGl0",
+  "title": "美国国会会终结开源权重模型的匿名下载吗？",
+  "channel": "Bankless",
+  "guests": "Jacob Robinson",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3685,
+  "topics": [
+   "AI 安全",
+   "开源软件",
+   "加密与 Web3",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/-b3RHD7RGl0/"
+ },
+ {
+  "id": "16098Ms1WZg",
+  "title": "正在采用 AI 的公司内部到底在发生什么｜The Real Eisman Playbook 第 89 期",
+  "channel": "Steve Eisman",
+  "guests": "Peter Vanderslice",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3126,
+  "topics": [
+   "人工智能",
+   "企业软件",
+   "AI 智能体",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/16098Ms1WZg/"
+ },
+ {
+  "id": "2_w4o6bFG6I",
+  "title": "Benchmark Breakfast 12/21/26：Brendan Foody 与 Yash Patil 谈 AI 现状",
+  "channel": "Uncapped | Benchmark Breakfast",
+  "guests": "Brendan Foody、Yash Patil",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3382,
+  "topics": [
+   "AI 智能体",
+   "AI 研究",
+   "企业软件",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/2_w4o6bFG6I/"
+ },
+ {
+  "id": "3FMByHW-H9E",
+  "title": "26年资深VC：他为何押注 Stripe，却错过了 Anthropic",
+  "channel": "How I Invest Podcast",
+  "guests": "Scott Raney",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3282,
+  "topics": [
+   "投资",
+   "创业与经营",
+   "人工智能",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/3FMByHW-H9E/"
+ },
+ {
+  "id": "3kUwwfyNv8o",
+  "title": "我找到了华尔街最炙手可热的交易机器人开发者",
+  "channel": "B The Trader",
+  "guests": "Dave Mabe",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3769,
+  "topics": [
+   "量化投资",
+   "交易",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/3kUwwfyNv8o/"
+ },
+ {
+  "id": "60vCfCEUfRU",
+  "title": "Adam Tooze 谈《毁灭的代价》出版二十周年｜Odd Lots",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Adam Tooze",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 2373,
+  "topics": [
+   "人类历史",
+   "宏观经济",
+   "地缘政治",
+   "人文与思想"
+  ],
+  "url": "https://pod-exp.pages.dev/60vCfCEUfRU/"
+ },
+ {
+  "id": "8KrSnQMZtqY",
+  "title": "前 Roblox 首席产品官、YouTube 副总裁谈消费级 AI 的未来",
+  "channel": "a16z",
+  "guests": "Manuel Bronstein",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 2805,
+  "topics": [
+   "产品",
+   "人工智能",
+   "AI 智能体",
+   "创作者经济"
+  ],
+  "url": "https://pod-exp.pages.dev/8KrSnQMZtqY/"
+ },
+ {
+  "id": "961-3vMjBP8",
+  "title": "深入 Neuralink：两年跟拍马斯克的脑机接口公司｜Ashlee Vance",
+  "channel": "Sourcery with Molly O'Shea",
+  "guests": "Ashlee Vance",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 6581,
+  "topics": [
+   "产业科技",
+   "机器人与物理 AI",
+   "生命科学",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/961-3vMjBP8/"
+ },
+ {
+  "id": "DHuQ3Q0cmUU",
+  "title": "Arielle Zuckerberg 谈 OpenAI 百万富翁，以及创始人为何必须留在牌桌上",
+  "channel": "Atlas Berry",
+  "guests": "Arielle Zuckerberg、Alexander Petersen",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 1640,
+  "topics": [
+   "人工智能",
+   "投资",
+   "机器人与物理 AI",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/DHuQ3Q0cmUU/"
+ },
+ {
+  "id": "F3NZJxrE3Fo",
+  "title": "互联网共同创造者：他会改变什么、智能体集群、星际网络｜Vint Cerf",
+  "channel": "Ryan Peterman",
+  "guests": "Vint Cerf",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 2881,
+  "topics": [
+   "科技趋势",
+   "AI 智能体",
+   "AI 安全",
+   "航天"
+  ],
+  "url": "https://pod-exp.pages.dev/F3NZJxrE3Fo/"
+ },
+ {
+  "id": "I_rwm703O7E",
+  "title": "小盘股还有更多上涨空间｜Sonia Shenoy 播客",
+  "channel": "Sonia Shenoy",
+  "guests": "Aditya Khemani",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3668,
+  "topics": [
+   "投资",
+   "生命科学",
+   "消费与文化",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/I_rwm703O7E/"
+ },
+ {
+  "id": "Jb9useQG_TE",
+  "title": "Y Combinator 如何为 AI 重塑自身 — Jared Friedman｜Forward Deployed",
+  "channel": "Latent Space",
+  "guests": "Jared Friedman",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 4120,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "创业与经营",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/Jb9useQG_TE/"
+ },
+ {
+  "id": "PPHHoEDjt4Q",
+  "title": "直播：围剿开源 AI 之战，Adam Back 是中本聪？，2027 年最佳交易",
+  "channel": "threadguy",
+  "guests": "Pumpanomics",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 10804,
+  "topics": [
+   "交易",
+   "加密与 Web3",
+   "人工智能",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/PPHHoEDjt4Q/"
+ },
+ {
+  "id": "TjqiJvidvYw",
+  "title": "股市的狂野原地踏步之旅",
+  "channel": "Prof G Markets",
+  "guests": "",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3734,
+  "topics": [
+   "宏观经济",
+   "投资",
+   "政治与社会",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/TjqiJvidvYw/"
+ },
+ {
+  "id": "VuNreYosmm8",
+  "title": "Kyle Samani：互联网资本市场从未如此接近（共享账本）",
+  "channel": "The Rollup",
+  "guests": "Kyle Samani",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 1287,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/VuNreYosmm8/"
+ },
+ {
+  "id": "WFQhcRN1Wp0",
+  "title": "Marathon：谁将在 AI 浪潮中赢得大胜？",
+  "channel": "S&P Global Ratings",
+  "guests": "Bruce Richards",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 1530,
+  "topics": [
+   "信用市场",
+   "AI 基础设施",
+   "企业软件",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/WFQhcRN1Wp0/"
+ },
+ {
+  "id": "YMGHYUdN-_w",
+  "title": "让中本聪的币被偷吧、重仓 60% 礼来与主播吞噬媒体｜Tulip King",
+  "channel": "Empire",
+  "guests": "Tulip King",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 4876,
+  "topics": [
+   "加密与 Web3",
+   "投资",
+   "生命科学",
+   "创作者经济"
+  ],
+  "url": "https://pod-exp.pages.dev/YMGHYUdN-_w/"
+ },
+ {
+  "id": "YUpZt9_5vEQ",
+  "title": "网络安全之桥 ｜ Dan Larson, Arctic Wolf",
+  "channel": "SiliconANGLE theCUBE",
+  "guests": "Dan Larson",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 2061,
+  "topics": [
+   "AI 安全",
+   "AI 智能体",
+   "企业软件"
+  ],
+  "url": "https://pod-exp.pages.dev/YUpZt9_5vEQ/"
+ },
+ {
+  "id": "ZFyQkwF73ak",
+  "title": "与 Ethan Mollick 聊 AI 苦乐参半的教训",
+  "channel": "Hoover Institution",
+  "guests": "Ethan Mollick",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 4207,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "AI 编程",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/ZFyQkwF73ak/"
+ },
+ {
+  "id": "dXQasE6pXwQ",
+  "title": "AI 热潮面临通胀难题 ft. Claudia Sahm｜Global Macro [Ep.111]",
+  "channel": "Top Traders Unplugged",
+  "guests": "Claudia Sahm",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3949,
+  "topics": [
+   "宏观经济",
+   "人工智能",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/dXQasE6pXwQ/"
+ },
+ {
+  "id": "mh9vt-T2h9I",
+  "title": "E265｜AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型",
+  "channel": "硅谷101播客",
+  "guests": "黄东旭、Henry Yin",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 5399,
+  "topics": [
+   "AI 智能体",
+   "人工智能",
+   "机器人与物理 AI",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/mh9vt-T2h9I/"
+ },
+ {
+  "id": "nn8Q_YWeIYM",
+  "title": "“Peter Thiel 叫我叛徒！”——Google 吹哨人就 AI 危机向梵蒂冈发出警告｜Tristan Harris",
+  "channel": "Julian Dorey",
+  "guests": "Tristan Harris",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 10953,
+  "topics": [
+   "AI 安全",
+   "人工智能",
+   "政治与社会",
+   "未来社会"
+  ],
+  "url": "https://pod-exp.pages.dev/nn8Q_YWeIYM/"
+ },
+ {
+  "id": "wjqB-pOGdeg",
+  "title": "我们恨不得立刻照抄的 7 个日本商业点子",
+  "channel": "My First Million",
+  "guests": "Steph Smith",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 3055,
+  "topics": [
+   "创业与经营",
+   "消费与文化",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/wjqB-pOGdeg/"
+ },
+ {
+  "id": "xxu6uc6Xxdc",
+  "title": "被动收入专家：还没人看到这个2027年机会！｜Daniel Priestley & Chris Koerner",
+  "channel": "The Diary Of A CEO",
+  "guests": "Daniel Priestley、Chris Koerner",
+  "published": "2026-12-21",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 9918,
+  "topics": [
+   "创业与经营",
+   "人工智能",
+   "AI 智能体",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/xxu6uc6Xxdc/"
+ },
+ {
+  "id": "-XRflzsd2H0",
+  "title": "一年收益 +2115%｜相比突破更爱交易回踩与做空｜Martin Luk 独家专访",
+  "channel": "TraderLion",
+  "guests": "Martin Luk",
+  "published": "2026-12-20",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 13236,
+  "topics": [
+   "交易",
+   "投资",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/-XRflzsd2H0/"
+ },
+ {
+  "id": "Ghu6Od2nCuA",
+  "title": "AI 与编程的未来：Anthropic、Claude、Claude Code 与 AI 智能体｜Lex Fridman Podcast #507",
+  "channel": "Lex Fridman",
+  "guests": "Boris Cherny、Katelyn Lesse",
+  "published": "2026-12-20",
+  "addedAt": "2026-12-22",
+  "updatedAt": "2026-12-22",
+  "duration": 9229,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "人工智能",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/Ghu6Od2nCuA/"
+ },
+ {
   "id": "95x0IiTRPiY",
   "title": "私募信贷的“SaaS 末日”到底发生了什么？｜WSJ’s Take On the Week",
   "channel": "WSJ Podcasts",
