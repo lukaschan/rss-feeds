@@ -1,5 +1,240 @@
 [
  {
+  "id": "-qR0XiuQCDo",
+  "title": "人工代码审查已死？｜Greptile CEO Daksh Gupta",
+  "channel": "Latent Space",
+  "guests": "Daksh Gupta",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 5093,
+  "topics": [
+   "AI 编程",
+   "AI 智能体",
+   "人工智能",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/-qR0XiuQCDo/"
+ },
+ {
+  "id": "22RCfIWi4-Y",
+  "title": "Hugging Face CEO：OpenAI 黑客事件内幕、出售给 Nvidia 与为开源而战",
+  "channel": "All-In Podcast",
+  "guests": "Clément Delangue",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 3226,
+  "topics": [
+   "人工智能",
+   "开源软件",
+   "AI 安全",
+   "机器人与物理 AI"
+  ],
+  "url": "https://pod-exp.pages.dev/22RCfIWi4-Y/"
+ },
+ {
+  "id": "GVHorjepksI",
+  "title": "电力市场经济性转变之际储能需求激增 ｜ Switched On",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Yayoi Sekine、Isshu Kikuma",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 2180,
+  "topics": [
+   "能源与电网",
+   "商业分析",
+   "产业科技"
+  ],
+  "url": "https://pod-exp.pages.dev/GVHorjepksI/"
+ },
+ {
+  "id": "ISWiH1Hdo4w",
+  "title": "为何 Nadim Kobeissi 希望公开那项秘密攻击",
+  "channel": "Unchained",
+  "guests": "Nadim Kobeissi",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 1406,
+  "topics": [
+   "加密与 Web3",
+   "AI 安全",
+   "AI 研究"
+  ],
+  "url": "https://pod-exp.pages.dev/ISWiH1Hdo4w/"
+ },
+ {
+  "id": "MMR3Mz4RtW0",
+  "title": "Elon Musk、Sam Altman 与硅谷 2026 年“淘气还是乖孩子”年度榜单",
+  "channel": "The Times Tech Podcast",
+  "guests": "",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 1763,
+  "topics": [
+   "人工智能",
+   "科技趋势",
+   "商业分析",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/MMR3Mz4RtW0/"
+ },
+ {
+  "id": "i2WuMdczWqM",
+  "title": "前 Aetna CEO Mark Bertolini 为何想终结雇主医保计划｜WSJ Leadership Institute",
+  "channel": "WSJ Podcasts",
+  "guests": "Mark Bertolini",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 1904,
+  "topics": [
+   "领导力",
+   "创业与经营",
+   "商业分析",
+   "生命科学"
+  ],
+  "url": "https://pod-exp.pages.dev/i2WuMdczWqM/"
+ },
+ {
+  "id": "oh9pv8spCCI",
+  "title": "Arthur Hayes：AI 崩盘一切之前，加密市场即将迎来最后一波反弹｜E200",
+  "channel": "When Shift Happens",
+  "guests": "Arthur Hayes",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 2911,
+  "topics": [
+   "加密与 Web3",
+   "宏观经济",
+   "交易",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/oh9pv8spCCI/"
+ },
+ {
+  "id": "q5Vm_G-04hw",
+  "title": "硅谷坐标XRain Capital创始人王晨曦：前沿模型入局网络安全，竞争格局、龙头护城河与下一个巨头在哪里",
+  "channel": "Silicon Valley Vector 硅谷坐标",
+  "guests": "王晨曦",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 2223,
+  "topics": [
+   "AI 安全",
+   "人工智能",
+   "企业软件",
+   "AI 智能体"
+  ],
+  "url": "https://pod-exp.pages.dev/q5Vm_G-04hw/"
+ },
+ {
+  "id": "xcM4RdTxp24",
+  "title": "十亿美元创始人：为什么黄仁勋和马斯克能把人的潜能激发到极致",
+  "channel": "How I Invest Podcast",
+  "guests": "Jeremy Gurewitz",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 2986,
+  "topics": [
+   "创业与经营",
+   "投资",
+   "领导力",
+   "生命科学"
+  ],
+  "url": "https://pod-exp.pages.dev/xcM4RdTxp24/"
+ },
+ {
+  "id": "JU3QGvDjq2k",
+  "title": "别在 2027 年过早看衰 OpenAI｜The Brainstorm 163",
+  "channel": "ARK Invest",
+  "guests": "Brett Winton",
+  "published": "2026-12-23",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 1821,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "AI 安全",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/JU3QGvDjq2k/"
+ },
+ {
+  "id": "O8sBL_Gp3qY",
+  "title": "一夜之间从 1 亿美元归零：科技界最疯狂的逆袭",
+  "channel": "Anthony Pompliano",
+  "guests": "Ariel Cohen",
+  "published": "2026-12-23",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 2602,
+  "topics": [
+   "创业与经营",
+   "人工智能",
+   "AI 智能体",
+   "商业分析"
+  ],
+  "url": "https://pod-exp.pages.dev/O8sBL_Gp3qY/"
+ },
+ {
+  "id": "OUtF8vPY4js",
+  "title": "AI 拯救比特币与 2027 年展望",
+  "channel": "1000x",
+  "guests": "",
+  "published": "2026-12-23",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 3387,
+  "topics": [
+   "加密与 Web3",
+   "投资",
+   "人工智能",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/OUtF8vPY4js/"
+ },
+ {
+  "id": "XwupghZ8G2E",
+  "title": "面向 2027 年投资者必须掌握的 7 堂关键课",
+  "channel": "Steve Eisman",
+  "guests": "",
+  "published": "2026-12-23",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 1998,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "交易"
+  ],
+  "url": "https://pod-exp.pages.dev/XwupghZ8G2E/"
+ },
+ {
+  "id": "sYHw3dn_I2A",
+  "title": "2026 年我们做对（和做错）的一切｜Future Money 播客｜Future Money 播客",
+  "channel": "Gerber Kawasaki",
+  "guests": "Ayal Shmilovich、Alex",
+  "published": "2026-12-23",
+  "addedAt": "2026-12-25",
+  "updatedAt": "2026-12-25",
+  "duration": 2940,
+  "topics": [
+   "投资",
+   "人工智能",
+   "宏观经济",
+   "地缘政治"
+  ],
+  "url": "https://pod-exp.pages.dev/sYHw3dn_I2A/"
+ },
+ {
   "id": "-s9Q6eL1uKU",
   "title": "2027 年 AI 预测：机器人管家、获 FDA 批准的 AI 药物，以及 AI 建造 AI？",
   "channel": "Machine Gods",
