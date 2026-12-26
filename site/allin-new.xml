@@ -5,9 +5,24 @@
 <link>https://allin.qiaomu.ai/</link>
 <description>All-In 播客每日新增中文精读（自建 RSS）：存档冻结后新发表的文章，每篇带封面图与中文精读全文，文末附原节目视频链接；冻结前的全部文章见 allin.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 25 Dec 2026 02:39:08 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 02:24:20 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://rss-feeds-8x2.pages.dev/allin-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia &amp; Fighting for Open Source</title>
+<link>https://allin.qiaomu.ai/ep/hugging-face-ceo-inside-openai-hack-selling/</link>
+<guid isPermaLink="true">https://allin.qiaomu.ai/ep/hugging-face-ceo-inside-openai-hack-selling/</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+<category>All-In</category>
+<description>Open-source AI may be becoming the practical default: cheaper, more private and competitive. Hugging Face CEO Clément Delangue tells Jason why special 含官方音频、视频与英文文稿。</description>
+<enclosure url="https://allin.qiaomu.ai/og/hugging-face-ceo-inside-openai-hack-selling.jpg" type="image/jpeg" length="0" />
+<content:encoded><![CDATA[<p><img src="https://allin.qiaomu.ai/og/hugging-face-ceo-inside-openai-hack-selling.jpg" alt="" /></p>
+<p><em>2026-12-24</em></p>
+<p>Open-source AI may be becoming the practical default: cheaper, more private and competitive. Hugging Face CEO Clément Delangue tells Jason why special 含官方音频、视频与英文文稿。</p>
+<p>本期站方暂未提供中文精读（无 Markdown 版），以下为本期简介；可通过文末链接观看原节目视频，或打开中文精读网页版查看。</p>
+<hr />
+<p>原节目视频（YouTube）：<a href="https://www.youtube.com/watch?v=22RCfIWi4-Y">https://www.youtube.com/watch?v=22RCfIWi4-Y</a><br />中文精读网页版：<a href="https://allin.qiaomu.ai/ep/hugging-face-ceo-inside-openai-hack-selling/">https://allin.qiaomu.ai/ep/hugging-face-ceo-inside-openai-hack-selling/</a></p>]]></content:encoded>
+</item>
 <item>
 <title>E301 Lutnick Testifies, Market Rallies, RSI Potential, Buffett’s Leaked Will</title>
 <link>https://allin.qiaomu.ai/ep/e301/</link>

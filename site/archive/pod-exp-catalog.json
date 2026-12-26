@@ -1,5 +1,273 @@
 [
  {
+  "id": "1yBKP2lQons",
+  "title": "Danny Meyer 谈如何规模化经营一家餐厅｜Odd Lots",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Danny Meyer",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 3252,
+  "topics": [
+   "创业与经营",
+   "商业分析",
+   "消费与文化",
+   "领导力"
+  ],
+  "url": "https://pod-exp.pages.dev/1yBKP2lQons/"
+ },
+ {
+  "id": "2VqybaYlCrg",
+  "title": "你会买下这门 51 万美元的滑移装载机生意吗？",
+  "channel": "Acquisitions Anonymous Podcast",
+  "guests": "Brad Wayland",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 2170,
+  "topics": [
+   "创业与经营",
+   "商业分析",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/2VqybaYlCrg/"
+ },
+ {
+  "id": "3Oory_f3tas",
+  "title": "Henry Kravis：什么是好的私募股权投资？｜ 播客 ｜ In Good Company",
+  "channel": "Norges Bank Investment Management",
+  "guests": "Henry Kravis",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 2967,
+  "topics": [
+   "投资",
+   "领导力",
+   "创业与经营",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/3Oory_f3tas/"
+ },
+ {
+  "id": "E2_bpQmj-w4",
+  "title": "复利与长期博弈：对话查理·埃利斯｜Masters in Business",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Charles Ellis",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 3707,
+  "topics": [
+   "投资",
+   "人类历史",
+   "宏观经济"
+  ],
+  "url": "https://pod-exp.pages.dev/E2_bpQmj-w4/"
+ },
+ {
+  "id": "GRyae7bkFmA",
+  "title": "经济的过去、现在与未来之灵 ｜ Everybody's Business",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Javier Blas、Deena Shanker、Sarah Frier",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 2078,
+  "topics": [
+   "宏观经济",
+   "能源与电网",
+   "消费与文化",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/GRyae7bkFmA/"
+ },
+ {
+  "id": "RH9BwEEFVk0",
+  "title": "2026 年度回顾：这真的就是智能体之年！",
+  "channel": "Alex Kantrowitz",
+  "guests": "Ranjan Roy",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 1812,
+  "topics": [
+   "AI 智能体",
+   "人工智能",
+   "科技趋势",
+   "产业科技"
+  ],
+  "url": "https://pod-exp.pages.dev/RH9BwEEFVk0/"
+ },
+ {
+  "id": "alpM-C2-uZ4",
+  "title": "Daybreak 假日特别节目：美联储的未来、《圣诞十二日》与比特币投资者｜Bloomberg...",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Anna Wong、Michael McKee、Amanda Agati、Mike McGlone",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 2993,
+  "topics": [
+   "宏观经济",
+   "投资",
+   "加密与 Web3"
+  ],
+  "url": "https://pod-exp.pages.dev/alpM-C2-uZ4/"
+ },
+ {
+  "id": "ftfKShZgCIo",
+  "title": "2027 年加密行业最大的 6 个预测",
+  "channel": "Bankless",
+  "guests": "",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 1362,
+  "topics": [
+   "加密与 Web3",
+   "人工智能",
+   "AI 安全",
+   "投资"
+  ],
+  "url": "https://pod-exp.pages.dev/ftfKShZgCIo/"
+ },
+ {
+  "id": "nR-bXi2IfJA",
+  "title": "别再把 AI 扔向所有问题｜Mike Hamilton",
+  "channel": "Enterprise Decoded",
+  "guests": "Mike Hamilton",
+  "published": "2026-12-25",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 2281,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "企业软件",
+   "AI 安全"
+  ],
+  "url": "https://pod-exp.pages.dev/nR-bXi2IfJA/"
+ },
+ {
+  "id": "4imFHBkPdVc",
+  "title": "好莱坞票房自 2019 年以来首次突破 100 亿美元｜Bloomberg Intelligence",
+  "channel": "Bloomberg Podcasts",
+  "guests": "Daniel Loria、Rodney Williams、Dennis Follmer",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 1200,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "消费与文化",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/4imFHBkPdVc/"
+ },
+ {
+  "id": "Hr_pwAyuEa0",
+  "title": "前 CFTC 主席：你用钱做的任何事都不再私密",
+  "channel": "Yahoo Finance",
+  "guests": "Chris Giancarlo",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 1656,
+  "topics": [
+   "加密与 Web3",
+   "金融基础设施",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/Hr_pwAyuEa0/"
+ },
+ {
+  "id": "Nm5iO3sHyLY",
+  "title": "2026 年度回顾：AI 最重要的时刻与我们的 2027 年预测",
+  "channel": "ProductMind",
+  "guests": "",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 3762,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "AI 安全",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/Nm5iO3sHyLY/"
+ },
+ {
+  "id": "Sx8r3skCBV8",
+  "title": "揭秘特朗普 50 亿美元超级智能计划",
+  "channel": "Joe Lonsdale",
+  "guests": "Michael Kratsios",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 1629,
+  "topics": [
+   "人工智能",
+   "政治与社会",
+   "数学与科学",
+   "航天"
+  ],
+  "url": "https://pod-exp.pages.dev/Sx8r3skCBV8/"
+ },
+ {
+  "id": "fLQGRaOmLts",
+  "title": "中国远景能源的绿色数据中心计划",
+  "channel": "Bloomberg Podcasts",
+  "guests": "张雷",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 2617,
+  "topics": [
+   "能源与电网",
+   "AI 基础设施",
+   "产业科技",
+   "制造业"
+  ],
+  "url": "https://pod-exp.pages.dev/fLQGRaOmLts/"
+ },
+ {
+  "id": "iPmKODJXwbY",
+  "title": "AI：AM｜发现机器 GPT-Ada、Anthropic 滑向递归自我改进（RSI），以及众议员 Liccardo 征集限速方案",
+  "channel": "Cognitive Revolution \"How AI Changes Everything\"",
+  "guests": "Carina Hong、Mukund Jha、Kevin Frazier、Sam Liccardo",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 6633,
+  "topics": [
+   "AI 安全",
+   "AI 研究",
+   "AI 智能体",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/iPmKODJXwbY/"
+ },
+ {
+  "id": "pccDsR82Ta0",
+  "title": "圣诞节前美股反弹：道指突破50,000点，英伟达强势回升",
+  "channel": "Yahoo Finance",
+  "guests": "George、Ray Wang",
+  "published": "2026-12-24",
+  "addedAt": "2026-12-26",
+  "updatedAt": "2026-12-26",
+  "duration": 1792,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "半导体",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/pccDsR82Ta0/"
+ },
+ {
   "id": "-qR0XiuQCDo",
   "title": "人工代码审查已死？｜Greptile CEO Daksh Gupta",
   "channel": "Latent Space",

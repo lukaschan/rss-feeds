@@ -1,5 +1,17 @@
 [
  {
+  "slug": "spoiler-filled-guide-you-can-see-everything-re-a",
+  "title": "A Spoiler-Filled Guide to ‘You Can See Everything’ [Re-Air]",
+  "title_alt": "《You Can See Everything》剧透版指南（重播）",
+  "show_id": "hardfork",
+  "show": "Hard Fork",
+  "lang": "EN",
+  "date": "2026-12-25",
+  "published_at": "2026-12-25T11:00:00+00:00",
+  "duration_min": 49,
+  "url": "https://bidclub.ai/e/spoiler-filled-guide-you-can-see-everything-re-a"
+ },
+ {
   "slug": "gaonengliang-2026-12-25-vol-251",
   "title": "Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理",
   "title_alt": "Vol.251: A Conversation with 邓康明 on Organization and Management—with (Possibly) China’s Deepest Expert on Organizations",
@@ -46,6 +58,18 @@
   "published_at": "2026-12-24T19:08:34+00:00",
   "duration_min": 112,
   "url": "https://bidclub.ai/e/ai-am-gpt-ada-discovery-machine-anthropic-s-slid"
+ },
+ {
+  "slug": "deeply-human-is-language-yosef-grodzins-9e013a55",
+  "title": "How Deeply Human Is Language? — Yosef Grodzinsky",
+  "title_alt": "语言究竟有多么深植于人性？——Yosef Grodzinsky",
+  "show_id": "mlst",
+  "show": "Machine Learning Street Talk",
+  "lang": "EN",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T17:20:08+00:00",
+  "duration_min": 80,
+  "url": "https://bidclub.ai/e/deeply-human-is-language-yosef-grodzins-9e013a55"
  },
  {
   "slug": "deeply-human-is-language-yosef-grodzinsky",
@@ -178,6 +202,18 @@
   "published_at": "2026-12-22T15:00:33+00:00",
   "duration_min": 38,
   "url": "https://bidclub.ai/e/he-lost-3m-memecoins-here-s-he-made-it-back"
+ },
+ {
+  "slug": "best-founder-best-investor-biggest-comeback-surp",
+  "title": "Best Founder, Best Investor, Biggest Comeback & Surprise of the Year | The 2026 Startup Awards",
+  "title_alt": "最佳创始人、最佳投资人、最大逆转与年度惊喜 | 2026创业公司大奖",
+  "show_id": "20vc",
+  "show": "20VC",
+  "lang": "EN",
+  "date": "2026-12-22",
+  "published_at": "2026-12-22T15:00:09+00:00",
+  "duration_min": 54,
+  "url": "https://bidclub.ai/e/best-founder-best-investor-biggest-comeback-surp"
  },
  {
   "slug": "from-cage-kradle-multi-agent-real-time-evals-rai",

@@ -5,9 +5,52 @@
 <link>https://bidclub.ai/</link>
 <description>BidClub 每日新增节目（中文版）：存档冻结后新出的期数，全部带中文要点+摘要（不截断，原文链接在条目末尾）；冻结前的全部期数见 bidclub-zh.xml 存档版。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 25 Dec 2026 02:38:25 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 02:23:40 +0000</lastBuildDate>
 <generator>rss-feeds-generator (personal)</generator>
 <atom:link href="https://raw.githubusercontent.com/lukaschan/rss-feeds/main/feeds/bidclub-zh-new.xml" rel="self" type="application/rss+xml" />
+<item>
+<title>《You Can See Everything》剧透版指南（重播）</title>
+<link>https://bidclub.ai/zh/e/spoiler-filled-guide-you-can-see-everything-re-a</link>
+<guid isPermaLink="true">https://bidclub.ai/zh/e/spoiler-filled-guide-you-can-see-everything-re-a</guid>
+<pubDate>Fri, 25 Dec 2026 11:00:00 +0000</pubDate>
+<category>Hard Fork</category>
+<category>hardfork</category>
+<description>Theranos曾承诺数百项指尖血检测，Edison实际仅有12项且不可靠，承诺落差明显。John Carreyrou将“全面欺诈”追溯至2013年秋季Walgreens上线，彼时使用改装Siemens设备。</description>
+<content:encoded><![CDATA[<p><img src="https://image.simplecastcdn.com/images/4105a47a-42e5-4ccc-887a-832af7989986/23965394-f5e4-4fdb-b150-639f4910353e/3000x3000/nyt-hf-album-art-3000-2.jpg?aid=rss_feed" alt="" /></p>
+<p><em>Hard Fork · Max Read、Erin Griffith、Rob Copeland、John Carreyrou · 2026-12-25 · 49 min · 原语言 EN</em></p>
+<p>Theranos曾承诺数百项指尖血检测，Edison实际仅有12项且不可靠，承诺落差明显。John Carreyrou将“全面欺诈”追溯至2013年秋季Walgreens上线，彼时使用改装Siemens设备。</p>
+<h2>要点 TL;DR</h2><ul><li><strong>Haemanthus 已融资约300万美元，但Rob Copeland称它还没有能正常运转的产品。</strong>Billy Evans创办的宠物检测初创公司，提出以每次约1美元的价格检测，替代一项500美元的兽医血液检测；Copeland还找到一位投资人，对方在Austin经营一家西班牙小吃餐厅。Evans拿出与USDA的往来信件作为监管背书，USDA却告诉Copeland：“这不是那个意思。”</li><li><strong>纪录片揭示了Evans在募资材料中没有提到的Holmes参与情况。</strong>Copeland原以为Holmes与这家公司毫无关系；影片却展示了两人一起打造公司的过程。他也质疑影片呈现的募资时间线：2023年的通话可能只是闲聊，公司实际大约到2024年才成立。</li><li><strong>争议可能吸引风投，但欺诈定罪或许仍是一道门槛。</strong>Erin Griffith对比了Andreessen Horowitz向Adam Neumann的创业项目投资超过3亿美元，以及被判欺诈罪的人很难获得同等规模的资金支持。Copeland反驳说，金融圈的人就爱“证明记者错了”；Griffith则认为，如果Holmes获赦，投资人也更容易向自己和LP讲清楚这笔投资。</li><li><strong>Theranos的核心欺骗，在于承诺检测数百项指标，实际却只有12项还不可靠。</strong>John Carreyrou称，Edison检测出的所有结果都必须作废；纪录片里展示的miniLab则是另一台尚未完成的机器。他把Theranos转向“彻底欺诈”的时间定在2013年秋季的Walgreens项目上线：公司当时使用改装过的Siemens设备，并采用有问题的二次稀释，而非交付承诺中的技术。</li><li><strong>Carreyrou不接受把全部责任推给Sunny Balwani。</strong>两人的短信显示，他们作为伴侣一起经营公司；Holmes是CEO、董事会主席，且掌握约90%的投票权。这场“无情的掩盖”包括向举报者Tyler Shultz施压，并求助于Theranos最大单一投资人Rupert Murdoch——他投资了1.25亿美元——试图叫停《Journal》的调查。</li><li><strong>一段关系可以既有真情，也有商业投机。</strong>Griffith认为Holmes和Evans的关系是真实的；Carreyrou则说Evans既是受骗者，也是投机者。他相信Holmes知道两人可能从最初的A24交易中获利，并认为数字分身项目具有剥削性。</li><li><strong>Carreyrou确信欺诈存在，同时也同情Holmes所受的惩罚。</strong>他不认为Holmes创立Theranos时就打算骗人，并称她11年3个月的刑期可能不成比例。但他不接受她无法认识到自己行为不当的说法：尽管一次次有机会承担责任，“她一次也没有这么做。”</li></ul>
+<h2>摘要 Digest</h2><h4>1. Haemanthus拿到了融资，却没有能正常运转的产品</h4>
+<ul><li>Copeland最初觉得这条线索听起来像骗局：Elizabeth Holmes的伴侣又要创办一家血液检测公司。Evans回复他的询问时只说：“哪家创业公司？”Haemanthus这个名字取自血百合，提出以每次约1美元的价格为宠物检测，替代一项500美元的兽医血液检测。让Copeland意外的是，Evans不仅愿意交谈，而且很有亲和力，没有一上来就摆出敌意。</li></ul>
+<ul><li>Read猜测，宠物检测可能面临较低的监管门槛。Copeland给出的回应很具体：Evans把2024年10月与USDA的往来信件发给他，作为公司获准经营的证据。“我打给USDA，他们说这不是那个意思。”这段对话说明Evans对信件的解读存在争议，并不能证明Read问题中预设的监管许可已经到位。</li></ul>
+<ul><li>这家初创公司已经融到约300万美元。Evans一再邀请Copeland去实验室参观，后来才承认实验室还无法运作。Copeland认为这笔钱不足以支撑一家血液检测公司，并把“融到钱”和“有一个能做出任何东西的产品”区分开来。Griffith则提出异议：“总得从某个地方起步吧。”她指出，Theranos最早拿到的支票可能也不大。</li></ul>
+<ul><li>Copeland也质疑了影片呈现的时间线：2023年的通话并不是他调查的那家公司在认真募资，但可能只是一些随意的交谈。Haemanthus实际大约在2024年才成立；Copeland报道时，公司仍在Austin的一栋住宅里办公。他说Holmes不能担任公司管理职务，但非正式提供建议更难监管。Griffith则指出，Holmes并未出现在公司的专利中。</li></ul>
+<h4>2. 创始人友好有其边界，但逆势下注的资本仍有可能出现</h4>
+<ul><li>Evans接触过Jim Breyer和Michael Dell，但Copeland通过记录找到的那位投资人，在Austin经营一家西班牙小吃餐厅；Evans称此人是朋友。Griffith强调，Breyer公开拒绝投资极不寻常：投资人通常不愿说某家初创公司没能通过他们的审查，因为担心显得不友好、不支持创始人。正是这种顾虑，也让那些不相信Theranos的人不愿公开发声。</li></ul>
+<ul><li>Griffith认为，这符合她所说的“挑衅型投资”先例：投资有争议的创始人，以此表明自己不受媒体批评或“取消文化”左右。Andreessen Horowitz向Adam Neumann的创业项目投资了超过3亿美元。但她几乎找不到投资对象确实因欺诈罪被定罪的类似案例。她提到，获赦的Nikola创始人Trevor Milton正在筹备新一轮募资；当时公司正准备对外融资。</li></ul>
+<ul><li>Copeland与Griffith的分歧在于投资动机：金融圈的人就爱“证明记者错了”，新一轮批评反而可能促成反向下注。Griffith认为，融资能否成事取决于Holmes是否获赦；赦免会让投资人有一个可以向LP解释的故事。Read把这种可能性与Evans日益右翼化的政治立场，以及试图将Holmes包装成科技右翼代表的做法联系起来；但没有人声称融资或赦免已成定局。</li></ul>
+<h4>3. 亲密情感与形象管理交织在同一段关系里</h4>
+<ul><li>影片中两人一起创业的画面让Copeland感到意外，因为Evans此前把Holmes说成与公司无关：她不在路演材料里，几乎成了“那个不能提起的人”。Copeland反复经历的是，Evans邀请他随便提问，之后却只选择性披露信息。看到Evans主动回答别人还没问的问题，也让他想起一位刚接受过公关培训的公司高管。</li></ul>
+<ul><li>Griffith认为，Evans在一封长达8页的量刑求情信中表达过类似的观点。信中的论点并不是Holmes是一位优秀的传统销售人员，而是她对某些事情深信不疑，这种确信本身很有吸引力：“Liz根本不会推销东西。她只是对一些事情深信不疑，这种程度令人着迷。与其说她是表演者，不如说她更像狂热信徒。”Griffith认为，影片延续了这种叙述：一个与众不同的人，因为太相信自己的想法而造成沟通失灵。</li></ul>
+<ul><li>尽管如此，Griffith认为两人的关系或许是影片中最真挚的部分；Copeland从他们一起做鸡蛋的场景里看到了熟悉的日常亲密感。Carreyrou之后的评价则没那么宽容：Evans既是受骗者，也是投机者，既有感情，也能从关系中获得事业机会。他相信Holmes知道两人可能从最初的A24交易中获利——“她不可能不知道”——并认为数字分身项目具有剥削性。影片还揭示，Evans在运营Holmes的Twitter账号，但两人的谈话没有说明Holmes是否提供了具体措辞，或是由Evans代她发帖。</li></ul>
+<h4>4. 硬件揭示了失败的雄心与实际欺诈之间的区别</h4>
+<ul><li>被问到最明确的证据时，Carreyrou把Holmes在2014至2015年明确宣称的能力——只用一滴指尖血就能完成数百项检测——与Edison实际能做的12项检测相对照。即便这12项也不可靠：“每一个结果都必须作废。”在他看来，这一落差有他的调查报道和庭审证据共同支撑，并非取决于对Holmes性格或表达方式的解读。</li></ul>
+<ul><li>纪录片中打开包装展示的设备，还涉及另一层区别。举报者Tyler Shultz指出，它是miniLab，不是用于患者检测的Edison。miniLab原本想整合更多组件和功能，但始终没有完成，也没有被认为适合用于真实患者检测。Carreyrou认为，它没有任何一项经过验证的检测；把它摆出来展示具有误导性。</li></ul>
+<ul><li>Carreyrou不接受围绕“能”字的争论——它究竟指当下具备的能力，还是未来某种假设中的可能性。“那台机器什么都做不了。”但他仍然区分了能力与意图。他不认为Holmes离开Stanford时就已经计划欺骗人们。他认为Holmes想效仿Steve Jobs，也真心希望自己的想法能成功；之后，她才一步步走上偷工减料和说谎的路。</li></ul>
+<ul><li>他认定的关键时间点是2013年秋季，当时Theranos在Walgreens上线服务，却没有可靠的技术。公司改装了Siemens设备，并预先稀释指尖采血样本，让样本量足以进行检测。但这些设备随后还会再次稀释样本，可能影响准确性。关键在于这一操作机制：Theranos在改变另一家公司的设备使用条件后开展检测，却把服务说成是由自家突破性技术提供的。</li></ul>
+<h4>5. 控制权与恐吓，推翻了Sunny独自负责的说法</h4>
+<ul><li>Read提出了观众最有力的另一种解释：整件事会不会都是Balwani的责任？Carreyrou回答：“不可能。”从大约2009年到2015至2016年间的数千条短信显示，这对伴侣会互相通报情况，一起经营Theranos。他们可能相互影响，把对方带向错误方向；但Holmes是CEO、董事会主席，掌握约90%的投票权。Carreyrou认为她承担的责任略大一些：“她在操盘这场掩盖行动。”</li></ul>
+<ul><li>Carreyrou把相关线索追溯到临床实验室主任Adam Rosendorff。大约在2015年2月两人第一次交谈时，Rosendorff提到了Tyler Shultz。当时Shultz已经试着向Holmes反映问题，但Holmes让他去找Balwani和律师；他也告诉了祖父、Theranos董事会成员George Shultz，但祖父不相信他。Carreyrou联系Shultz后大约两个月一直没有收到回复，随后Shultz却突然打来了电话。</li></ul>
+<ul><li>Theranos的回应让Shultz的生活“变成一场噩梦”。Carreyrou说，Tyler在祖父位于Stanford的家中遭到突袭；在场的人试图逼他说出自己是否正在和Carreyrou联系，让他签文件撤回指控，并说出其他消息来源。他父母几乎被律师费拖垮，他则睡觉时把刀放在枕头底下。Carreyrou称之为“一场无情的掩盖”，强调公司试图阻止信息曝光，而不只是反驳报道。</li></ul>
+<ul><li>2015年9月前后，也就是报道刊出不到一个月前，Holmes还直接向Murdoch求助。Carreyrou后来才知道，Murdoch投资了1.25亿美元，是Theranos最大的单一投资人。Holmes去了他位于News Corp的办公室；那里比《Journal》新闻编辑部高3层。她请Murdoch叫停这篇报道——财务关系与威胁这笔投资的调查报道，就这样直接撞在了一起。</li></ul>
+<h4>6. 同情Holmes，不代表接受她的说法</h4>
+<ul><li>Carreyrou认为Holmes听得懂“谁是一垒？”这段对话，也是在“装糊涂”，以强化Fielder提出的观点：她感知世界的方式与别人不同。Read质疑他的判断有多确定。Carreyrou提到，他多年观察过Holmes的SEC问询、庭审证词和公开回应，包括他第一篇报道刊出约10天后的一次会议发言。他的表述仍留有余地：他“基本上”不接受这种解释，并认为她明知故犯，说过重大的谎言。</li></ul>
+<ul><li>他明确表达了同情。美国刑事司法体系严厉，11年3个月的刑期“确实相当重”，可能与罪行不成比例。他也相信，当Holmes在孩子们就在附近时和律师谈起监狱，落下的眼泪是真实的。Read看重的是影片既能让观众产生同情，又没有抹去那份解释她为何入狱的严厉记录。</li></ul>
+<ul><li>被问到Holmes为什么仍值得关注时，Carreyrou指向她自己的主动选择：入狱前34天，她让电影制作人进入家中，重述这段故事并争取同情。他怀疑最终结果并非她所愿，因为在他看来，影片对两位伴侣都不利。影片重新引发关注，也让读者去读《Bad Blood》；他的出版社刚刚加印了1万册。</li></ul>
+<ul><li>最后一个问题区分了两件事：无法认识现实，还是拒绝接受现实。Carreyrou不接受Holmes已经不知道自己撒过谎的说法。他再次提到Davila法官在量刑时的观察：Holmes一次次有机会承认患者、员工、医生和投资人遭受了伤害。在他看来，她从未承认过哪怕一部分责任；持续否认，也无法说服他相信她没有意识到自己的所作所为。</li></ul>
+<p>来源：<a href="https://www.nytimes.com/column/hard-fork">Podcast</a></p>
+<p>原文链接: <a href="https://bidclub.ai/zh/e/spoiler-filled-guide-you-can-see-everything-re-a">https://bidclub.ai/zh/e/spoiler-filled-guide-you-can-see-everything-re-a</a></p>]]></content:encoded>
+</item>
 <item>
 <title>Vol.251 对话邓康明：跟（可能是）中国最懂组织的人聊组织与管理</title>
 <link>https://bidclub.ai/zh/e/gaonengliang-2026-12-25-vol-251</link>
@@ -231,6 +274,62 @@
 <ul><li>Prakash提出“AI版格拉斯—斯蒂格尔法案”：前沿公司出售智能，但不进入广告或制药研发等下游业务。它针对的是权力集中，与失控风险分开处理。Jha的有条件偏好也体现了这一担忧：如果指数增长延续，他宁愿持有一家拥有GPU的模型公司，因为他看不出OpenAI或Anthropic有什么理由不能成为仅存的垄断者。</li><li>Liccardo认为业务分离的提议值得探讨，但表示这是他第一次听到，还没有形成定论。他认为市场集中与就业冲击是相互关联的挑战。现有反垄断工具需要更有效地使用，也可能需要修订；不少法律条文已经有70多年历史。他希望投资人类技能能帮助劳动者应对冲击，但这只是希望，并非有把握的预测。他也希望AI最终能带来更多休闲和家庭时间，同时追问，如何在这场风险重大的技术转型中注入人类智慧。</li><li>Labenz质疑反垄断法会阻止实验室就安全节奏达成一致的说法，同时提出针对危险训练做法的窄范围合作豁免。Liccardo支持建立有限、由联邦政府监督的安全合作渠道。国际专家对话也应有类似法律通道保护，可以通过登记和监督来实现，避免竞争妨碍讨论共同风险所必需的问题。</li><li>Liccardo邀请大家通过sam.liccardo@gmail.com和samstack.us提交具体落地建议。Labenz呼吁前沿领域的研究人员走出发现竞赛，回应这些问题。他提出圣诞节当天暂停一天，作为一种小型“原型节奏管控机制”：一天不推进前沿能力。他更深层的问题是，研究人员是否沉醉于进步，以至于没有像分配稀缺的人类思考资源来追逐下一个突破那样，认真思考更广泛的后果。</li></ul>
 <p>来源：<a href="https://www.youtube.com/watch?v=iPmKODJXwbY">YouTube</a></p>
 <p>原文链接: <a href="https://bidclub.ai/zh/e/ai-am-gpt-ada-discovery-machine-anthropic-s-slid">https://bidclub.ai/zh/e/ai-am-gpt-ada-discovery-machine-anthropic-s-slid</a></p>]]></content:encoded>
+</item>
+<item>
+<title>语言究竟有多么深植于人性？——Yosef Grodzinsky</title>
+<link>https://bidclub.ai/zh/e/deeply-human-is-language-yosef-grodzins-9e013a55</link>
+<guid isPermaLink="true">https://bidclub.ai/zh/e/deeply-human-is-language-yosef-grodzins-9e013a55</guid>
+<pubDate>Thu, 24 Dec 2026 17:20:08 +0000</pubDate>
+<category>Machine Learning Street Talk</category>
+<category>mlst</category>
+<description>ChatGPT 5.5 限制 ChatGPT 3 曾过于宽松接受的省略结构解读；Grodzinsky 怀疑它运用了语义学教材知识。Scarfe 追问这种解释是否揭示答案的实际生成过程；儿童在3岁时就能处理省略结构，且语言输入量远少于ChatGPT。</description>
+<content:encoded><![CDATA[<p><img src="https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/4981699/4981699-1798132764711-897c0982b00978.jpg" alt="" /></p>
+<p><em>Machine Learning Street Talk · Tim Scarfe、Yosef Grodzinsky、Denise Kalbe、Markus Cremer、Thomas Lippert · 2026-12-24 · 80 min · 原语言 EN</em></p>
+<p>ChatGPT 5.5 限制 ChatGPT 3 曾过于宽松接受的省略结构解读；Grodzinsky 怀疑它运用了语义学教材知识。Scarfe 追问这种解释是否揭示答案的实际生成过程；儿童在3岁时就能处理省略结构，且语言输入量远少于ChatGPT。</p>
+<h2>要点 TL;DR</h2><ul><li><strong>语言表现更好，本身并不能证明对人类语言的解释更好。</strong>Yosef Grodzinsky 区分了工程上的实用性与认知模型：ChatGPT 能处理让人类难以应付的6层嵌套结构，但要解释人类语言，模型应当“在人类失灵的地方也失灵”。能力越强，科学解释与人类认知之间的落差可能越大。</li><li><strong>省略结构测试显示模型确有进步，但进步的原因仍未厘清。</strong>Grodzinsky 称，ChatGPT 5.5 会正确限制 ChatGPT 3 曾过于宽松接受的解读；他最近测试时，Claude 仍然放行了过多解读。他猜测模型是在聪明地运用语义学教材，但 Tim Scarfe 追问：这种解释是否揭示了产出答案的实际过程？</li><li><strong>人类习得语言的过程，为训练效率和评估方式设下了高门槛。</strong>Grodzinsky 宽松估算，儿童到6岁可能接触过约3000万句话，而大语言模型训练数据以数十亿计；他说，儿童3岁时就能处理省略结构。他反对常见文本基准测试：这就像一辆“只能在直线上行驶”的自动驾驶汽车。</li><li><strong>脑科学证据让语法理论接受超越对话流畅度的检验。</strong>Grodzinsky 将特定的理解障碍与 Broca 区损伤、脑成像及清醒手术中的电刺激联系起来。患者面对复杂结构时靠猜作答，20题大约答对10题；他的研究原则是“认知的组成部分与大脑的组成部分”。</li><li><strong>基于预测的解释必须说明患者失去了哪些语言能力。</strong>谈到 Broca 失语症，Grodzinsky 强调，“the”等极高频词会系统性地从患者言语中消失，尽管他们说话仍然连贯。理论还必须区分陌生的合语法句子与陌生的不合语法句子，即便两者出现频率都接近零。</li><li><strong>最明确的工程建议，是扩大模型对结构的覆盖，尤其是涉及重大后果的文本。</strong>Grodzinsky 认为，维基百科反复呈现常见句式，却漏掉重要的其他结构。他举出的实际测试，是机器生成的合同中一个涉及“100万美元”的歧义；语言学家可以改进训练集、基准测试，并可能进一步影响模型架构。</li><li><strong>如果工程师能把语言学约束接入注意力运算，语言学知识或能减少计算量。</strong>Grodzinsky 提议约束矩阵乘法，让不必要的运算归零，从而可能降低耗电量。他借用 Joel Mokyr 的观点提出更广泛的警示：科学基础若不持续拓展，技术发展就会遭遇“边际收益递减”。</li></ul>
+<h2>摘要 Digest</h2><h4>1. 语言研究需要一张足够精确、能检验各个组成部分的地图</h4>
+<ul><li>Grodzinsky 在20世纪80年代初从失语症研究起步，追问脑损伤如何让特定语言能力消失。神经学界约从1860年起就在定位语言功能，但通常只把语言分成说、听、复述、读、写几类。他转而追问句法结构和语法运算在脑中的位置，概括为“认知的组成部分与大脑的组成部分”。</li></ul>
+<ul><li>Jülich 研究中心的参观说明了为什么仅凭大脑表面解剖结构并不够。Broca 区包括44区和45区，但大约三分之二的皮层组织藏在脑沟里，肉眼可见的解剖标志也无法清楚划定边界。沿着 Brodmann 的思路，Grodzinsky 认为，细胞的显微结构或许能更好地划分功能区域；而且不同个体的大脑差异很大。</li></ul>
+<ul><li>Denise Kalbe 展示了厚度为50微米的切片；另一位研究人员[说话者？]解释，切片过程在零下50度进行。变形的切片必须先展平，再与块面照片和 MRI 图像配准，才能把患者的病变重建成三维图像。Grodzinsky 将这种弥散性退化与中风区分开来：中风造成的局灶性病变有时可以精确划界和测量。</li></ul>
+<ul><li>偏振光成像利用髓鞘的双折射现象显示神经纤维；旋转滤光片则能提供纤维方向信息。一位研究人员[说话者？]介绍，他们将切片拼合成三维图谱，并用这些数据训练脑基础模型。附近的 Jupiter 被称为“可能是全球最大的 AI 训练机器之一”。</li></ul>
+<h4>2. 输出流畅，仍未回答核心基准问题</h4>
+<ul><li>Grodzinsky 质疑 Geoffrey Hinton 关于神经网络在语言处理上胜过 Chomsky 学派的说法：“他用什么基准测试得出了这个笼统结论？”会讲故事、做摘要、对话听起来像真人，都不能证明模型覆盖了语言结构。只测普通文本，就像造出一辆“只能在直线上行驶”的自动驾驶汽车。</li></ul>
+<ul><li>Scarfe 认为，统计模型已经驳倒 Chomsky 对它们解决语言习得问题的质疑。Grodzinsky 的比较重点在输入量：宽松估算下，儿童到6岁可能接触约3000万句话，而当代模型接触的是“数十亿、数十亿”句话。儿童大约接触1500万句话后，3岁时就能理解省略结构。因此，学习条件和测试内容都至关重要。</li></ul>
+<ul><li>在2023年6月的存档影像中，Chomsky 说模型或许能揭示语言的一些信息，但“认为它能告诉我们些什么的人，有责任拿出证据”。已出版文本只是偏斜且经过规范化处理的语言产出样本。语言产出也受记忆限制影响；这些限制会影响人们说什么，却未必定义了他们底层的语言能力。</li></ul>
+<h4>3. 省略结构显示模型有所进步，却没有解释进步如何发生</h4>
+<ul><li>在“John 烤了面包，Mary 一个蛋糕”这句话里，Mary 烤了蛋糕；省略的动词不能随意解读成“吃了”或“想要”。Grodzinsky 提出的更严格测试是“John 遛了他的狗，Bill 和 Mary 也一样”。按他的分析，所有人都可以遛 John 的狗，也可以各自遛自己的狗；但 Bill 遛 Mary 的狗、Mary 遛 Bill 的狗这种解读不成立。</li></ul>
+<ul><li>Grodzinsky 设计了一个允许多人共用狗的语境，测试模型接受哪些解读。最初，模型把所有可能性都接受了；他在谈话前几天测试 Claude 时，Claude 仍然如此。之后 ChatGPT 排除了不允许的解读。他明确追问：“为什么 ChatGPT 5.5 在这里比 ChatGPT 3 更好？”同时承认，新模型确实正确解析了这个案例。</li></ul>
+<ul><li>他给出的解释是，模型“晚餐吃了一本语义学教材”。模型的回答用了语义学教材中的 lambda 抽象符号；在他看来，这不太像模型独立发明了这套分析。他认为，这是模型聪明地应用已有语言学知识，而不是从零学会了这些约束。</li></ul>
+<ul><li>Scarfe 提出的反问值得保留：思维链究竟是“新闻发言人”，还是“指挥者”？看似合理的解释可能只是事后编造。Grodzinsky 认为，能给出正确的教材式解释，更可能说明模型在聪明地应用知识；但他也承认这种判断有局限：“我们不知道生成过程是什么。我们只有输出。”这就是可解释性问题。</li></ul>
+<h4>4. 模型越强，越可能无法模拟人类的局限</h4>
+<ul><li>Grodzinsky 承认，大语言模型的方法或许适合工程应用：“我不是评判这件事的合适人选。”但要解释人类认知及其在神经组织中的实现，就需要另一种路径。Chomsky 用实用转录和推土机来说明两者区别：“这比徒手清雪容易得多，但它对科学没有贡献。”</li></ul>
+<ul><li>人类处理某些嵌套结构会遇到困难，例如“The man who the woman who the child kissed saw fell”。Grodzinsky 用6层这样的嵌套结构测试 ChatGPT，模型轻松应对。Scarfe 指出，工程师可能正希望模型具备这种能力。Grodzinsky 同意模型表现更好并不意外，但坚持认为，这没有复现人类的局限。</li></ul>
+<ul><li>算力更强，因此会让这一特定差距更大。“如果你至少想让机器模仿人类，那就要让它在人类失灵的地方也失灵。”约束条件必须能解释人类处理在哪些地方会失败。他还说，人工“神经元”与大脑结构之间的联系“充其量也非常牵强”。</li></ul>
+<ul><li>Danny Fox 提出的“GPT-N 问题”概括了这种反复出现的反驳：批评 GPT-3，就有人拿出 GPT-5，接着又说“GPT五加一”。Grodzinsky 承认模型会进步，但追问规模扩大为何能解决某个特定现象。他提到 BERT 有144个注意力头，同时承认自己不确定当下模型的数量。他也反对断言某些问题永远无解：“我不知道哪些东西我们永远不会知道，哪些东西我们终究会知道。”</li></ul>
+<h4>5. 语法既要解释结构限制，也要解释语言的创造力</h4>
+<ul><li>标题中的“深”，既指深度学习，也指 Chomsky 的“深层结构”，没有排除任何一方。Grodzinsky 强调语言运用的“创造性”：有限的资源可以支撑无限多的句子。他举例说，一颗绿色卫星将在5分钟后抵达，一名访客戴着红帽子、带着十字军盾牌。听者能立刻理解这句话；如今学生对此已不以为然，只会指着 ChatGPT。</li></ul>
+<ul><li>仅靠距离无法解释移位现象。Grodzinsky 对比“Which girl did John hear the rumor that Mary loves?”和“Which girl did John hear that Mary knows that Bill loves?”。按他的说法，前一句不合语法——“至少别人是这么告诉我的”——而依存关系更长的后一句却成立。理论必须解释为什么某些特定的结构关系不允许出现。</li></ul>
+<ul><li>早期生成语法可以不断累加规则，就像程序员可以“想写多少就写多少”。Grodzinsky 希望用更少、更抽象的原则解释跨语言现象。按他的理解，最简方案用 merge 概括层级组合，用 move 概括位置关系，而语言习得则补足尚未指定的元素。Chomsky 将 merge 描述为“二元集合构造”。</li></ul>
+<ul><li>Scarfe 追问，期待规则清晰可读是否“浪漫得不切实际”。Grodzinsky 为语言学与物理学相同的解释目标辩护。课堂上的气垫导轨会刻意近似无摩擦；没人会因为现实更复杂，就否定这个实验。语言学中的理想化同样是在隔离特定因素。他承认，任何语法理论都只是暂定的：没有哪个科学领域拥有不容置疑的终极理论。</li></ul>
+<h4>6. 病灶和手术让语法区别接受实验检验</h4>
+<ul><li>Grodzinsky 说，Broca 区受损的患者通常能理解“给我看正在推男孩的那个女孩”，但面对“给我看男孩正在推的那个女孩”时，表现接近随机猜测。20道复杂题大约答对10道，就意味着是在猜。他将两者差别与移位联系起来，并指出健康受试者的功能性 MRI 也显示 Broca 区参与其中。</li></ul>
+<ul><li>解剖图谱能帮助研究人员量化病灶与语言区的重叠程度。过去6到7年间，Grodzinsky 还参与设计了杜塞尔多夫清醒胶质瘤手术中的测试。医生用微弱电流暂时扰乱局部功能，同时让患者作答。他报告说，涉及移位的句法复杂句，以及包含额外否定的语义复杂句，都会让患者表现下降。</li></ul>
+<ul><li>Scarfe 提到前颞叶和中颞叶的研究结果。Grodzinsky 引用一篇发表于“2021年或2022年”的荟萃分析：按明确标准筛选后，所有纳入实验中稳定出现的区域只有 Broca 区。他批评用句子对比打乱词序的研究，以及一项基于 NPR 的自然语音研究缺少理论上定义清楚的对照：“这就像在粒子加速器里朝椅子开枪。”他把其他脑区激活视为稳定结果周围的噪声。</li></ul>
+<h4>7. 否定结构提示语言与推理之间可能存在连接</h4>
+<ul><li>否定结构提供了一项语义测试。“I have ever been to Jülich before”不合适，“I have never been to Jülich before”则成立。同样，说“不到一半”的熟人“曾去过 Jülich”没问题；说“超过一半”则显得奇怪。Grodzinsky 的解释是，“less”包含一个否定成分，能够许可否定极性词“ever”。</li></ul>
+<ul><li>反应时差异促使研究人员设计实验，定位这些表达带来的额外计算。Grodzinsky 说，相关研究成功定位了否定运算；对应脑区的激活位于语言区域与推理相关区域之间。他认为，如果存在一条把句子转换成逻辑表征的路径，“那就完全说得通”；但他把这条路径作为研究人员可能证实的假设提出。</li></ul>
+<ul><li>被问到失语症是否会损害推理能力时，Grodzinsky 回忆了早期的一般智力研究，并说：“我认为两者没有相关性”；他将那些测量与推理能力区分开来。他说，背外侧前额叶皮层“据说”参与推理。他提出的语言与推理接口，建立在句义和推理共享否定等逻辑成分之上，而不是把语言和思维视为同一回事。</li></ul>
+<h4>8. 预测必须解释选择性缺失和不可能的句子</h4>
+<ul><li>预测“the”后面很可能接一个名词并不难。更难的问题是，为什么 Broca 失语症患者会系统性地漏掉包括“the”在内的极高频词，尽管他们说话仍然连贯。Grodzinsky 认为，如果解释认为低频材料会先消失，就会与观察到的情况相反：“被省略的偏偏是频率最高的词。”</li></ul>
+<ul><li>Scarfe 追问，如果模型已经能解决所有问题，只剩下“反正没人会说的不合语法怪句子”，那又怎样？Grodzinsky 回答说，这些句子与他编出的卫星句，出现频率都为零或接近零，但模型只会拒绝其中一种。Chomsky 的说法点出了需要解释的问题：“为什么事情是这个样子？为什么事情不是那个样子？”</li></ul>
+<ul><li>Grodzinsky 欢迎大语言模型系统地实现语言学各组成部分，称这会是“对所有人都很棒的进步”。他回忆，Hinton 曾在20世纪80年代的 MIT 告诉 Jerry Fodor，各个模块都可以由小型神经网络构成。Chomsky 在存档材料中的立场则不同：在硅上复制有机系统的能力，或许能证明两者共享某些性质，但“这本质上不会告诉我们任何关于有机系统的事情”。</li></ul>
+<h4>9. 语言学能提供更好的测试，也能在有条件时降低算力消耗</h4>
+<ul><li>Grodzinsky 认为，用维基百科训练模型很浪费，因为许多句子重复同样的结构，另一些句式却完全缺席。当机器生成的合同出现涉及“100万美元”的歧义时，少见的复杂结构就变得重要。他表示，语言学家可以帮助构建训练集和基准测试，之后也可能影响模型架构：当用户必须对某种具体解读作出承诺时，结构覆盖就会直接关系到后果。</li></ul>
+<ul><li>他的效率建议有个前提：先弄清注意力头的功能。如果能把语言学约束写进注意力机制，让大量矩阵乘法归零，耗电量就会下降。“我从没想过自己会说这句话：‘用我们的语言学知识，因为这样能帮你省电费。’”</li></ul>
+<ul><li>视觉领域提供了“一项很好的标杆”。Dan Yamins、Rosa Cao 和 Jim DiCarlo 的研究，以及 Tomaso Poggio 团队的工作，都提供了模型结构与生物结构之间可测量的比较。Grodzinsky 希望语言研究也能提出同样明确的预测：“拿出证据来。”理论框架还能让意外现象变得重要，而不是让研究人员面对解释不了的输出，却只当作没看见。</li></ul>
+<ul><li>Grodzinsky 借用经济史学家 Joel Mokyr 的观点警告说，如果“知识基础”不持续拓宽，科学就会面临“边际收益递减”。Scarfe 举例说，柳树皮被使用了很久，之后才通过化学研究制成1897年推出的纯净、稳定阿司匹林；其作用机理直到20世纪70年代才得到解释。Grodzinsky 对工程师、语言学家和神经语言学家的建议很直接：“让我们一起合作。”</li></ul>
+<p>来源：<a href="https://podcasters.spotify.com/pod/show/machinelearningstreettalk/episodes/How-Deeply-Human-Is-Language---Yosef-Grodzinsky-e3uvaiu">Podcast</a></p>
+<p>原文链接: <a href="https://bidclub.ai/zh/e/deeply-human-is-language-yosef-grodzins-9e013a55">https://bidclub.ai/zh/e/deeply-human-is-language-yosef-grodzins-9e013a55</a></p>]]></content:encoded>
 </item>
 <item>
 <title>乔姆斯基的门生谈语言与AI——Yosef Grodzinsky</title>
@@ -735,6 +834,37 @@
 <ul><li>Pumpanomics的比喻是把投资组合当成一块肥皂（"treat your portfolio like a bar of soap"）：“摸得越多，它就越小。”反复轮动意味着买什么、何时买、何时卖都必须判断正确。他不认为自己能在芯片股或Micron上战胜华尔街；加密货币才可能是他的优势所在。这是他第一个没有工作的周期，以前上班能减少信息过载，也减少他因恐慌卖出的机会。</li><li>Thread Guy的年度复盘给出了依据：利润来自持有超过7天的交易，持有时间更短的交易整体亏钱。即便快速交易一开始盈利，24小时内重新入场也常把利润亏回去。他把2027年的主题定为“慢下来”。大赚之后是他损失第二严重的时段，因为重新买回去的冲动可能抹掉刚刚到手的利润。</li><li>持续获取信息既是优势，也是风险。Thread Guy举例说，他在盘后流动性稀薄时，很快就看到Jensen称Marvell是“下一家市值1万亿美元的公司”，当时Marvell市值约1,000亿美元。关键是“忽略其中99%的信息”。他用扑克打比方：无聊时拿10-7不同花加注3次；在Twitter上交易，则要让整个过程变得无聊。</li><li>Pumpanomics会单独设一个“解痒”组合，如果资金归零，也不会马上补回去。“我已经因为Meme币被罚停赛了”，意思是短期内不会再下50万美元的赌注。持有现货让他更容易安心过夜。他把每分钟赚25,000美元、或每分钟亏30,000美元，都当成“电子游戏里的钱”；大赚之后买点看得见、摸得着的东西，既能获得多巴胺，也能让自己停下来，暂时不再交易。</li></ul>
 <p>来源：<a href="https://www.youtube.com/watch?v=eSG7DIoR8DY">YouTube</a></p>
 <p>原文链接: <a href="https://bidclub.ai/zh/e/he-lost-3m-memecoins-here-s-he-made-it-back">https://bidclub.ai/zh/e/he-lost-3m-memecoins-here-s-he-made-it-back</a></p>]]></content:encoded>
+</item>
+<item>
+<title>最佳创始人、最佳投资人、最大逆转与年度惊喜 | 2026创业公司大奖</title>
+<link>https://bidclub.ai/zh/e/best-founder-best-investor-biggest-comeback-surp</link>
+<guid isPermaLink="true">https://bidclub.ai/zh/e/best-founder-best-investor-biggest-comeback-surp</guid>
+<pubDate>Tue, 22 Dec 2026 15:00:09 +0000</pubDate>
+<category>20VC</category>
+<category>20vc</category>
+<description>Alex Karp 重塑 Palantir，增长率从13%升至接近100%；Dario领导的Anthropic则被称已盈利，估值超过2万亿美元。评审区分经营成绩与风投账面加价：Perplexity企业业务达10亿美元，但AI搜索份额仍约1%；Snowflake营收80亿美元，增长45%。</description>
+<content:encoded><![CDATA[<p><img src="https://i2.ytimg.com/vi/utTTa5vPlrw/hqdefault.jpg" alt="" /></p>
+<p><em>20VC · Harry Stebbings、Jason Lemkin、Rory O’Driscoll · 2026-12-22 · 54 min · 原语言 EN</em></p>
+<p>Alex Karp 重塑 Palantir，增长率从13%升至接近100%；Dario领导的Anthropic则被称已盈利，估值超过2万亿美元。评审区分经营成绩与风投账面加价：Perplexity企业业务达10亿美元，但AI搜索份额仍约1%；Snowflake营收80亿美元，增长45%。</p>
+<h2>要点 TL;DR</h2><ul><li><strong>创始人奖看重的是早期转向 AI，并拿出可量化的成果。</strong> Lemkin 选择 Alex Karp，称他在 2023 年重塑 Palantir，将当年第二季度 13% 的增长推向接近 100%：“Show me your Karp”（拿出你的 Karp）。O’Driscoll 选择 Dario，认为 Anthropic 已从挑战者成长为盈利、上市、估值超过 2 万亿美元的公司。</li><li><strong>突破性公司的争论，分清了经营成绩与风投账面加价。</strong> O’Driscoll 把奖颁给 Scott Wu：Devin 起初看起来前景存疑，Cognition 以 5 美分收购了“Windsurf 的残骸”，如今他的公司估值达 600 亿美元，高于 Cursor。Rory 还提到 Higgsfield 营收超过 50 亿美元、估值 150 亿美元，以及 Kalshi 交易量超过 50 亿美元、估值超过 400 亿美元。</li><li><strong>最有分量的逆转，来自原有切入点不够用时及时调整方向。</strong> Perplexity 虽然在 AI 搜索中的份额仍约为 1%，却已转向企业客户为主，做成 10 亿美元业务。Snowflake 估值从 290 亿美元升至 450 亿美元，营收达到 80 亿美元、增长率升至 45%，让 Lemkin 得出结论：Snowflake 和 Databricks“都是赢家”。</li><li><strong>投资人奖项由 Anthropic 领跑，早期的大额押注如今显出决定性。</strong> O’Driscoll 特别提到 Spark 在 2023 年市场低迷、公司尚无营收时，向 Anthropic 4 亿美元 C 轮投了 7500 万美元。Kutcher 的 B 轮投资、Amazon 的战略持股，以及 Ravi 的 10 亿美元承诺，展示了押注同一场“范式转变”的不同路径。</li><li><strong>即使客户先自己搭建第一版，有用的智能体也在扩大应用软件的市场空间。</strong> Lemkin 自研的营收智能体基本谈成了一笔 7.5 万美元赞助，但前后投入了 1600 小时开发和学习。他按自己的时间折算出 32 万美元成本，认为供应商可以收取 15万至20万美元外加 tokens；产品够用之后，他仍主张“买，不要自己造”。</li><li><strong>云软件股反弹掩盖了板块内部的伤亡。</strong> Lemkin 指出，云软件组合较低点上涨 70%，年内上涨 20%；与此同时，Adobe 预计明年 Creative 增长约为 0%。他认为多数软件公司都成了“行尸走肉”，并表示 2027 年不会投资以人为中心的软件。</li><li><strong>公开市场最大的意外，是 AI 热度没能预测赢家股票。</strong> O’Driscoll 表示，七大科技股中有 4 家跑输标普 500，而 Apple 年初至今上涨 23%、领跑大盘；Meta 和 Amazon 也实现超额收益。他用“印钞并回购股票”形容赢家，尽管台上嘉宾一直在嘲笑 Siri。</li></ul>
+<h2>摘要 Digest</h2><h4>1. 早期转型赢得创始人奖</h4>
+<ul><li>对 Lemkin 来说，Alex Karp 的关键在于转型时机：Palantir 在 2023 年就开始为基础模型重塑业务，当时第二季度增长率只有 13%；不是等到 2026 年底才承诺要行动。他说，如今公司的增长率已接近 100%，公开市场云软件公司的市销率也无人能及。“Show me your Karp”（拿出你的 Karp）这句话，是在提醒还停留在讨论重组的创始人拿出行动。</li><li>O’Driscoll 评选 Dario 时采用了读罗斯福传记的标准：比较起点与最终成就。他说，Anthropic 如今已盈利、上市，是增长最快的公司之一，估值超过 2 万亿美元。Stebbings 强调了公司在与 OpenAI 竞争时展现出的领导力，以及留住团队的能力。O’Driscoll 认为，竞争对手抱怨 Anthropic 滥用权力，恰恰说明它已经拥有实质影响力。</li><li>Stebbings 认为 Sundar 也应获得逆转奖的认可：尽管有人预言广告会消亡，Google 搜索营收第三季度仍增长 12%，云业务增长超过 100%。Gmail 和 G Suite 的入口优势，也让 Google 在助手产品上更占先机；Sergey Brin 回归同样值得提名。Lemkin 则单独肯定 Zuckerberg 借助 Muse 和积极招人，让 Meta 重回 AI 牌桌。</li></ul>
+<h4>2. 突破型创始人做出新赛道，也做出估值加价</h4>
+<ul><li>Lemkin 提名 Noah Shin 为突破型创始人，理由是其公司估值从 5000 万美元跃升至 100 亿美元，甚至可能达到 300 亿美元；同行纷纷效仿，也说明市场开始关注他。O’Driscoll 提名 Ali Ghodsi，称他抓住智能体对数据的需求并推动 Databricks 落地，而公司的 7 位创始人至今仍在一起。他还肯定 ElevenLabs 抢在大型模型厂商前面建立优势，避免沦为同质化商品。</li><li>O’Driscoll 把奖颁给 Scott Wu，同时区分经营成绩与风投账面加价。Devin 起初看起来前景存疑，后来 Cognition 在一笔并购中以 5 美分收购了“Windsurf 的残骸”。Wu 的公司如今估值 600 亿美元，高于 Cursor。一位他信任的被投公司 CTO 很早就看好 Devin，但 O’Driscoll 承认：“我当时没看懂。”他称这个结果是“年度账面回报加价”。</li><li>O’Driscoll 还提到 Higgsfield 的 Alex Mashrabov：营收超过 50 亿美元，估值达到 150 亿美元；他认为年初时公司估值可能只有 10 亿美元。他也选择 Kalshi 和 Tarek：交易量超过 50 亿美元，估值超过 400 亿美元。对于 Kalshi 与 Polymarket 的竞争，他的结论毫不含糊：“这就是 Kalshi 的天下。”</li></ul>
+<h4>3. 逆转比拼的是适应能力，而非守住最初的切入点</h4>
+<ul><li>O’Driscoll 提名 Perplexity，理由是搜索逐渐成为各大模型的标配后，公司及时调整了业务。他称 Perplexity 已经做成 10 亿美元业务，营收绝大部分来自企业客户；Stebbings 也披露自己是投资人。Lemkin 补充了一个关键限定：Perplexity 在 AI 搜索中的份额仍约为 1%，但公司没有被困在最初的品类里，而是继续建设新业务。他认可这种调整速度。</li><li>对 Lemkin 来说，Snowflake 证明了 Databricks 无需独占复苏行情。Snowflake 营收达到 80 亿美元，估值从 290 亿美元升至 450 亿美元，增长率加速至 45%。他回忆，约 30%至40% 的企业会在两个平台上都运行工作流。“它们都是赢家”：客户同时部署两者，说明一家并不需要把另一家挤出市场。</li><li>Lemkin 对 Plaid 的提名还带有保留：他没看到具体数据。此前一笔交易曾以 60 亿美元估值讨论，但最终未能成交；公司之后估值达到 130 亿美元，他预计 Plaid 可能在第一季度以约 150 亿美元估值 IPO。他对公司的 AI 判断，来自观察自己使用的智能体如何通过 Plaid 接入金融服务。</li><li>Stebbings 提到 Alex Atallah 从 OpenSea 转向 OpenRouter 的两年历程，立刻得到其他人的认同。台上嘉宾称，Stripe 收购 OpenRouter 后，公司实现了指数级增长。Stebbings 也提名 Okta，但这一选择引来质疑：营收超过 35 亿美元、估值 400 亿美元确实亮眼，Lemkin 却认为安全行业的整体顺风抬高了几乎所有公司。热门赛道让企业可以“跟着大盘走”，也让单家公司执行力更难判断。</li></ul>
+<h4>4. 支撑型运营者为创始人腾出施展空间</h4>
+<ul><li>O’Driscoll 肯定 Alex Wang 领导的 Scale AI 产品，认为它让 Meta 又投入 1000 亿美元显得有了合理去处。Lemkin 说，如今回头看，Scale 交易像是一笔花得值的钱，尽管他当时曾怀疑这笔投资：集结高价明星阵容，让他想起科比与 Shaq 后期的湖人队又签下 Karl Malone，结果仍未能再次夺冠。</li><li>对 O’Driscoll 来说，Gwynne Shotwell 值得肯定。她推动 SpaceX 从太空业务转向电信，如今又进入 AI，同时每年管理约 100 次发射。Lemkin 认为，只要有一套平台由可靠的人运营，Musk 就能腾出精力管理其他业务：“不管她拿多少薪酬，都拿少了。”</li><li>Lemkin 选择 Shopify 的 Harley，称他能应对董事会、市场和媒体，同时 Tobi 不断重塑公司、裁员并扩展商户服务。他承认自己是在外部观察两人的合作关系，但看到了其中的杠杆效应：有可信赖的运营者在身边，创始人就能腾出空间推动艰难变革。</li><li>O’Driscoll 选择 Ramp 联合创始人 Karim Atiyeh，肯定他在技术、基础设施、工程和招聘上的贡献；他还提名 Anduril 的 Brian Schimpf，称他负责运营业务，让 Palmer Luckey 专注于吸引关注。Stebbings 说，Schimpf 确保“钱能进来，车能准点发车”。</li></ul>
+<h4>5. Anthropic 横跨多个阶段，拿下投资人奖项</h4>
+<ul><li>O’Driscoll 把评奖时间点定在 2026 年，因为今年做出的投资决策现在已经能看出质量，而今年最好的决策还无法下定论。他选择 Spark：在 2023 年市场低迷、Anthropic 尚无营收时，Spark 向其 4 亿美元 C 轮投资了 7500 万美元。O’Driscoll 认为，当时的文字记录足以证明，这是一项主动押注范式转变的投资，而不是单纯追着 OpenAI 跑。</li><li>Lemkin 选择 Ashton Kutcher 对 Anthropic 3500 万美元的 B 轮投资，认为这体现了理想的风投路径：无需打造一个庞大机构，也能获得巨大的回报。讨论中提到，Sound Ventures 的投资组合大约只有 6 家公司，包括 OpenAI、Anthropic 和 World Labs，基金价值超过投入资本的 25 倍。Stebbings 赞赏 Kutcher 的观点：此前的行动，创造了后来写下关键支票的机会。</li><li>Lemkin 将企业投资方的奖颁给 Andy Jassy 领导的 Amazon：Microsoft 已经拥有 OpenAI 时，Amazon 与 Anthropic 建立了合作关系。台上嘉宾估算 Amazon 持股约为 12%，如果计入认股权证，可能达到 20%；O’Driscoll 强调，Amazon 在谈判中占据强势地位。Lemkin 还肯定 Ken Griffin 在市场动荡时部署资本的能力，但承认自己不知道具体回报。</li><li>Lemkin 提到 Ali Partovi 投资的 Cursor，估值达到 600 亿美元；Applied Compute 估值 45 亿美元，Kalshi 估值超过 400 亿美元。O’Driscoll 补充说，他去年就提名过 Partovi。Ravi 向 Anthropic 投入 10 亿美元、对应估值 600 亿美元，也得到肯定。争议在于，单凭支票金额不该决定奖项；更值得肯定的，或许是 Lightspeed 已把大额投资变成可重复的投资机制。</li></ul>
+<h4>6. 新兴投资人的优势来自社群</h4>
+<ul><li>Stebbings 肯定 Anjney Midha 早期押注 Anthropic、Black Forest Labs、ElevenLabs、Mistral 和 OpenRouter。Lemkin 特别提到 Midha 的观察：当风投投资人还没看懂算力经济学时，对冲基金投资人已经理解了其中的逻辑。他提醒，随着从业时间拉长，这种视角可能消失：在行业外做了 10至15 年，最后也可能变成圈内人。</li><li>Lemkin 提名 Josh Browder，理由是他真心与年轻创始人交朋友，并提到 Browder 很早就认识 Adam。Browder 曾参加 Thiel Fellowship，也有助于建立这类关系。O’Driscoll 解释了其中的机制：50 或 60 多岁的投资人可能很难给 25 岁的创始人排出名次，但“所有 25 岁的人都知道最优秀的是谁”。</li><li>Lemkin 选择 Carlo Agustinelli 和 Coco 的 Nova Holdings 作为突破型基金，称 Instinct 和 Applied Compute 体现出一个投资品牌正从默默无闻中崛起。Factory 也因持有 Anthropic 股权而获得另一项提名。更广泛的讨论认为，能在人才尚未声名鹊起前提供接触机会的社群，最有价值。</li></ul>
+<h4>7. 智能体打开应用市场，供应商至今服务不足</h4>
+<ul><li>Lemkin 把 Muse 评为年度最佳软件：记忆、算力和浏览器交互让他“每天、整天”都能使用。Stebbings 现在大部分 ChatGPT 使用场景都转到了 Instinct，尤其是 WhatsApp 相关任务。O’Driscoll 认为 OpenClaw 在概念上推动消费者从聊天转向智能体，尽管它的创作者后来去了 OpenAI，市场关注度也随之消退。</li><li>Lemkin 自己搭建的“10K”营收智能体负责准备演示材料、跑外呼销售和处理获客；就在那天早上，它基本谈成了一笔 7.5 万美元赞助。他说，这套工具能帮助 3 个人拿下 2000 万美元营收。开发过程耗费 1600 小时，包括学习和反复迭代。现有 B2B 智能体的表现不如他的产品；他认为问题是“想象力不足”，而不是技术做不到。</li><li>Lemkin 按每小时 200 美元计算，1600 小时价值 32 万美元。他认为供应商收取 15万至20万美元外加 tokens，就能交付有价值的产品。如果 5 个资深用户都自己搭了一款市场上买不到的产品，可能还有另外 95 个人想用，却没有能力自己搭建。他称自己就是“买，不要自己造”的实践者，同时也承认，买不到所需产品时自己动手是合理的。</li><li>Waymo 是消费者端的例证：Lemkin 卖掉了自己的车，如今不再开车，也不怀念拥有汽车。高速公路权限变动曾让他很烦，包括一次进城耗时 90 分钟，但他预计这些问题最终会解决。摆脱汽车所有权，已经实实在在改善了他的日常生活。</li></ul>
+<h4>8. 市场反弹掩盖软件困境与政治风险</h4>
+<ul><li>O’Driscoll 对市场的意外判断，是 AI 的高关注度与股票回报之间出现落差：七大科技股中有 4 家跑输标普 500，而 Apple 年初至今上涨 23%、领跑市场。Meta 和 Amazon 也跑赢了大盘。如果买入这一篮子股票是为了获取 AI 敞口，投资者就会错过这家公司“印钞并回购股票”带来的教训。</li><li>Lemkin 认为，SaaSpocalypse 带给企业经营的冲击比股价表现更严重。他指出，云软件组合较低点上涨 70%，年内上涨 20%，但他仍认为多数上市和非上市软件公司都成了“行尸走肉”。Adobe 预计明年 Creative 增长约为 0%，就是他举的例子。少数赢家的涨幅，足以抵消大量公司的损失。</li><li>Lemkin 曾亲眼看到一个平台删掉他的数据库，因此一开始嘲笑 OpenClaw 的不安全自主操作。他真正意外的是，有用的自主能力来得这么快：他的智能体现在会跑质量保证、报告 bug，还能彼此协调。他预计 2027 年还会再上一个台阶，并明确表示：“明年我不会投资任何以人为中心的软件。”</li><li>O’Driscoll 解释台上嘉宾为什么向 Leo 道歉：两年前对政府介入 AI 的预测，如今看起来颇有先见之明，因为芯片、模型监管，以及政府可能削弱模型能力，都已成为政治议题。他不确定自己是否相信最终会走向国有化。但他认可这一点：“AI 将比此前任何一种技术都更具政治性。”</li></ul>
+<p>来源：<a href="https://www.youtube.com/watch?v=utTTa5vPlrw">YouTube</a></p>
+<p>原文链接: <a href="https://bidclub.ai/zh/e/best-founder-best-investor-biggest-comeback-surp">https://bidclub.ai/zh/e/best-founder-best-investor-biggest-comeback-surp</a></p>]]></content:encoded>
 </item>
 <item>
 <title>从 Cage 到 Kradle：与 Kemal El Moujahid 谈多智能体实时评测与自主 AI 的培养</title>
