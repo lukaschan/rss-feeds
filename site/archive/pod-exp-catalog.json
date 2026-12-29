@@ -1,5 +1,271 @@
 [
  {
+  "id": "5kErRoWt6G0",
+  "title": "以太坊能扛住 AI 和量子计算机吗？",
+  "channel": "Bankless",
+  "guests": "Ansgar Dietrichs",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 5043,
+  "topics": [
+   "加密与 Web3",
+   "AI 安全",
+   "金融基础设施"
+  ],
+  "url": "https://pod-exp.pages.dev/5kErRoWt6G0/"
+ },
+ {
+  "id": "9bj6H4AZW7g",
+  "title": "AI 的“甜点期”快要结束了吗？",
+  "channel": "The AI Alignment Podcast",
+  "guests": "Nathan Labenz",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 5835,
+  "topics": [
+   "AI 安全",
+   "人工智能",
+   "AI 研究",
+   "模型评测"
+  ],
+  "url": "https://pod-exp.pages.dev/9bj6H4AZW7g/"
+ },
+ {
+  "id": "D3Y0OBtwR-8",
+  "title": "我把你们最难的问题，问了一位自营盈利 30 万美元的交易者",
+  "channel": "B The Trader",
+  "guests": "Tanner Owings",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 2085,
+  "topics": [
+   "交易",
+   "职业发展"
+  ],
+  "url": "https://pod-exp.pages.dev/D3Y0OBtwR-8/"
+ },
+ {
+  "id": "HiShONi6kDM",
+  "title": "为什么 Robinhood 的亿万富翁联合创始人全力押注太空数据中心",
+  "channel": "WOLF Financial",
+  "guests": "Baiju Bhatt",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 1608,
+  "topics": [
+   "AI 基础设施",
+   "航天",
+   "能源与电网",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/HiShONi6kDM/"
+ },
+ {
+  "id": "WInK7sMtwck",
+  "title": "Moonshots 烤问席：关于 P(Doom)、外星人、人体冷冻与生命意义的最难问题｜EP #324",
+  "channel": "Peter H. Diamandis",
+  "guests": "Salim Ismail、Dave Blundin、Alexander Wissner-Gross、Emad Mostaque、Dawn Musselman",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 7611,
+  "topics": [
+   "人工智能",
+   "AI 安全",
+   "未来社会",
+   "哲学与文明"
+  ],
+  "url": "https://pod-exp.pages.dev/WInK7sMtwck/"
+ },
+ {
+  "id": "WJANLU7deHk",
+  "title": "20亿美元LP：什么将前1%的VC与其他人区分开来",
+  "channel": "How I Invest Podcast",
+  "guests": "Aakar Vachhani",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 2113,
+  "topics": [
+   "投资",
+   "创业与经营",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/WJANLU7deHk/"
+ },
+ {
+  "id": "WzF5P1v_Q7k",
+  "title": "走进 Astranis：首次地球同步轨道卫星工厂参观（上）",
+  "channel": "Sourcery with Molly O'Shea",
+  "guests": "John Gedmark",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 2360,
+  "topics": [
+   "航天",
+   "制造业",
+   "产业科技",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/WzF5P1v_Q7k/"
+ },
+ {
+  "id": "_GflnIBL--4",
+  "title": "我认识最快乐的亿万富翁，向我展示了他是如何规划一年的",
+  "channel": "My First Million",
+  "guests": "Jesse Itzler",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 4044,
+  "topics": [
+   "人生方法",
+   "心理与关系",
+   "创业与经营"
+  ],
+  "url": "https://pod-exp.pages.dev/_GflnIBL--4/"
+ },
+ {
+  "id": "fXyRLOkDz0o",
+  "title": "Stephen Wolfram：AI 对数学、科学与人类思维意味着什么",
+  "channel": "Ryan Peterman",
+  "guests": "Stephen Wolfram",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 6145,
+  "topics": [
+   "数学与科学",
+   "人工智能",
+   "AI 研究",
+   "哲学与文明"
+  ],
+  "url": "https://pod-exp.pages.dev/fXyRLOkDz0o/"
+ },
+ {
+  "id": "qCLEHeEVpFY",
+  "title": "有问必答：个人投资组合、黄仁勋、回应批评者及更多话题",
+  "channel": "Prof G Markets",
+  "guests": "Scott Galloway、Claire",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 3036,
+  "topics": [
+   "投资",
+   "商业分析",
+   "职业发展",
+   "政治与社会"
+  ],
+  "url": "https://pod-exp.pages.dev/qCLEHeEVpFY/"
+ },
+ {
+  "id": "rhAJ1BgkwfM",
+  "title": "为什么 Marissa Mayer 认为你的下一笔消费将由 AI 完成",
+  "channel": "Money Rehab with Nicole Lapin",
+  "guests": "Marissa Mayer",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 3512,
+  "topics": [
+   "人工智能",
+   "AI 智能体",
+   "创业与经营",
+   "产品"
+  ],
+  "url": "https://pod-exp.pages.dev/rhAJ1BgkwfM/"
+ },
+ {
+  "id": "rv0w5sCEPkI",
+  "title": "2027 年最大并购案｜IPO 闸门会打开吗｜哪位科技巨头 CEO 会丢掉饭碗",
+  "channel": "20VC with Harry Stebbings",
+  "guests": "Jason Lemkin、Rory O'Driscoll",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 3051,
+  "topics": [
+   "AI 智能体",
+   "企业软件",
+   "投资",
+   "科技趋势"
+  ],
+  "url": "https://pod-exp.pages.dev/rv0w5sCEPkI/"
+ },
+ {
+  "id": "uaPIYu9ZHOs",
+  "title": "所有人都在做同一笔交易：Global Alts Asia 上的主权基金与央行配置者",
+  "channel": "iConnections",
+  "guests": "Chee Hao Lam、Eli Lee、Mark Nicholas Cutis",
+  "published": "2026-12-28",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 1507,
+  "topics": [
+   "投资",
+   "宏观经济",
+   "地缘政治",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/uaPIYu9ZHOs/"
+ },
+ {
+  "id": "LwwlHDrBhSY",
+  "title": "赚取超过 1 亿美元交易利润：我如何通关市场这款电子游戏｜Lance Breitstein 专访",
+  "channel": "TraderLion",
+  "guests": "Lance Breitstein",
+  "published": "2026-12-27",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 4272,
+  "topics": [
+   "交易",
+   "投资",
+   "人生方法"
+  ],
+  "url": "https://pod-exp.pages.dev/LwwlHDrBhSY/"
+ },
+ {
+  "id": "sFuEhM7icYo",
+  "title": "AI 已经在向研究人员隐藏它的权力欲｜对话 Jeremie Harris",
+  "channel": "Mario Nawfal",
+  "guests": "Jeremie Harris",
+  "published": "2026-12-27",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 3279,
+  "topics": [
+   "AI 安全",
+   "人工智能",
+   "地缘政治",
+   "半导体"
+  ],
+  "url": "https://pod-exp.pages.dev/sFuEhM7icYo/"
+ },
+ {
+  "id": "Tau5qTiYa_c",
+  "title": "从差点被解雇到开创万亿美元市场｜Craig Hatkoff",
+  "channel": "The Fortress Podcast",
+  "guests": "Craig Hatkoff",
+  "published": "2026-11-12",
+  "addedAt": "2026-12-29",
+  "updatedAt": "2026-12-29",
+  "duration": 3231,
+  "topics": [
+   "信用市场",
+   "创业与经营",
+   "投资",
+   "人工智能"
+  ],
+  "url": "https://pod-exp.pages.dev/Tau5qTiYa_c/"
+ },
+ {
   "id": "SqWNNX5L-mA",
   "title": "如何在 AI 时代竞争并获胜｜Bret Taylor，Sierra",
   "channel": "David Senra",
