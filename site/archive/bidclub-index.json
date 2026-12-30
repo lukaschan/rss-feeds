@@ -1,5 +1,77 @@
 [
  {
+  "slug": "future-computing-is-conversation-kwindla-hultman",
+  "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+  "title_alt": "计算的未来是一场对话——Kwindla Hultman Kramer，Deepgram",
+  "show_id": "latentspace",
+  "show": "Latent Space",
+  "lang": "EN",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T21:57:06+00:00",
+  "duration_min": 76,
+  "url": "https://bidclub.ai/e/future-computing-is-conversation-kwindla-hultman"
+ },
+ {
+  "slug": "max-levchin-paypal-mafia-building-affir-d1503bec",
+  "title": "Max Levchin on the PayPal Mafia, Building Affirm, and AI's Blind Spot - [Invest Like the Best, EP.507]",
+  "title_alt": "Max Levchin 谈 PayPal Mafia、打造 Affirm 与 AI 的盲点 - [Invest Like the Best, EP.507]",
+  "show_id": "iltb",
+  "show": "Invest Like the Best",
+  "lang": "EN",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T13:00:00+00:00",
+  "duration_min": 73,
+  "url": "https://bidclub.ai/e/max-levchin-paypal-mafia-building-affir-d1503bec"
+ },
+ {
+  "slug": "max-levchin-paypal-mafia-building-affirm-ai-s-bl",
+  "title": "What's Still Missing From the Best AI Models | Max Levchin",
+  "title_alt": "最优秀的 AI 模型仍缺少什么 | Max Levchin",
+  "show_id": "iltb",
+  "show": "Invest Like the Best",
+  "lang": "EN",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T13:00:00+00:00",
+  "duration_min": 73,
+  "url": "https://bidclub.ai/e/max-levchin-paypal-mafia-building-affirm-ai-s-bl"
+ },
+ {
+  "slug": "astranis-satellites-are-made-tested-factory-tour",
+  "title": "Astranis Spacecraft Factory Tour | Part II",
+  "title_alt": "Astranis 航天器工厂参观 | 第二部分",
+  "show_id": "sourcery",
+  "show": "Sourcery",
+  "lang": "EN",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T11:00:01+00:00",
+  "duration_min": 46,
+  "url": "https://bidclub.ai/e/astranis-satellites-are-made-tested-factory-tour"
+ },
+ {
+  "slug": "don-t-trust-verify-tech-needed-us-china-pacing-t",
+  "title": "Don't Trust, Verify: The Tech Needed for a US-China Pacing Treaty w/ Lucid Computing's Kristian Rönn",
+  "title_alt": "不必信任，只需验证：与 Lucid Computing 的 Kristian Rönn 谈美中发展节奏协定所需技术",
+  "show_id": "cogrev",
+  "show": "The Cognitive Revolution",
+  "lang": "EN",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T10:04:52+00:00",
+  "duration_min": 133,
+  "url": "https://bidclub.ai/e/don-t-trust-verify-tech-needed-us-china-pacing-t"
+ },
+ {
+  "slug": "shizilukou-2026-12-29-2026-crossing",
+  "title": "2026 年终盘点：今年留在《十字路口Crossing》的 23 个故事",
+  "title_alt": "2026 Year-End Review: 23 Stories That Stayed with Crossing This Year",
+  "show_id": "shizilukou",
+  "show": "十字路口Crossing",
+  "lang": "ZH",
+  "date": "2026-12-29",
+  "published_at": "2026-12-29T09:23:19+00:00",
+  "duration_min": 34,
+  "url": "https://bidclub.ai/e/shizilukou-2026-12-29-2026-crossing"
+ },
+ {
   "slug": "tulongzhishu-2026-12-29-next-token",
   "title": "当所有的判断都在过期，我们为什么还要记录？---串台Next Token",
   "title_alt": "When Every Judgment Is Expiring, Why Keep a Record? — A Crossover with Next Token",
