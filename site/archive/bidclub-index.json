@@ -1,5 +1,65 @@
 [
  {
+  "slug": "opendoor-new-rails-real-estate",
+  "title": "Opendoor's CEO on Building in the Worst Housing Market in History",
+  "title_alt": "Opendoor CEO谈如何在史上最糟糕的住房市场中打造公司",
+  "show_id": "businessbreakdowns",
+  "show": "Business Breakdowns",
+  "lang": "EN",
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T18:00:00+00:00",
+  "duration_min": 64,
+  "url": "https://bidclub.ai/e/opendoor-new-rails-real-estate"
+ },
+ {
+  "slug": "does-ai-eat-crypto-2027",
+  "title": "Does AI Eat Crypto in 2027?",
+  "title_alt": "2027年，AI会吞噬加密货币吗？",
+  "show_id": "delphidigital",
+  "show": "Delphi Digital",
+  "lang": "EN",
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T17:00:39+00:00",
+  "duration_min": 92,
+  "url": "https://bidclub.ai/e/does-ai-eat-crypto-2027"
+ },
+ {
+  "slug": "why-vision-language-models-converge-one-reality",
+  "title": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+  "title_alt": "视觉模型与语言模型为何会收敛到同一个现实——Phillip Isola",
+  "show_id": "mlst",
+  "show": "Machine Learning Street Talk",
+  "lang": "EN",
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T13:35:53+00:00",
+  "duration_min": 91,
+  "url": "https://bidclub.ai/e/why-vision-language-models-converge-one-reality"
+ },
+ {
+  "slug": "2026-was-unpredictable-2027-will-be-impossible",
+  "title": "Is the Singularity Coming? PJ Vogt, Joseph Gordon-Levitt and More Predict the Future | Hard Fork",
+  "title_alt": "奇点即将到来吗？PJ Vogt、Joseph Gordon-Levitt 等人预测未来 | Hard Fork",
+  "show_id": "hardfork",
+  "show": "Hard Fork",
+  "lang": "EN",
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T11:00:00+00:00",
+  "duration_min": 56,
+  "url": "https://bidclub.ai/e/2026-was-unpredictable-2027-will-be-impossible"
+ },
+ {
+  "slug": "shaun-maguire-trae-stephens-tom-mueller-qasar-yo",
+  "title": "Shaun Maguire, Trae Stephens, Tom Mueller, Qasar Younis +11 More | Future of War?",
+  "title_alt": "Shaun Maguire、Trae Stephens、Tom Mueller、Qasar Younis及另外11位嘉宾｜战争的未来？",
+  "show_id": "sourcery",
+  "show": "Sourcery",
+  "lang": "EN",
+  "date": "2027-01-01",
+  "published_at": "2027-01-01T11:00:00+00:00",
+  "duration_min": 48,
+  "url": "https://bidclub.ai/e/shaun-maguire-trae-stephens-tom-mueller-qasar-yo"
+ },
+ {
   "slug": "508-ai-breaking-cryptography-encryption-security",
   "title": "AI Breaking Cryptography, Encryption, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
   "title_alt": "AI如何冲击密码学、加密、安全、黑客攻击、间谍活动与隐私｜Lex Fridman Podcast #508",
@@ -394,6 +454,18 @@
   "published_at": "2026-12-24T03:05:38+00:00",
   "duration_min": 37,
   "url": "https://bidclub.ai/e/svvector-2026-12-24-20-rain"
+ },
+ {
+  "slug": "svvector-2026-12-24-xrain-capital",
+  "title": "硅谷坐标XRain Capital创始人王晨曦：前沿模型入局网络安全，竞争格局、龙头护城河与下一个巨头在哪里",
+  "title_alt": "Silicon Valley Coordinates | XRain Capital Founder Wang Chenxi: Frontier Models Enter Cybersecurity, the Competitive Landscape, Incumbents’ Moats, and Where the Next Giant Will Emerge",
+  "show_id": "svvector",
+  "show": "硅谷坐标 Silicon Valley Vector",
+  "lang": "ZH",
+  "date": "2026-12-24",
+  "published_at": "2026-12-24T02:47:44+00:00",
+  "duration_min": 37,
+  "url": "https://bidclub.ai/e/svvector-2026-12-24-xrain-capital"
  },
  {
   "slug": "ai-saves-btc-2027-outlook",
